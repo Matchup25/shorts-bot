@@ -277,5 +277,14 @@
   "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
   "headline": "EPA: No Lead Contamination After Iowa Detonation",
   "media_id": "18127793245978374"
+ },
+ {
+  "slot": "2026-11-28T20:47Z",
+  "kind": "fact",
+  "date": "2026-11-28T20:47+00:00",
+  "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+  "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
+  "headline": "Did AI just solve a century-old math problem?",
+  "media_id": "18137995270745377"
  }
 ]
