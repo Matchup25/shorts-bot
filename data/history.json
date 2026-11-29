@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 6.78
+        "age_days": 7.03
       },
       "1d": {
         "view": 79,
@@ -21,6 +21,11 @@
       },
       "2d": {
         "view": 51,
+        "like": 2,
+        "comment": 0
+      },
+      "7d": {
+        "view": 47,
         "like": 2,
         "comment": 0
       }
@@ -44,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 6.62
+        "age_days": 6.87
       },
       "1d": {
         "view": 104,
@@ -77,7 +82,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 6.12
+        "age_days": 6.37
       },
       "1d": {
         "view": 23,
@@ -164,7 +169,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 5.87
+        "age_days": 6.12
       },
       "1d": {
         "view": 6,
@@ -254,7 +259,7 @@
         "view": 120,
         "like": 1,
         "comment": 1,
-        "age_days": 5.62
+        "age_days": 5.87
       },
       "1d": {
         "view": 87,
@@ -340,7 +345,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.37
       },
       "1d": {
         "view": 56,
@@ -430,7 +435,7 @@
         "view": 188,
         "like": 1,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.12
       },
       "1d": {
         "view": 139,
@@ -516,7 +521,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 4.62
+        "age_days": 4.87
       },
       "1d": {
         "view": 170,
@@ -602,7 +607,7 @@
         "view": 138,
         "like": 1,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.37
       },
       "1d": {
         "view": 97,
@@ -692,7 +697,7 @@
         "view": 134,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.12
       },
       "1d": {
         "view": 115,
@@ -774,7 +779,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 3.62
+        "age_days": 3.87
       },
       "1d": {
         "view": 39,
@@ -861,7 +866,7 @@
         "view": 945,
         "like": 7,
         "comment": 2,
-        "age_days": 3.12
+        "age_days": 3.37
       },
       "1d": {
         "view": 921,
@@ -945,10 +950,10 @@
     },
     "stats": {
       "latest": {
-        "view": 179,
+        "view": 180,
         "like": 2,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.12
       },
       "1d": {
         "view": 113,
@@ -1038,7 +1043,7 @@
         "view": 106,
         "like": 2,
         "comment": 1,
-        "age_days": 2.62
+        "age_days": 2.87
       },
       "1d": {
         "view": 83,
@@ -1115,7 +1120,7 @@
         "view": 321,
         "like": 0,
         "comment": 5,
-        "age_days": 2.12
+        "age_days": 2.37
       },
       "1d": {
         "view": 228,
@@ -1208,10 +1213,15 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 1.87
+        "age_days": 2.12
       },
       "1d": {
         "view": 1,
+        "like": 0,
+        "comment": 1
+      },
+      "2d": {
+        "view": 2,
         "like": 0,
         "comment": 1
       }
@@ -1284,10 +1294,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 50,
+        "view": 51,
         "like": 0,
         "comment": 1,
-        "age_days": 1.62
+        "age_days": 1.87
       },
       "1d": {
         "view": 48,
@@ -1360,10 +1370,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 637,
+        "view": 667,
         "like": 1,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.37
       },
       "1d": {
         "view": 637,
@@ -1446,7 +1456,12 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.12
+      },
+      "1d": {
+        "view": 35,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -1517,10 +1532,10 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 50,
+        "view": 58,
         "like": 0,
         "comment": 1,
-        "age_days": 0.62
+        "age_days": 0.87
       }
     }
   },
@@ -1592,10 +1607,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 9,
+        "view": 38,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.37
       }
     }
   },
@@ -1668,6 +1683,80 @@
     },
     "hook_score": 49.2,
     "voice": "am_fenrir",
-    "music": "Deeper"
+    "music": "Deeper",
+    "stats": {
+      "latest": {
+        "view": 0,
+        "like": 0,
+        "comment": 0,
+        "age_days": 0.12
+      }
+    }
+  },
+  {
+    "date": "2026-11-29T14:52",
+    "title": "See the los angeles earthquake damage",
+    "links": [
+      "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+    ],
+    "video_id": "FVlfrCaO3BU",
+    "publish_at": "2026-11-29T18:00:00Z",
+    "slot": "2026-11-29T18:00:00Z",
+    "category": "science",
+    "hook": "Forty five thousand dollars of wine was destroyed in a Los Angeles earthquake.",
+    "words": 41,
+    "seconds": 15.4,
+    "demand": {
+      "query": "los angeles earthquake damage",
+      "videos": 10,
+      "views": 1276294,
+      "top": 455343
+    },
+    "editor_rank": 3,
+    "contest": {
+      "titles": [
+        [
+          24.5,
+          "See the los angeles earthquake damage"
+        ],
+        [
+          24.0,
+          "Magnitude 5.0 los angeles earthquake"
+        ],
+        [
+          24.0,
+          "Los Angeles hit by 5.0 earthquake"
+        ],
+        [
+          24.0,
+          "Los Angeles earthquake damage"
+        ],
+        [
+          18.0,
+          "Magnitude 5.0 Earthquake Hits Los Angeles 🌋"
+        ]
+      ],
+      "hooks": [
+        [
+          30.91,
+          "Forty five thousand dollars of wine was destroyed in a Los Angeles earthquake."
+        ],
+        [
+          29.47,
+          "Over 40 aftershocks hit after a magnitude 5.0 earthquake struck California."
+        ],
+        [
+          28.63,
+          "Windows shattered at Los Angeles International Airport during an earthquake."
+        ],
+        [
+          26.08,
+          "Windows shattered at Los Angeles International Airport and oil refineries triggered safety flares."
+        ]
+      ]
+    },
+    "hook_score": 47.8,
+    "voice": "af_bella",
+    "music": "Syntheticity"
   }
 ]

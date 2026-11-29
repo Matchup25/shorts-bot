@@ -1,11 +1,11 @@
 # What works on World in a Shot
 
-Updated 2026-11-28, based on 11 videos.
+Updated 2026-11-29, based on 16 videos.
 
-- Prioritize high YouTube demand topics: Stories with existing demand on YouTube tend to generate significantly higher 2-day view counts.
-- Schedule uploads for the 18:00 UTC slot: The 18:00 UTC publishing window generated the highest average view counts overall.
-- Focus on Tech news: Tech-related stories (e.g., Apple, Tesla) show strong viewership and high audience retention rates.
-- Include specific brands, numbers, or prices in titles: Precise details like '$1,999', 'Apple', or '89-Year-Old' perform better than generic titles.
-- Deliver the core premise in the first sentence: Direct, clear hooks stating the key fact immediately retain viewers effectively.
+- Prioritize Space and Science categories, as they consistently generate the highest view counts and viewer retention.
+- Target high-demand YouTube topics (500k+ demand views) to unlock the highest potential view caps.
+- Keep video duration short (under 25 seconds); shorter scripts correlate with much higher completion rates (over 60% up to 113%).
+- Publish during the 06:00 UTC time slot, which delivered the channel's top-performing videos.
+- Ensure high demand is matched with strong retention hooks; high topic demand alone does not guarantee views if retention drops.
 
-Best so far: Apple iPhone Duo Costs $1,999 – First Foldable; Party Leader Says He Was Stopped From UK Flight; Oldest quasar discovered by telescope
+Best so far: Pakistani Pilot Enters Chinese Space Station; Apple iPhone Duo Costs $1,999 – First Foldable; AI Helped Crack a 165-Year Math Mystery?
