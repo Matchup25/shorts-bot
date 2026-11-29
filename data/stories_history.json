@@ -295,5 +295,14 @@
   "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
   "headline": "Regulators close United Fidelity in major bank failure",
   "media_id": "18113035478247508"
+ },
+ {
+  "slot": "2026-11-29T08:47Z",
+  "kind": "fact",
+  "date": "2026-11-29T08:47+00:00",
+  "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+  "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+  "headline": "AI may have cracked math problems underpinning global encryption",
+  "media_id": "18289468609293046"
  }
 ]
