@@ -34,5 +34,23 @@
   "seconds": 71.5,
   "demand": 23726837,
   "music": "Syntheticity"
+ },
+ {
+  "date": "2026-11-29T15:04",
+  "topic": "Why is the Caribbean island of Saint Martin split between France and the Netherlands?",
+  "title": "Why Is Saint Martin Split Between Two Countries? 🏝️",
+  "video_id": "ZWjlxOUDHPQ",
+  "publish_at": "2026-11-29T20:00:00Z",
+  "slot": "2026-11-29T20:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Martin_(island)",
+   "https://en.wikipedia.org/wiki/Saint_Martin%E2%80%93Sint_Maarten_border"
+  ],
+  "hook": "How did one tiny Caribbean island end up shared by France and the Netherlands?",
+  "hook_score": 38.1,
+  "voice": "bm_george",
+  "seconds": 76.9,
+  "demand": 2083448,
+  "music": "Destiny"
  }
 ]
