@@ -1,0 +1,35 @@
+name: Channel branding
+
+# Manual: puts the banner (and, if chosen, the channel description) from assets/brand on the YouTube channel.
+on:
+  workflow_dispatch:
+    inputs:
+      description:
+        description: "Also replace the channel description with assets/brand/channel_description.txt"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  banner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml google-api-python-client google-auth
+      - name: Update the YouTube banner
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ inputs.description }}" = "true" ]; then
+            python -m bot.branding --banner assets/brand/banner_world_explained.png --description-file assets/brand/channel_description.txt
+          else
+            python -m bot.branding --banner assets/brand/banner_world_explained.png
+          fi

@@ -7,6 +7,7 @@ import type { ShortProps } from "./types";
 import type { ThumbProps, WeeklyProps } from "./weekly/types";
 import { WeeklyShow } from "./weekly/WeeklyShow";
 import { WeeklyThumb } from "./weekly/WeeklyThumb";
+import { ChannelAvatar, ChannelBanner } from "./brand/ChannelArt";
 
 const FPS = 30;
 
@@ -47,5 +48,7 @@ export const RemotionRoot: React.FC = () => (
       calculateMetadata={weeklyMeta}
     />
     <Still id="WeeklyThumb" component={WeeklyThumb} width={1280} height={720} defaultProps={thumbDemo} />
+    <Still id="ChannelAvatar" component={ChannelAvatar} width={800} height={800} />
+    <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
   </>
 );
