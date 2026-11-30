@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 7.03
+        "age_days": 7.53
       },
       "1d": {
         "view": 79,
@@ -31,7 +31,7 @@
       }
     },
     "retention": {
-      "views": 44,
+      "views": 46,
       "avg_pct": 31.8,
       "avg_sec": 15
     }
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 6.87
+        "age_days": 7.37
       },
       "1d": {
         "view": 104,
@@ -57,6 +57,11 @@
         "comment": 0
       },
       "2d": {
+        "view": 131,
+        "like": 1,
+        "comment": 0
+      },
+      "7d": {
         "view": 131,
         "like": 1,
         "comment": 0
@@ -82,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 6.37
+        "age_days": 6.87
       },
       "1d": {
         "view": 23,
@@ -169,7 +174,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 6.12
+        "age_days": 6.62
       },
       "1d": {
         "view": 6,
@@ -183,7 +188,7 @@
       }
     },
     "retention": {
-      "views": 37,
+      "views": 38,
       "avg_pct": 60.7,
       "avg_sec": 20
     }
@@ -259,7 +264,7 @@
         "view": 120,
         "like": 1,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 6.37
       },
       "1d": {
         "view": 87,
@@ -273,7 +278,7 @@
       }
     },
     "retention": {
-      "views": 119,
+      "views": 120,
       "avg_pct": 65.5,
       "avg_sec": 20
     }
@@ -345,7 +350,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 5.37
+        "age_days": 5.87
       },
       "1d": {
         "view": 56,
@@ -359,9 +364,9 @@
       }
     },
     "retention": {
-      "views": 93,
-      "avg_pct": 43.9,
-      "avg_sec": 8
+      "views": 94,
+      "avg_pct": 40.6,
+      "avg_sec": 7
     }
   },
   {
@@ -435,7 +440,7 @@
         "view": 188,
         "like": 1,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.62
       },
       "1d": {
         "view": 139,
@@ -521,7 +526,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.37
       },
       "1d": {
         "view": 170,
@@ -535,7 +540,7 @@
       }
     },
     "retention": {
-      "views": 405,
+      "views": 403,
       "avg_pct": 39.1,
       "avg_sec": 13
     }
@@ -607,7 +612,7 @@
         "view": 138,
         "like": 1,
         "comment": 1,
-        "age_days": 4.37
+        "age_days": 4.87
       },
       "1d": {
         "view": 97,
@@ -621,8 +626,8 @@
       }
     },
     "retention": {
-      "views": 142,
-      "avg_pct": 66.5,
+      "views": 139,
+      "avg_pct": 64.7,
       "avg_sec": 13
     }
   },
@@ -697,7 +702,7 @@
         "view": 134,
         "like": 0,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.62
       },
       "1d": {
         "view": 115,
@@ -711,8 +716,8 @@
       }
     },
     "retention": {
-      "views": 137,
-      "avg_pct": 34.6,
+      "views": 134,
+      "avg_pct": 35.1,
       "avg_sec": 8
     }
   },
@@ -779,7 +784,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.37
       },
       "1d": {
         "view": 39,
@@ -793,9 +798,9 @@
       }
     },
     "retention": {
-      "views": 41,
-      "avg_pct": 36.4,
-      "avg_sec": 9
+      "views": 43,
+      "avg_pct": 44.7,
+      "avg_sec": 11
     }
   },
   {
@@ -863,10 +868,10 @@
     },
     "stats": {
       "latest": {
-        "view": 945,
+        "view": 947,
         "like": 7,
         "comment": 2,
-        "age_days": 3.37
+        "age_days": 3.87
       },
       "1d": {
         "view": 921,
@@ -880,8 +885,8 @@
       }
     },
     "retention": {
-      "views": 931,
-      "avg_pct": 63.4,
+      "views": 948,
+      "avg_pct": 62.9,
       "avg_sec": 15
     }
   },
@@ -953,7 +958,7 @@
         "view": 180,
         "like": 2,
         "comment": 1,
-        "age_days": 3.12
+        "age_days": 3.62
       },
       "1d": {
         "view": 113,
@@ -967,9 +972,9 @@
       }
     },
     "retention": {
-      "views": 110,
-      "avg_pct": 69.1,
-      "avg_sec": 14
+      "views": 173,
+      "avg_pct": 72.8,
+      "avg_sec": 15
     }
   },
   {
@@ -1040,10 +1045,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 106,
+        "view": 105,
         "like": 2,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.37
       },
       "1d": {
         "view": 83,
@@ -1057,9 +1062,9 @@
       }
     },
     "retention": {
-      "views": 57,
-      "avg_pct": 39.5,
-      "avg_sec": 8
+      "views": 105,
+      "avg_pct": 88.1,
+      "avg_sec": 18
     }
   },
   {
@@ -1117,10 +1122,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 321,
+        "view": 322,
         "like": 0,
         "comment": 5,
-        "age_days": 2.37
+        "age_days": 2.87
       },
       "1d": {
         "view": 228,
@@ -1134,9 +1139,9 @@
       }
     },
     "retention": {
-      "views": 56,
-      "avg_pct": 113.6,
-      "avg_sec": 19
+      "views": 235,
+      "avg_pct": 105.3,
+      "avg_sec": 17
     }
   },
   {
@@ -1213,7 +1218,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 2.62
       },
       "1d": {
         "view": 1,
@@ -1225,6 +1230,11 @@
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 1,
+      "avg_pct": 0,
+      "avg_sec": 0
     }
   },
   {
@@ -1294,16 +1304,26 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 51,
-        "like": 0,
+        "view": 58,
+        "like": 1,
         "comment": 1,
-        "age_days": 1.87
+        "age_days": 2.37
       },
       "1d": {
         "view": 48,
         "like": 0,
         "comment": 1
+      },
+      "2d": {
+        "view": 58,
+        "like": 1,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 24,
+      "avg_pct": 39.3,
+      "avg_sec": 10
     }
   },
   {
@@ -1370,16 +1390,21 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 667,
+        "view": 722,
         "like": 1,
         "comment": 1,
-        "age_days": 1.37
+        "age_days": 1.87
       },
       "1d": {
         "view": 637,
         "like": 1,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 61,
+      "avg_pct": 37.9,
+      "avg_sec": 10
     }
   },
   {
@@ -1453,10 +1478,10 @@
     "music": "Syntheticity",
     "stats": {
       "latest": {
-        "view": 35,
+        "view": 34,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.62
       },
       "1d": {
         "view": 35,
@@ -1532,10 +1557,15 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 58,
+        "view": 68,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.37
+      },
+      "1d": {
+        "view": 68,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -1607,10 +1637,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 38,
+        "view": 77,
         "like": 0,
         "comment": 1,
-        "age_days": 0.37
+        "age_days": 0.87
       }
     }
   },
@@ -1686,10 +1716,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 0,
+        "view": 31,
         "like": 0,
-        "comment": 0,
-        "age_days": 0.12
+        "comment": 1,
+        "age_days": 0.62
       }
     }
   },
@@ -1757,6 +1787,60 @@
     },
     "hook_score": 47.8,
     "voice": "af_bella",
-    "music": "Syntheticity"
+    "music": "Syntheticity",
+    "stats": {
+      "latest": {
+        "view": 34,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.37
+      }
+    }
+  },
+  {
+    "date": "2026-11-30T02:53",
+    "title": "AI solving math problems: 17M lines of code",
+    "links": [
+      "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    ],
+    "video_id": "RqBCzYu7T-Y",
+    "publish_at": "2026-11-30T06:00:00Z",
+    "slot": "2026-11-30T06:00:00Z",
+    "category": "science",
+    "hook": "Seventeen million lines of code: how an AI tackled a famous math problem.",
+    "words": 54,
+    "seconds": 24.0,
+    "demand": {
+      "query": "ai solving math problems",
+      "videos": 10,
+      "views": 424794,
+      "top": 178070
+    },
+    "editor_rank": 3,
+    "contest": {
+      "titles": [
+        [
+          25.5,
+          "AI solving math problems: 17M lines of code"
+        ]
+      ],
+      "hooks": [
+        [
+          27.27,
+          "Seventeen million lines of code: how an AI tackled a famous math problem."
+        ],
+        [
+          26.14,
+          "Mathematicians just faced an overwhelming wave of AI solving math problems."
+        ],
+        [
+          21.38,
+          "A US tech firm claimed an AI-assisted solution to a famous math problem."
+        ]
+      ]
+    },
+    "hook_score": 56.8,
+    "voice": "bm_george",
+    "music": "Deeper"
   }
 ]
