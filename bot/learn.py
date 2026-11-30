@@ -82,6 +82,16 @@ def instagram_stats() -> None:
     except Exception as exc:
         log(f"  Instagram numbers skipped: {exc}")
         return
+    if any(h.get("permalink") and not h.get("media_id") for h in hist[-60:]):
+        # records saved without the media id (e.g. by hand): look them up in the account's latest posts
+        try:
+            r = instagram._call("GET", f"{acc['api']}/{acc['ig_id']}/media", token, fields="id,permalink", limit=50)
+            ids = {m.get("permalink", "").rstrip("/"): m["id"] for m in (r.json().get("data", []) if r.ok else [])}
+            for h in hist[-60:]:
+                if h.get("permalink") and not h.get("media_id"):
+                    h["media_id"] = ids.get(h["permalink"].rstrip("/"))
+        except Exception as exc:
+            log(f"  could not look up Reel ids: {exc}")
     for h in hist[-60:]:
         if not h.get("media_id"):
             continue

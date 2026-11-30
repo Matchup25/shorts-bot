@@ -105,4 +105,5 @@ curiosity:
   start_date: "2026-11-27"   # first video Nov 27 at 21:00 (today the free AI allowances were used up by tests)
   publish_times: ["21:00"]
   instagram_tags: ["#geography", "#history"]
-  min_words: 155        # ~60 seconds (Luca: curiosity videos must last about 60 s)
+  min_words: 115        # Luca: curiosity videos must last about 60 s; 165-185 words gave 72-84 s,
+  max_words: 150        # so the script now asks for 125-140 words

@@ -30,6 +30,23 @@ def clean(text: str) -> str:
     return out or text
 
 
+_SMALL = {"a", "an", "the", "and", "or", "but", "of", "in", "on", "at", "to", "for", "vs", "with", "by", "as", "from"}
+
+
+def title_case(title: str) -> str:
+    """Channel style: Title Case. Only all-lowercase words change, so 'NASA', 'OpenAI', '17M' stay as written."""
+    words = title.split(" ")
+    out = []
+    for i, w in enumerate(words):
+        core = w.strip("\"'(“‘")
+        if core and core.islower() and core[0].isalpha() and (i in (0, len(words) - 1) or core not in _SMALL
+                                                              or (out and out[-1].endswith(":"))):
+            pre = w[: len(w) - len(w.lstrip("\"'(“‘"))]
+            w = pre + core[0].upper() + w[len(pre) + 1:]
+        out.append(w)
+    return " ".join(out)
+
+
 def clean_script(script: dict) -> dict:
     """Polish every text of a script; logs what changed."""
     changed = []
@@ -41,7 +58,7 @@ def clean_script(script: dict) -> dict:
         return new
 
     script = dict(script)
-    script["title"] = fix(script.get("title", ""), "title")
+    script["title"] = fix(title_case(script.get("title", "")), "title")
     for key in ("description", "question"):
         if script.get(key):
             script[key] = fix(script[key], key)

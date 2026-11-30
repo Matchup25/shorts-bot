@@ -225,6 +225,15 @@ jobs:
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          for f in data/ig_history.json data/ig_token.enc; do [ -f "$f" ] && git add "$f"; done
-          git commit -q -m "Published a Reel" || exit 0
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+          [ -f data/ig_history.json ] || exit 0
+          cp data/ig_history.json /tmp/ig_history.mine.json
+          [ -f data/ig_token.enc ] && cp data/ig_token.enc /tmp/ig_token.enc
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m bot.savestate merge /tmp/ig_history.mine.json data/ig_history.json
+            [ -f /tmp/ig_token.enc ] && cp /tmp/ig_token.enc data/ig_token.enc
+            for f in data/ig_history.json data/ig_token.enc; do [ -f "$f" ] && git add "$f"; done
+            git commit -q -m "Published a Reel" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((5 * i))
+          done

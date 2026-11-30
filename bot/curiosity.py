@@ -124,10 +124,15 @@ def main() -> None:
                 log(f"  could not write it: {exc}")
                 break
             n_words = sum(len(sc["narration"].split()) for sc in draft["scenes"])
-            if n_words < int(cur.get("min_words", 155)):
-                feedback = (f"- The narration has only {n_words} words; it must have 165-185 (about 60 seconds). "
+            if n_words < int(cur.get("min_words", 115)):
+                feedback = (f"- The narration has only {n_words} words; it must have 125-140 (about 60 seconds). "
                             "Explain the WHY in more depth with more facts from the sources; do not repeat sentences.")
                 log(f"  draft {attempt + 1} too short ({n_words} words), asking for a longer one")
+                continue
+            if n_words > int(cur.get("max_words", 150)):
+                feedback = (f"- The narration has {n_words} words; it must have 125-140 so the video lasts about "
+                            "60 seconds. Cut the least important details; keep the hook and the key dates.")
+                log(f"  draft {attempt + 1} too long ({n_words} words), asking for a shorter one")
                 continue
             check = brain.verify(draft, sources, compare_headline=False)
             if str(check.get("approved")).lower() in {"true", "yes", "1"}:
@@ -148,7 +153,8 @@ def main() -> None:
                 log("  the contest winner passed the fact-check")
         script = polish.clean_script(script)
         hook_check = polish.hook_score(script["scenes"][0]["narration"])
-        log(f"  title: {script['title']}\n  hook score: {hook_check['score']} ({hook_check['verdict']})")
+        log(f"  title: {script['title']}\n  hook score: {hook_check['score']} ({hook_check['verdict']})"
+            f"\n  words: {sum(len(sc['narration'].split()) for sc in script['scenes'])}")
         tags = brain.choose_hashtags(script, youtube.popular_hashtags(yt, script["search_keywords"]), [])
 
         run_dir = render.reset_run_dir()
