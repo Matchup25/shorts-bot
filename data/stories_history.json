@@ -376,5 +376,14 @@
   "link": "https://www.npr.org/2026/11/24/nx-s1-6051020/school-bus-hazmat-railroad-crossing-dot",
   "headline": "A 1930s transport rule may soon vanish.",
   "media_id": "18115138880351829"
+ },
+ {
+  "slot": "2026-11-30T17:47Z",
+  "kind": "fact",
+  "date": "2026-11-30T17:47+00:00",
+  "title": "Old Acropolis Museum reopens in Athens for ‘dialogue between past and present’",
+  "link": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities",
+  "headline": "Old Acropolis Museum Reopens for Dialogue Between Eras",
+  "media_id": "18121428055803234"
  }
 ]
