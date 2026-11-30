@@ -122,6 +122,8 @@ jobs:
           PRIVACY_OVERRIDE: ${{ inputs.privacy }}
           BOT_TRIGGER: ${{ inputs.auto }}
           FORCE_TOPIC: ${{ inputs.topic }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
           LLM_FORCE: ${{ inputs.llm }}
           VOICE_OVERRIDE: ${{ inputs.voice }}
         run: |
@@ -155,10 +157,17 @@ jobs:
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          for f in data/curiosity_history.json data/playbook.md; do [ -f "$f" ] && git add "$f"; done
-          git commit -q -m "Published a World Explained Short" || exit 0
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
-
+          mkdir -p /tmp/keep
+          for f in curiosity_history.json playbook.md ig_history.json; do [ -f "data/$f" ] && cp "data/$f" /tmp/keep/; done
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            for f in curiosity_history.json playbook.md; do [ -f "/tmp/keep/$f" ] && cp "/tmp/keep/$f" data/; done
+            [ -f /tmp/keep/ig_history.json ] && python -m bot.savestate merge /tmp/keep/ig_history.json data/ig_history.json
+            for f in data/curiosity_history.json data/playbook.md data/ig_history.json; do [ -f "$f" ] && git add "$f"; done
+            git commit -q -m "Published a World Explained Short" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((5 * i))
+          done
 
   instagram:
     needs: make

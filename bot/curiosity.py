@@ -36,7 +36,20 @@ def load_history() -> list:
 
 
 def _slot_cfg(cfg: dict) -> dict:
-    return {**cfg, "publish_times": (cfg.get("curiosity") or {}).get("publish_times") or []}
+    cur = cfg.get("curiosity") or {}
+    return {**cfg, "publish_times": cur.get("publish_times") or [],
+            "timezone": cur.get("timezone") or cfg.get("timezone", "Europe/Zurich")}
+
+
+def length_variant(cfg: dict, history: list) -> tuple[str, dict]:
+    """Length test: alternate ~60 s and ~40 s videos (config curiosity.lengths)."""
+    lengths = (cfg.get("curiosity") or {}).get("lengths") or {}
+    if not lengths:
+        return "long", {"words": [125, 140], "min": 115, "max": 150}
+    names = sorted(lengths)                       # ["long", "short"]
+    made = [h for h in history if h.get("video_id")]
+    name = names[len(made) % len(names)]
+    return name, lengths[name]
 
 
 def summary(md: str) -> None:
@@ -79,13 +92,19 @@ def candidates(brain, history: list, yt) -> list:
     recent_themes = [h.get("theme") for h in history[-3:] if h.get("theme")]
     ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], cur.get("themes"), recent_themes)
              if _norm(t["topic"]) not in done]
+    for i, t in enumerate(ideas):
+        t["ai_rank"] = i                     # the AI lists them from most to least fascinating
     if yt:
         for t in ideas:
             d = youtube.shorts_demand(yt, t.get("query") or t["topic"], hours=24 * 90)
             t["demand"] = d["views"] if d else 0
-        ideas.sort(key=lambda t: t.get("demand", 0), reverse=True)
+        by_demand = sorted(ideas, key=lambda t: t.get("demand", 0), reverse=True)
+        for i, t in enumerate(by_demand):
+            t["demand_rank"] = i
+        # a week of data showed no link between YouTube search interest and our views: it only breaks ties
+        ideas.sort(key=lambda t: t["ai_rank"] + 0.3 * t.get("demand_rank", 0))
         for t in ideas:
-            log(f"    {t.get('demand', 0):>10} views  [{t.get('theme', '?')}] {t['topic']}")
+            log(f"    #{t['ai_rank'] + 1:<2} {t.get('demand', 0):>10} views  [{t.get('theme', '?')}] {t['topic']}")
     # variety: a theme used in the last two videos goes after the others (YouTube dislikes repetitive channels)
     last2 = {h.get("theme") for h in history[-2:] if h.get("theme")}
     ideas.sort(key=lambda t: t.get("theme") in last2)
@@ -118,6 +137,7 @@ def main() -> None:
         from .util import load_history as load_news_history
         learn.update_stats(yt, history)
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
+        learn.instagram_stats()
         learn.maybe_write_playbook(brain, load_news_history() + history)
     except Exception as exc:
         log(f"  learning step skipped: {exc}")
@@ -131,22 +151,25 @@ def main() -> None:
         if not sources:
             log("  no encyclopedia article found, next topic")
             continue
+        variant, size = length_variant(cfg, history)
+        lo, hi = size["words"]
+        log(f"  length: {variant} ({lo}-{hi} words)")
         script, feedback = None, ""
         for attempt in range(3):
             try:
-                draft = brain.write_curiosity(pick, sources, feedback)
+                draft = brain.write_curiosity(pick, sources, feedback, words=(lo, hi))
             except Exception as exc:
                 log(f"  could not write it: {exc}")
                 break
             n_words = sum(len(sc["narration"].split()) for sc in draft["scenes"])
-            if n_words < int(cur.get("min_words", 115)):
-                feedback = (f"- The narration has only {n_words} words; it must have 125-140 (about 60 seconds). "
+            if n_words < int(size.get("min", lo - 10)):
+                feedback = (f"- The narration has only {n_words} words; it must have {lo}-{hi}. "
                             "Explain the WHY in more depth with more facts from the sources; do not repeat sentences.")
                 log(f"  draft {attempt + 1} too short ({n_words} words), asking for a longer one")
                 continue
-            if n_words > int(cur.get("max_words", 150)):
-                feedback = (f"- The narration has {n_words} words; it must have 125-140 so the video lasts about "
-                            "60 seconds. Cut the least important details; keep the hook and the key dates.")
+            if n_words > int(size.get("max", hi + 10)):
+                feedback = (f"- The narration has {n_words} words; it must have {lo}-{hi}. "
+                            "Cut the least important details; keep the hook and the key dates.")
                 log(f"  draft {attempt + 1} too long ({n_words} words), asking for a shorter one")
                 continue
             check = brain.verify(draft, sources, compare_headline=False)
@@ -209,12 +232,16 @@ def main() -> None:
         video_id = youtube.upload(yt, out, script["title"], description, tags, "explained", cfg["privacy"],
                                   cfg.get("ai_disclosure", True), publish_at)
         log(f"  done: https://youtube.com/shorts/{video_id}")
+        if cur.get("playlist"):
+            youtube.add_to_playlist(yt, video_id, cur["playlist"],
+                                    "Why the world is the way it is: one surprising fact in about a minute.")
         history.append({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "topic": topic,
                         "title": script["title"], "video_id": video_id, "publish_at": publish_at, "slot": slot,
                         "sources": [s["link"] for s in sources], "hook": script["scenes"][0]["narration"],
                         "hook_score": hook_check["score"], "voice": voice_name, "seconds": round(duration, 1),
                         "demand": pick.get("demand"), "music": (assemble.LAST_MUSIC or {}).get("title"),
-                        "theme": pick.get("theme"), "category": "explained"})
+                        "theme": pick.get("theme"), "category": "explained", "length": variant,
+                        "words": sum(len(sc["narration"].split()) for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
         (OUTPUT / "ig.json").write_text(json.dumps({
             "title": script["title"], "slot": slot, "publish_at": publish_at, "video_id": video_id,

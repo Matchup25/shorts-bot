@@ -11,15 +11,15 @@ export const MapScene: React.FC<{ place: Place; index: number }> = ({ place, ind
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const ease = Easing.bezier(0.33, 1, 0.68, 1);
-  const turn = interpolate(frame, [0, 1.6 * fps], [0, 1], { ...clamp, easing: ease });
+  const turn = interpolate(frame, [0, 1.0 * fps], [0, 1], { ...clamp, easing: ease }); // fast: the first seconds decide
   const side = index % 2 === 0 ? 1 : -1;
   const start: [number, number] = [-place.lon + 75 * side, -place.lat * 0.3];
   let dLon = -place.lon - start[0];
   if (dLon > 180) dLon -= 360;
   if (dLon < -180) dLon += 360;
   const rotate: [number, number] = [start[0] + dLon * turn, start[1] + (-place.lat - start[1]) * turn];
-  const zoom = interpolate(frame, [0, 1.6 * fps, durationInFrames], [0.95, 1.55, 1.75], clamp);
-  const hl = interpolate(frame, [1.2 * fps, 1.8 * fps], [0, 1], clamp);
+  const zoom = interpolate(frame, [0, 1.0 * fps, durationInFrames], [1.05, 1.55, 1.75], clamp);
+  const hl = interpolate(frame, [0.4 * fps, 0.9 * fps], [0, 1], clamp);
   const pulse = (frame % Math.round(1.2 * fps)) / (1.2 * fps);
   const global = isGlobalPlace(place);
   const size = 980;
@@ -45,7 +45,7 @@ export const MapScene: React.FC<{ place: Place; index: number }> = ({ place, ind
 export const PlaceLabel: React.FC<{ place: Place }> = ({ place }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const a = interpolate(frame, [1.2 * fps, 1.8 * fps], [0, 1], clamp);
+  const a = interpolate(frame, [0.4 * fps, 0.9 * fps], [0, 1], clamp);
   const global = isGlobalPlace(place);
   return (
     <div

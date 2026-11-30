@@ -155,3 +155,25 @@ def upload(yt, video_path: str, title: str, description: str, tags: list, catego
         if status:
             log(f"  uploading… {int(status.progress() * 100)}%")
     return response["id"]
+
+
+def add_to_playlist(yt, video_id: str, title: str, description: str = "") -> None:
+    """Put the video in the channel's playlist with this title (created the first time). Never fatal."""
+    try:
+        pl_id = None
+        req = yt.playlists().list(part="snippet", mine=True, maxResults=50)
+        while req is not None and not pl_id:
+            res = req.execute()
+            pl_id = next((p["id"] for p in res.get("items", []) if p["snippet"]["title"] == title), None)
+            req = yt.playlists().list_next(req, res)
+        if not pl_id:
+            pl_id = yt.playlists().insert(part="snippet,status", body={
+                "snippet": {"title": title, "description": description},
+                "status": {"privacyStatus": "public"}}).execute()["id"]
+            log(f"  playlist '{title}' created")
+        yt.playlistItems().insert(part="snippet", body={"snippet": {
+            "playlistId": pl_id, "position": 0,
+            "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+        log(f"  added to the playlist '{title}'")
+    except Exception as exc:
+        log(f"  playlist step skipped: {str(exc)[:160]}")

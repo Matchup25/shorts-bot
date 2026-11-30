@@ -92,6 +92,7 @@ def instagram_stats() -> None:
                     h["media_id"] = ids.get(h["permalink"].rstrip("/"))
         except Exception as exc:
             log(f"  could not look up Reel ids: {exc}")
+    insights_ok = True
     for h in hist[-60:]:
         if not h.get("media_id"):
             continue
@@ -101,6 +102,15 @@ def instagram_stats() -> None:
                 d = r.json()
                 h["stats"] = {"likes": d.get("like_count"), "comments": d.get("comments_count"),
                               "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")}
+                if insights_ok:
+                    ins = instagram._call("GET", f"{acc['api']}/{h['media_id']}/insights", token,
+                                          metric="views,reach")
+                    if ins.ok:
+                        for m in ins.json().get("data", []):
+                            h["stats"][m["name"]] = (m.get("values") or [{}])[0].get("value")
+                    else:
+                        insights_ok = False   # the token has no insights permission: skip for the other Reels
+                        log(f"  Reel views not available: {ins.text[:160]}")
         except Exception:
             continue
     path.write_text(json.dumps(hist, indent=1, ensure_ascii=False))
@@ -129,6 +139,9 @@ def _table(history: list) -> list:
             "views_7d": (h["stats"].get("7d") or {}).get("view"),
             "avg_pct_watched": (h.get("retention") or {}).get("avg_pct"),
             "ig_likes": (ig.get(h.get("video_id")) or {}).get("likes"),
+            "ig_views": (ig.get(h.get("video_id")) or {}).get("views"),
+            "length_test": h.get("length"),
+            "theme": h.get("theme"),
         })
     return rows
 

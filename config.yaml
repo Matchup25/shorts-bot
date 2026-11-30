@@ -22,7 +22,7 @@ publish_times:
   - "19:00"
 
 # Instagram stories ("LAST MINUTE" / "DID YOU KNOW?", alternating), Zurich time
-story_times: ["06:47", "09:47", "12:47", "15:47", "18:47", "21:47"]  # = the wake-ups of the cron-job.org timer
+story_times: ["12:47", "15:47", "18:47", "21:47", "00:47", "03:47"]   # Zurich time = 06:47-21:47 in New York (US audience)  # = the wake-ups of the cron-job.org timer
 
 # Weekly show (every Sunday): number of stories and time it goes live
 weekly_stories: 15
@@ -104,12 +104,18 @@ curiosity:
   enabled: true
   # the four daily videos (Nov 30: the channel switched from news to curiosities only)
   start_date: "2026-11-27"   # first video Nov 27 at 21:00 (today the free AI allowances were used up by tests)
-  publish_times: ["07:00", "13:00", "19:00", "21:00"]
+  # US prime times (37% of viewers are in the US): 07:00, 12:00, 19:00, 22:00 New York time
+  # = 13:00, 18:00, 01:00, 04:00 in Zurich. Times below are in the timezone just under.
+  publish_times: ["07:00", "12:00", "19:00", "22:00"]
+  timezone: America/New_York
   instagram_tags: ["#didyouknow", "#facts"]
   themes: [geography and borders, geopolitics, history, science and nature, space, economics and money,
            languages and culture, inventions and technology, the human body, cities and architecture]
-  min_words: 115        # Luca: curiosity videos must last about 60 s; 165-185 words gave 72-84 s,
-  max_words: 150        # so the script now asks for 125-140 words
+  # length test (Nov 30, one week): every other video is ~40 s instead of ~60 s; then keep the better one
+  lengths:
+    long: {words: [125, 140], min: 115, max: 150}    # ~60 s (165-185 words gave 72-84 s)
+    short: {words: [85, 100], min: 78, max: 110}     # ~40 s
+  playlist: "World Explained"
 
 # Nov 30: no more news Shorts (only World Explained curiosities, 4 a day). The weekly news show stays.
 news_shorts: false
