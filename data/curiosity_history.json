@@ -15,7 +15,25 @@
   "voice": "am_fenrir",
   "seconds": 83.8,
   "demand": 3267511,
-  "music": "The Forest Awakes"
+  "music": "The Forest Awakes",
+  "stats": {
+   "latest": {
+    "view": 348,
+    "like": 6,
+    "comment": 1,
+    "age_days": 2.77
+   },
+   "2d": {
+    "view": 348,
+    "like": 6,
+    "comment": 1
+   }
+  },
+  "retention": {
+   "views": 60,
+   "avg_pct": 62.9,
+   "avg_sec": 52
+  }
  },
  {
   "date": "2026-11-28T15:21",
@@ -33,7 +51,20 @@
   "voice": "af_bella",
   "seconds": 71.5,
   "demand": 23726837,
-  "music": "Syntheticity"
+  "music": "Syntheticity",
+  "stats": {
+   "latest": {
+    "view": 23,
+    "like": 0,
+    "comment": 1,
+    "age_days": 1.77
+   },
+   "1d": {
+    "view": 23,
+    "like": 0,
+    "comment": 1
+   }
+  }
  },
  {
   "date": "2026-11-29T15:04",
@@ -51,12 +82,46 @@
   "voice": "bm_george",
   "seconds": 76.9,
   "demand": 2083448,
-  "music": "Destiny"
+  "music": "Destiny",
+  "stats": {
+   "latest": {
+    "view": 1,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.77
+   }
+  }
  },
  {
   "date": "2026-11-30T09:50",
   "slot": "2026-11-30T12:00:00Z",
   "topic": "(slot left to the last news Short)",
   "skipped": true
+ },
+ {
+  "date": "2026-11-30T14:32",
+  "topic": "Why is Christmas celebrated on December 25th?",
+  "title": "Why Is Christmas December 25th?",
+  "video_id": "VQ1HTfsTxNk",
+  "publish_at": "2026-11-30T17:00:00Z",
+  "slot": "2026-11-30T17:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christmas",
+   "https://en.wikipedia.org/wiki/Twelve_Days_of_Christmas"
+  ],
+  "hook": "Why is Christmas celebrated on December twenty-fifth?",
+  "hook_score": 42.2,
+  "voice": "am_michael",
+  "seconds": 38.9,
+  "demand": 738745,
+  "music": "Deeper",
+  "theme": "history",
+  "category": "explained",
+  "length": "short",
+  "words": 86,
+  "seasonal": true,
+  "question": "Guess: in what year was the Chronograph of 354 written in Rome? 👇",
+  "answer": "336",
+  "facts": "Why is Christmas celebrated on December twenty-fifth? Early church records from the second century show Christians remembered the birth of Jesus, but did not agree on a set date. The earliest document placing the birth on December twenty-fifth is the Chronograph of 354, written in Rome in 336. This date matched the Roman winter solstice and the festival of Sol Invictus, formalized by Pope Julius I between 337 and 352. Therefore, the church fixed this tradition, leading back to why December twenty-fifth remains our primary celebration."
  }
 ]
