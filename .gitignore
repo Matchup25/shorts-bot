@@ -7,3 +7,4 @@ __pycache__/
 video/public/run/
 video/node_modules/
 video/out/
+compilation_work/

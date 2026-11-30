@@ -1,5 +1,6 @@
-"""World Explained: one extra Short a day (21:00 Zurich) that teaches an evergreen curiosity about the world
-(odd borders, enclaves, why a territory belongs to a country, flags, time zones...).
+"""World Explained: four Shorts a day (US prime time) that each teach an evergreen curiosity about the world
+(odd borders, enclaves, why a territory belongs to a country, flags, time zones...), with seasonal topics
+before holidays (bot/occasions.py).
 
 Same channel and the same safeguards as the news Shorts: facts only from encyclopedia articles (research.py),
 strict fact-check, neutral wording; plus a globe that turns to the place. Also posted as an Instagram Reel.
@@ -88,10 +89,16 @@ def candidates(brain, history: list, yt) -> list:
     mine = [{"topic": t, "wikipedia": "", "query": t} for t in listed_topics() if _norm(t) not in done]
     if mine:
         return mine[:3]
+    from . import occasions
     cur = load_config().get("curiosity") or {}
     recent_themes = [h.get("theme") for h in history[-3:] if h.get("theme")]
-    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], cur.get("themes"), recent_themes)
+    # seasonal topics (Christmas, solstice...): at most one of the last four videos, i.e. about one a day
+    seasonal_ok = cur.get("seasonal", True) and not any(h.get("seasonal") for h in history[-3:])
+    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], cur.get("themes"), recent_themes,
+                                               occasions.upcoming(), seasonal_ok)
              if _norm(t["topic"]) not in done]
+    for t in ideas:
+        t["seasonal"] = seasonal_ok and str(t.get("seasonal")).lower() in {"true", "1", "yes"}
     for i, t in enumerate(ideas):
         t["ai_rank"] = i                     # the AI lists them from most to least fascinating
     if yt:
@@ -104,7 +111,8 @@ def candidates(brain, history: list, yt) -> list:
         # a week of data showed no link between YouTube search interest and our views: it only breaks ties
         ideas.sort(key=lambda t: t["ai_rank"] + 0.3 * t.get("demand_rank", 0))
         for t in ideas:
-            log(f"    #{t['ai_rank'] + 1:<2} {t.get('demand', 0):>10} views  [{t.get('theme', '?')}] {t['topic']}")
+            log(f"    #{t['ai_rank'] + 1:<2} {t.get('demand', 0):>10} views  [{t.get('theme', '?')}]"
+                f"{' (seasonal)' if t.get('seasonal') else ''} {t['topic']}")
     # variety: a theme used in the last two videos goes after the others (YouTube dislikes repetitive channels)
     last2 = {h.get("theme") for h in history[-2:] if h.get("theme")}
     ideas.sort(key=lambda t: t.get("theme") in last2)
@@ -139,6 +147,8 @@ def main() -> None:
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
         learn.instagram_stats()
         learn.maybe_write_playbook(brain, load_news_history() + history)
+        from . import compilation
+        compilation.update_stats(yt)
     except Exception as exc:
         log(f"  learning step skipped: {exc}")
     forced = os.environ.get("FORCE_TOPIC", "").strip()
@@ -241,13 +251,22 @@ def main() -> None:
                         "hook_score": hook_check["score"], "voice": voice_name, "seconds": round(duration, 1),
                         "demand": pick.get("demand"), "music": (assemble.LAST_MUSIC or {}).get("title"),
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
-                        "words": sum(len(sc["narration"].split()) for sc in script["scenes"])})
+                        "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
+                        "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
+                        "answer": script.get("answer", ""),
+                        "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
         (OUTPUT / "ig.json").write_text(json.dumps({
             "title": script["title"], "slot": slot, "publish_at": publish_at, "video_id": video_id,
             "video": os.path.basename(out), "caption": caption, "question": script.get("question", ""),
+            "cover_ms": 1500,   # Reel cover: the opening question on screen (Instagram grid)
         }, ensure_ascii=False, indent=1), encoding="utf-8")
         summary(f"### ✅ World Explained: {script['title']}\n- https://youtube.com/shorts/{video_id}\n- Topic: {topic}")
+        try:  # after the video is safe: answer viewers who replied to the quiz (YouTube, and Instagram if allowed)
+            from . import replies
+            replies.run(yt, brain, history)
+        except Exception as exc:
+            log(f"  replies skipped: {exc}")
         return
     sys.exit("No topic could be turned into a World Explained video this time.")
 

@@ -1,0 +1,97 @@
+name: Weekly compilation
+
+# Every Sunday: all the week's World Explained curiosities in ONE long 16:9 video with chapters, published at
+# 09:00 New York time (15:00 Zurich). No AI is used: it joins the Shorts kept in the "curiosity-archive" release.
+# Started by every wake-up of the Daily Short workflow (and by this timer as a backup); it only works when
+# bot/compilation.py says one is due. Settings: config.yaml -> compilation.
+on:
+  schedule:
+    - cron: "25 11,13,15,17 * * 0"
+  workflow_dispatch:
+    inputs:
+      test_mode:
+        description: "Test: build the video but do not upload it (kept as a download for 3 days)"
+        type: boolean
+        default: false
+      auto:
+        description: "Behave like a scheduled run"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compilation
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.due.outputs.due }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Is a compilation due?
+        id: due
+        env:
+          DRY_RUN: ${{ inputs.test_mode }}
+        run: pip install -q pyyaml requests && python -m bot.compilation --check
+
+  make:
+    needs: check
+    if: needs.check.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install video tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pyyaml requests pillow google-api-python-client google-auth
+
+      - name: Build and publish the compilation
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.test_mode }}
+        run: python -m bot.compilation
+
+      - name: Keep the test video for download
+        if: inputs.test_mode == true
+        uses: actions/upload-artifact@v4
+        with:
+          name: compilation-test
+          path: |
+            output/compilation_*.mp4
+            compilation_work/thumb.jpg
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Remember the compilation
+        if: success() && inputs.test_mode != true
+        run: |
+          [ -f data/compilation_history.json ] || exit 0
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          cp data/compilation_history.json /tmp/compilation_history.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m bot.savestate merge /tmp/compilation_history.json data/compilation_history.json
+            git add data/compilation_history.json
+            git commit -q -m "Published the weekly compilation" || exit 0
+            git push -q origin HEAD:main && break
+            sleep $((5 * i))
+          done

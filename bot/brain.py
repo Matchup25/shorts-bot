@@ -1,4 +1,5 @@
 """Agents 2-4 – editor, writer and fact-checker, powered by the free Gemini API."""
+import datetime as dt
 import json
 import re
 import time
@@ -336,7 +337,7 @@ the correction itself must be supported by the sources. Phrases that only announ
 OUR TITLE: {script['title']}
 OUR FIRST SENTENCE: {script['scenes'][0]['narration']}
 COMMENT QUESTION (must be neutral and must not assume facts that are not in the sources): {script.get('question', '')}
-HEADLINES ON SCREEN: {[sc['headline'] for sc in script['scenes']]}
+{f"OUR ANSWER TO THAT QUESTION (we reply with it to viewers' guesses): {script['answer']}" + chr(10) if script.get('answer') else ""}HEADLINES ON SCREEN: {[sc['headline'] for sc in script['scenes']]}
 NARRATION:
 {narration}
 
@@ -349,7 +350,7 @@ Do this:
    supported only if a source says the SAME thing with the SAME certainty and the SAME subject: a related problem,
    partial progress, an attempt, a claim or a prediction does NOT support "solved", "proved", "cured", "confirmed".
 {step3}
-4. Check the narration, headlines and question: any wrong number, name or date, anything unsupported, misleading,
+4. Check the narration, headlines, question and answer: any wrong number, name or date, anything unsupported, misleading,
    one-sided on politics, defamatory or unfair to a real person.{extra}
 
 Return JSON:
@@ -536,9 +537,18 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
         res = self.ask(prompt, temperature=0.9)
         return [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
 
-    def curiosity_topics(self, done: list, themes: list | None = None, avoid_themes: list | None = None) -> list:
+    def curiosity_topics(self, done: list, themes: list | None = None, avoid_themes: list | None = None,
+                         occasions: list | None = None, seasonal_ok: bool = True) -> list:
         """Evergreen curiosities for "World Explained" (the channel's only format since Nov 30)."""
         themes = themes or ["geography and borders", "history", "science and nature"]
+        if occasions and seasonal_ok:
+            season = (f"Today is {dt.date.today():%B} {dt.date.today().day}. Coming up for our viewers: "
+                      f"{'; '.join(occasions)}.\nMake 2 of the 10 topics SEASONAL: they explain the history, science or "
+                      "origin behind one of these occasions (e.g. why Christmas is on December 25, why the solstice is "
+                      "the shortest day), still with facts from one Wikipedia article. Mark them \"seasonal\": true and "
+                      "all the others \"seasonal\": false.\n")
+        else:
+            season = 'Mark every topic "seasonal": false.\n'
         prompt = f"""Propose 10 topics for one-minute YouTube Shorts that TEACH a surprising, evergreen fact about how
 the world works and WHY it is that way. Spread them over these themes: {", ".join(themes)}.
 Our viewers are mostly adults in the United States (then India and the UK). List the topics from the MOST to the
@@ -548,9 +558,9 @@ Good examples: why China has one time zone, why some houses sit in two countries
 why the Dead Sea is so salty, why money has serial numbers, why English spelling is so strange.
 Each topic must be explainable from one English Wikipedia article and must NOT be breaking news.
 Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious conflict; no medical advice.
-Already done (do not repeat, not even reworded): {"; ".join(done[-120:]) or "(none)"}
+{season}Already done (do not repeat, not even reworded): {"; ".join(done[-120:]) or "(none)"}
 {self._playbook()}Return JSON: {{"topics": [{{"topic": "<a question, e.g. Why is Kaliningrad part of Russia?>",
- "theme": "<one of the themes above>",
+ "theme": "<one of the themes above>", "seasonal": <true or false>,
  "wikipedia": "<exact English Wikipedia article title>",
  "query": "<2-4 words people type on YouTube>",
  "place": <null, or when the topic is about a specific place: {{"label": "<short label>", "country": "<English country
@@ -604,6 +614,8 @@ RULES
 - "question": a comment prompt people can answer in one word, a number or a name (max 15 words), like a quiz or a
   guess that the video does NOT answer, e.g. "Guess: how many time zones does Russia have? 👇" or "Which country
   would you add to this list? 👇". Never a yes/no "Would you...?" question.
+- "answer": the correct answer to the question in a few words, stated in the sources (we reply to viewers' guesses
+  with it), or "" if the question has no single right answer.
 - "claims": every factual claim used in the narration and title.
 
 SOURCES
@@ -611,7 +623,7 @@ SOURCES
 
 Return JSON:
 {{"title": "...", "category": "explained", "scenes": [{{"narration": "...", "headline": "...", "visual": {{...}}}}],
- "description": "...", "search_keywords": ["..."], "question": "...", "claims": ["..."]}}"""
+ "description": "...", "search_keywords": ["..."], "question": "...", "answer": "...", "claims": ["..."]}}"""
         raw = self.ask(prompt, temperature=0.7)
         for sc in raw.get("scenes", []) if isinstance(raw, dict) else []:
             vis = sc.get("visual") if isinstance(sc, dict) else None
@@ -706,5 +718,6 @@ def _normalise_script(script: dict) -> dict:
         "description": str(script.get("description", "")).strip(),
         "search_keywords": [str(k) for k in script.get("search_keywords", [])][:4],
         "question": str(script.get("question", "")).strip()[:140],
+        "answer": str(script.get("answer") or "").strip()[:120],
         "claims": script.get("claims", []),
     }

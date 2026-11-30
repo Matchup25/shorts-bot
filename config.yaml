@@ -116,6 +116,20 @@ curiosity:
     long: {words: [125, 140], min: 115, max: 150}    # ~60 s (165-185 words gave 72-84 s)
     short: {words: [85, 100], min: 78, max: 110}     # ~40 s
   playlist: "World Explained"
+  seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion
+
+# Every Sunday: the week's curiosities in ONE long 16:9 video with chapters (bot/compilation.py, no AI used).
+# Long videos build the 4,000/8,000 watch hours YouTube asks for (Shorts-feed views do not count).
+compilation:
+  enabled: true
+  start_date: "2026-11-30"
+  weekday: 6                  # Sunday (Monday = 0)
+  publish_time: "09:00"       # New York time = 15:00 Zurich (the weekly news show is at 13:00 New York)
+  timezone: America/New_York
+  min_videos: 8
+  max_videos: 30
+  keep_days: 28               # the Shorts' files are kept this long in the GitHub release "curiosity-archive"
+  playlist: "World Explained: the week in curiosities"
 
 # Nov 30: no more news Shorts (only World Explained curiosities, 4 a day). The weekly news show stays.
 news_shorts: false

@@ -1,6 +1,7 @@
 name: World Explained
 
-# One extra Short a day (21:00 Zurich): an evergreen curiosity about the world, also posted as a Reel.
+# Four Shorts a day (US prime time): evergreen curiosities about the world, also posted as Reels.
+# Each video is also kept in the GitHub release "curiosity-archive" for the Sunday compilation (compilation.yml).
 # Started by every wake-up of the Daily Short workflow (and by this timer as a backup); it makes a video only
 # when curiosity.publish_times is due. Settings: config.yaml -> curiosity.
 on:
@@ -141,6 +142,24 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+      - name: Keep the video for the Sunday compilation (GitHub release "curiosity-archive")
+        if: success() && inputs.test_mode != true && steps.make.outputs.published == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VID=$(python -c "import json;print(json.load(open('output/ig.json'))['video_id'])")
+          VIDEO=$(python -c "import json;print(json.load(open('output/ig.json'))['video'])")
+          gh release view curiosity-archive -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || \
+            gh release create curiosity-archive -R "$GITHUB_REPOSITORY" --prerelease --latest=false \
+              --title "World Explained archive" \
+              --notes "Files of the World Explained Shorts for the Sunday compilation; deleted after 28 days."
+          cp "output/$VIDEO" "/tmp/$VID.mp4"
+          for i in 1 2 3; do
+            gh release upload curiosity-archive "/tmp/$VID.mp4" -R "$GITHUB_REPOSITORY" --clobber && break
+            sleep 15
+          done
+
       - name: Save the test video on the test-output branch
         if: success() && inputs.test_mode == true
         run: |
@@ -158,12 +177,19 @@ jobs:
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
           mkdir -p /tmp/keep
-          for f in curiosity_history.json playbook.md ig_history.json; do [ -f "data/$f" ] && cp "data/$f" /tmp/keep/; done
+          for f in curiosity_history.json playbook.md ig_history.json replies.json compilation_history.json; do
+            [ -f "data/$f" ] && cp "data/$f" /tmp/keep/
+          done
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
-            for f in curiosity_history.json playbook.md; do [ -f "/tmp/keep/$f" ] && cp "/tmp/keep/$f" data/; done
-            [ -f /tmp/keep/ig_history.json ] && python -m bot.savestate merge /tmp/keep/ig_history.json data/ig_history.json
-            for f in data/curiosity_history.json data/playbook.md data/ig_history.json; do [ -f "$f" ] && git add "$f"; done
+            for f in curiosity_history.json playbook.md replies.json; do [ -f "/tmp/keep/$f" ] && cp "/tmp/keep/$f" data/; done
+            # merged, not copied: the Sunday compilation may have added its record in the meantime
+            for f in ig_history.json compilation_history.json; do
+              [ -f "/tmp/keep/$f" ] && python -m bot.savestate merge "/tmp/keep/$f" "data/$f"
+            done
+            for f in curiosity_history.json playbook.md ig_history.json replies.json compilation_history.json; do
+              [ -f "data/$f" ] && git add "data/$f"
+            done
             git commit -q -m "Published a World Explained Short" || exit 0
             git push -q origin HEAD:main && break
             sleep $((5 * i))
