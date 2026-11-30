@@ -106,3 +106,74 @@ export const ChannelBanner: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+const Bg: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 42%, #1E2747 0%, #0A0D18 72%)" }}>{children}</AbsoluteFill>
+);
+
+/** Profile picture options (800x800, shown as a circle). */
+export const AvatarOption: React.FC<{ v: number }> = ({ v }) => {
+  if (v === 1) {
+    // a real globe, one country lit up with a pin: the look of the videos
+    return (
+      <Bg>
+        <div style={{ position: "absolute", left: 80, top: 80 }}>
+          <BrandGlobe size={640} rotate={[-12, -36]} highlight={["Italy"]} pins={[{ lat: 41.9, lon: 12.5 }]} />
+        </div>
+      </Bg>
+    );
+  }
+  if (v === 2) {
+    // monogram
+    return (
+      <Bg>
+        <svg width={800} height={800} style={{ position: "absolute", inset: 0 }}>
+          <circle cx={400} cy={400} r={300} fill="none" stroke="rgba(255,210,63,0.25)" strokeWidth={6} />
+          <ellipse cx={400} cy={400} rx={150} ry={300} fill="none" stroke="rgba(255,210,63,0.18)" strokeWidth={5} />
+          <line x1={100} y1={400} x2={700} y2={400} stroke="rgba(255,210,63,0.18)" strokeWidth={5} />
+        </svg>
+        <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center",
+          fontFamily: HEAD, fontSize: 400, color: YELLOW, lineHeight: 1, marginTop: 24, letterSpacing: -6,
+          textShadow: "0 0 50px rgba(255,210,63,0.45)" }}>
+          W<span style={{ color: "white", fontSize: 300, marginLeft: 8 }}>?</span>
+        </div>
+      </Bg>
+    );
+  }
+  if (v === 3) {
+    // the original logo (yellow line globe in a viewfinder), with the blue dot of the new series
+    const g = "#FFD23F";
+    return (
+      <Bg>
+        <svg width={800} height={800} style={{ position: "absolute", inset: 0 }}>
+          {[[140, 140, 1, 1], [660, 140, -1, 1], [140, 660, 1, -1], [660, 660, -1, -1]].map(([x, y, sx, sy], i) => (
+            <path key={i} d={`M${x} ${y + 92 * sy} V${y} H${x + 92 * sx}`} fill="none" stroke="white" strokeWidth={20} strokeLinecap="round" strokeLinejoin="round" />
+          ))}
+          <circle cx={214} cy={214} r={20} fill={BLUE} />
+          <g fill="none" stroke={g} strokeWidth={22}>
+            <circle cx={400} cy={400} r={190} />
+            <ellipse cx={400} cy={400} rx={82} ry={190} />
+            <line x1={400} y1={210} x2={400} y2={590} />
+            <line x1={210} y1={400} x2={590} y2={400} />
+            <path d="M232 308 Q400 345 568 308" />
+            <path d="M232 492 Q400 455 568 492" />
+          </g>
+        </svg>
+      </Bg>
+    );
+  }
+  // v === 4: a map pin with the globe inside
+  return (
+    <Bg>
+      <svg width={800} height={800} style={{ position: "absolute", inset: 0 }}>
+        <defs>
+          <filter id="pinGlow"><feDropShadow dx="0" dy="0" stdDeviation="16" floodColor="#FFD23F" floodOpacity="0.55" /></filter>
+        </defs>
+        <path d="M400 690 C 330 590 205 470 205 345 A195 195 0 1 1 595 345 C 595 470 470 590 400 690 Z" fill={YELLOW} filter="url(#pinGlow)" />
+      </svg>
+      <div style={{ position: "absolute", left: 255, top: 200 }}>
+        <BrandGlobe size={290} rotate={[-15, -40]} highlight={[]} pins={[]} />
+      </div>
+    </Bg>
+  );
+};
