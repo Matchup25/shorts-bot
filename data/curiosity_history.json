@@ -52,5 +52,11 @@
   "seconds": 76.9,
   "demand": 2083448,
   "music": "Destiny"
+ },
+ {
+  "date": "2026-11-30T09:50",
+  "slot": "2026-11-30T12:00:00Z",
+  "topic": "(slot left to the last news Short)",
+  "skipped": true
  }
 ]

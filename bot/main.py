@@ -58,6 +58,9 @@ def rank_by_demand(yt, picks: list) -> list:
 def main() -> None:
     cfg = load_config()
     dry_run = os.environ.get("DRY_RUN", "").lower() == "true"
+    if cfg.get("news_shorts", True) is False and not dry_run:
+        log("News Shorts are switched off (config: news_shorts); the channel now posts World Explained.")
+        return
     history = load_history()
     used_links = {link for h in history for link in h.get("links", [])}
     OUTPUT.mkdir(exist_ok=True)

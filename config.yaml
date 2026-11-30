@@ -102,8 +102,16 @@ explainer:
 # flags, time zones...). Same channel, also posted as a Reel. Topics to do first: curiosity_topics.txt
 curiosity:
   enabled: true
+  # the four daily videos (Nov 30: the channel switched from news to curiosities only)
   start_date: "2026-11-27"   # first video Nov 27 at 21:00 (today the free AI allowances were used up by tests)
-  publish_times: ["21:00"]
-  instagram_tags: ["#geography", "#history"]
+  publish_times: ["07:00", "13:00", "19:00", "21:00"]
+  instagram_tags: ["#didyouknow", "#facts"]
+  themes: [geography and borders, geopolitics, history, science and nature, space, economics and money,
+           languages and culture, inventions and technology, the human body, cities and architecture]
   min_words: 115        # Luca: curiosity videos must last about 60 s; 165-185 words gave 72-84 s,
   max_words: 150        # so the script now asks for 125-140 words
+
+# Nov 30: no more news Shorts (only World Explained curiosities, 4 a day). The weekly news show stays.
+news_shorts: false
+# Instagram stories: only "DID YOU KNOW?" cards (no more "LAST MINUTE" news flashes)
+story_kinds: ["fact"]

@@ -75,14 +75,20 @@ def candidates(brain, history: list, yt) -> list:
     mine = [{"topic": t, "wikipedia": "", "query": t} for t in listed_topics() if _norm(t) not in done]
     if mine:
         return mine[:3]
-    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history]) if _norm(t["topic"]) not in done]
+    cur = load_config().get("curiosity") or {}
+    recent_themes = [h.get("theme") for h in history[-3:] if h.get("theme")]
+    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], cur.get("themes"), recent_themes)
+             if _norm(t["topic"]) not in done]
     if yt:
         for t in ideas:
             d = youtube.shorts_demand(yt, t.get("query") or t["topic"], hours=24 * 90)
             t["demand"] = d["views"] if d else 0
         ideas.sort(key=lambda t: t.get("demand", 0), reverse=True)
         for t in ideas:
-            log(f"    {t.get('demand', 0):>10} views  {t['topic']}")
+            log(f"    {t.get('demand', 0):>10} views  [{t.get('theme', '?')}] {t['topic']}")
+    # variety: a theme used in the last two videos goes after the others (YouTube dislikes repetitive channels)
+    last2 = {h.get("theme") for h in history[-2:] if h.get("theme")}
+    ideas.sort(key=lambda t: t.get("theme") in last2)
     return ideas[:4]
 
 
@@ -106,6 +112,15 @@ def main() -> None:
 
     brain = Brain(cfg)
     yt = youtube.service()
+    # learn from the results (views, watch time) of the videos so far
+    try:
+        from . import learn
+        from .util import load_history as load_news_history
+        learn.update_stats(yt, history)
+        HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
+        learn.maybe_write_playbook(brain, load_news_history() + history)
+    except Exception as exc:
+        log(f"  learning step skipped: {exc}")
     forced = os.environ.get("FORCE_TOPIC", "").strip()
     picks = [{"topic": forced, "wikipedia": "", "query": forced}] if forced else candidates(brain, history, yt)
 
@@ -173,7 +188,7 @@ def main() -> None:
                           "AI-generated images (FLUX)" if "AI" in (m or {}).get("credit", "") else ""
                           for m in media_list} - {""})
         description = (
-            "🌍 World Explained: a new curiosity about our world every evening at 21:00 CET.\n\n"
+            "🌍 World Explained: why the world is the way it is, 4 new curiosities every day.\n\n"
             f"{script['description']}\n\n"
             + (f"💬 {script['question']}\n\n" if script.get("question") else "")
             + "Sources (Wikipedia, CC BY-SA):\n" + "\n".join(f"• {s['title']}: {s['link']}" for s in sources)
@@ -198,7 +213,8 @@ def main() -> None:
                         "title": script["title"], "video_id": video_id, "publish_at": publish_at, "slot": slot,
                         "sources": [s["link"] for s in sources], "hook": script["scenes"][0]["narration"],
                         "hook_score": hook_check["score"], "voice": voice_name, "seconds": round(duration, 1),
-                        "demand": pick.get("demand"), "music": (assemble.LAST_MUSIC or {}).get("title")})
+                        "demand": pick.get("demand"), "music": (assemble.LAST_MUSIC or {}).get("title"),
+                        "theme": pick.get("theme"), "category": "explained"})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
         (OUTPUT / "ig.json").write_text(json.dumps({
             "title": script["title"], "slot": slot, "publish_at": publish_at, "video_id": video_id,

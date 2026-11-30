@@ -65,7 +65,9 @@ def uses_slots(cfg: dict) -> bool:
 
 if __name__ == "__main__":
     cfg = load_config()
-    if not uses_slots(cfg):
+    if cfg.get("news_shorts", True) is False and os.environ.get("DRY_RUN", "").lower() != "true":
+        due, why = False, "news Shorts are switched off (config: news_shorts)"
+    elif not uses_slots(cfg):
         due, why = True, "test run or chosen privacy"
     else:
         slot, publish_at = choose(cfg, load_history(), is_manual())

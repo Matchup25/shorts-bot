@@ -122,7 +122,9 @@ def _table(history: list) -> list:
         rows.append({
             "title": h.get("title"), "category": h.get("category"), "hook": h.get("hook"),
             "seconds": h.get("seconds"), "slot_utc": (h.get("slot") or "")[11:16],
-            "youtube_demand_views": (h.get("demand") or {}).get("views"),
+            "youtube_demand_views": (h["demand"].get("views") if isinstance(h.get("demand"), dict)
+                                     else h.get("demand")),
+            "series": "World Explained (curiosity)" if h.get("topic") else "news",
             "views_2d": two["view"], "likes_2d": two["like"], "comments_2d": two["comment"],
             "views_7d": (h["stats"].get("7d") or {}).get("view"),
             "avg_pct_watched": (h.get("retention") or {}).get("avg_pct"),
@@ -147,14 +149,15 @@ def maybe_write_playbook(brain, history: list) -> bool:
         if fresh and old_n.isdigit() and len(rows) < int(old_n) + 5:
             return False
     rows.sort(key=lambda r: r["views_2d"], reverse=True)
-    prompt = f"""You analyse the results of our YouTube Shorts news channel. Each row is one of our videos with its
+    prompt = f"""You analyse the results of our YouTube Shorts channel (it posted news first and now posts only
+"World Explained" curiosities: evergreen facts that teach why the world is the way it is). Each row is one of our videos with its
 numbers after 2 days (and 7 days when available), the share of the video people watched, Instagram likes, and how
 much YouTube was watching the topic when we picked it.
 
 {json.dumps(rows, ensure_ascii=False)}
 
-Write at most 8 short, concrete rules that would help us choose stories and write titles and first sentences that
-get more views ON THIS CHANNEL. Only state what the numbers really support; when the data is too thin for a point,
+Write at most 8 short, concrete rules that would help us choose TOPICS and write titles and first sentences that
+get more views ON THIS CHANNEL (weigh the curiosity videos most, they are the channel's future). Only state what the numbers really support; when the data is too thin for a point,
 leave it out. Never suggest anything misleading, sensational beyond the facts, or one-sided on politics.
 Return JSON: {{"rules": ["..."], "best_examples": ["<title of a top video>", "..."]}}"""
     try:

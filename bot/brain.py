@@ -536,34 +536,46 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
         res = self.ask(prompt, temperature=0.9)
         return [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
 
-    def curiosity_topics(self, done: list) -> list:
-        """Evergreen geography/geopolitics curiosities for the evening "World Explained" video."""
+    def curiosity_topics(self, done: list, themes: list | None = None, avoid_themes: list | None = None) -> list:
+        """Evergreen curiosities for "World Explained" (the channel's only format since Nov 30)."""
+        themes = themes or ["geography and borders", "history", "science and nature"]
         prompt = f"""Propose 10 topics for one-minute YouTube Shorts that TEACH a surprising, evergreen fact about how
-the world is organised: odd borders, enclaves and exclaves, why a territory belongs to a country, capitals, flags,
-time zones, straits and canals, tiny or unusual countries, how a historic treaty still shapes a map today, etc.
+the world works and WHY it is that way. Spread them over these themes: {", ".join(themes)}.
+{"Prefer themes OTHER than these (used in the last videos): " + ", ".join(avoid_themes) + "." if avoid_themes else ""}
+Good examples: why China has one time zone, why some houses sit in two countries, why Saint Martin is split,
+why the Dead Sea is so salty, why money has serial numbers, why English spelling is so strange.
 Each topic must be explainable from one English Wikipedia article and must NOT be breaking news.
-Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious conflict.
-Already done (do not repeat, not even reworded): {"; ".join(done[-80:]) or "(none)"}
-Return JSON: {{"topics": [{{"topic": "<a question, e.g. Why is Kaliningrad part of Russia?>",
- "wikipedia": "<exact English Wikipedia article title, e.g. Kaliningrad Oblast>",
- "query": "<2-4 words people type on YouTube, e.g. kaliningrad russia>",
- "place": {{"label": "<short place label, e.g. Kaliningrad, Russia>", "country": "<English country name>",
-            "lat": <latitude>, "lon": <longitude>}}}}]}}"""
+Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious conflict; no medical advice.
+Already done (do not repeat, not even reworded): {"; ".join(done[-120:]) or "(none)"}
+{self._playbook()}Return JSON: {{"topics": [{{"topic": "<a question, e.g. Why is Kaliningrad part of Russia?>",
+ "theme": "<one of the themes above>",
+ "wikipedia": "<exact English Wikipedia article title>",
+ "query": "<2-4 words people type on YouTube>",
+ "place": <null, or when the topic is about a specific place: {{"label": "<short label>", "country": "<English country
+           name>", "lat": <latitude>, "lon": <longitude>}}>}}]}}"""
         res = self.ask(prompt, temperature=0.95)
         return [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
 
     def write_curiosity(self, topic: dict, sources: list, feedback: str = "") -> dict:
         """One-minute Short that teaches the 'why' behind a curiosity about the world."""
-        place = topic.get("place") or {}
+        place = topic.get("place") if isinstance(topic.get("place"), dict) and topic["place"].get("country") else {}
+        if place:
+            map_rule = (f'- Scene 1 visual is a map: {{"kind": "map", "place": {json.dumps(place)}}}\n'
+                        "  You may use ONE more map scene later for another place that matters to the story (English "
+                        "country name, correct latitude and longitude).")
+        else:
+            map_rule = ("- Use a map scene ({\"kind\": \"map\", \"place\": {\"label\": \"...\", \"country\": \"<English "
+                        "country name>\", \"lat\": 0, \"lon\": 0}}) only if a specific place matters to the story; "
+                        "otherwise every scene is a media or stat scene.")
         source_block = "\n\n".join(f"SOURCE {i+1} ({s['source']}): {s['title']}\n{s['text'][:9000]}"
                                     for i, s in enumerate(sources))
         fix = f"\nA fact-checker rejected your previous draft. Fix these problems:\n{feedback}\n" if feedback else ""
-        prompt = f"""Write a one-minute YouTube Short for "World Explained", the evening series of an English channel.
+        prompt = f"""Write a one-minute YouTube Short for "World Explained", the series of an English channel.
 It must TEACH something: the history, geography, law or economics that explains the curiosity, not just state it.
 TOPIC: {topic['topic']}
 Use ONLY facts stated in the sources below; never invent numbers, dates or names.
 Be strictly neutral: if a territory or name is disputed, say who claims what, without taking sides or judging.
-{fix}
+{fix}{self._playbook()}
 RULES
 - 6 or 7 scenes. Total narration 125-140 words (the video must last about 60 seconds, not more). Simple words,
   short sentences.
@@ -572,9 +584,7 @@ RULES
 - Then explain step by step WHY (cause -> consequence), with at least two concrete dates, numbers or names
   from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops).
 - "headline" for each scene: 2-4 words in capitals-friendly style (e.g. "A 1945 DECISION", "CUT OFF BY LAND").
-- Scene 1 visual is a map: {{"kind": "map", "place": {json.dumps(place) if place else '{"label": "...", "country": "...", "lat": 0, "lon": 0}'}}}
-  You may use ONE more map scene later for another place that matters to the story (English country name,
-  correct latitude and longitude).
+{map_rule}
 - Other scenes: {{"kind": "media",
    "footage": "<2-3 common words a stock video site has, e.g. 'baltic sea coast', 'old treaty document', 'border crossing'>",
    "footage2": "<a DIFFERENT 2-3 word stock search for a second shot>",

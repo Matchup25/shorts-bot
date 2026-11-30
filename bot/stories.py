@@ -48,7 +48,8 @@ def due_slot(cfg: dict, hist: list, now: dt.datetime) -> tuple[str, str] | None:
             t = dt.datetime(date.year, date.month, date.day, h, m, tzinfo=tz)
             key = t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
             if t <= now < t + WINDOW and key not in done:
-                return key, KINDS[i % len(KINDS)]
+                kinds = [k for k in (cfg.get("story_kinds") or KINDS) if k in KINDS] or KINDS
+                return key, kinds[i % len(kinds)]
     return None
 
 
@@ -203,7 +204,7 @@ def main() -> None:
     now = dt.datetime.now(dt.timezone.utc)
     slot = due_slot(cfg, hist, now)
     if args.force or args.dry:
-        slot = (now.strftime("%Y-%m-%dT%H:%MZ") + "-manual", args.kind or "last_minute")
+        slot = (now.strftime("%Y-%m-%dT%H:%MZ") + "-manual", args.kind or (cfg.get("story_kinds") or KINDS)[0])
     if not slot:
         log("No story due right now.")
         return
@@ -211,7 +212,7 @@ def main() -> None:
     log(f"Story for {key} ({kind})")
     brain = Brain(cfg)
     used = {h.get("link") for h in hist} | {link for h in load_history() for link in h.get("links", [])}
-    for attempt in range(2):
+    for attempt in range(3 if kind == "fact" else 2):
         picked = choose(brain, cfg, kind, used)
         if not picked:
             log("  nothing suitable found")
@@ -223,7 +224,8 @@ def main() -> None:
         used.add(story["link"])
         picked = None
     if not picked:
-        if kind == "fact" and not args.kind:  # no good fact: a news flash instead
+        if kind == "fact" and not args.kind and "last_minute" in (cfg.get("story_kinds") or KINDS):
+            # no good fact: a news flash instead (only when news flashes are allowed)
             kind = "last_minute"
             picked = choose(brain, cfg, kind, used)
             if picked and not check(brain, *picked):
