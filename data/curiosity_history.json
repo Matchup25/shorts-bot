@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 3.66
+    "age_days": 4.03
    },
    "2d": {
     "view": 348,
@@ -30,8 +30,8 @@
    }
   },
   "retention": {
-   "views": 335,
-   "avg_pct": 64.3,
+   "views": 348,
+   "avg_pct": 63.3,
    "avg_sec": 53
   }
  },
@@ -57,7 +57,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 2.66
+    "age_days": 3.03
    },
    "1d": {
     "view": 23,
@@ -71,9 +71,9 @@
    }
   },
   "retention": {
-   "views": 18,
-   "avg_pct": 22.6,
-   "avg_sec": 16
+   "views": 23,
+   "avg_pct": 19.7,
+   "avg_sec": 14
   }
  },
  {
@@ -95,16 +95,26 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 5,
+    "view": 7,
     "like": 0,
     "comment": 1,
-    "age_days": 1.66
+    "age_days": 2.03
    },
    "1d": {
     "view": 4,
     "like": 0,
     "comment": 1
+   },
+   "2d": {
+    "view": 7,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 0,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -140,10 +150,15 @@
   "facts": "Why is Christmas celebrated on December twenty-fifth? Early church records from the second century show Christians remembered the birth of Jesus, but did not agree on a set date. The earliest document placing the birth on December twenty-fifth is the Chronograph of 354, written in Rome in 336. This date matched the Roman winter solstice and the festival of Sol Invictus, formalized by Pope Julius I between 337 and 352. Therefore, the church fixed this tradition, leading back to why December twenty-fifth remains our primary celebration.",
   "stats": {
    "latest": {
-    "view": 39,
-    "like": 5,
+    "view": 46,
+    "like": 7,
     "comment": 1,
-    "age_days": 0.78
+    "age_days": 1.16
+   },
+   "1d": {
+    "view": 46,
+    "like": 7,
+    "comment": 1
    }
   }
  },
@@ -174,10 +189,10 @@
   "facts": "In 1868, New Zealand adopted a standard time 11 hours and 30 minutes ahead of GMT. While most global regions use whole hourly offsets from Coordinated Universal Time, others deviate by half or quarter hours. On November 2, 1868, New Zealand adopted a standard time based on longitude 172 degrees 30 minutes east, giving an 11 hour 30 minute offset. By 1929, the majority of countries adopted hourly zones, though countries like India and Myanmar kept a 30 minute offset. Nepal was the last country to adopt a standard offset, shifting slightly to UTC plus 05:45 in 1986. Also, parts of Western Australia and South Australia use UTC plus 08:45, a practice dating back to at least 1935. These regional variations developed because areas kept local offsets instead of strict hourly zones, explaining why some time zones change by 30 or 45 minutes.",
   "stats": {
    "latest": {
-    "view": 9,
+    "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 0.37
+    "age_days": 0.74
    }
   }
  },
@@ -208,10 +223,10 @@
   "facts": "Why are letters on keyboards arranged in QWERTY order? In October 1867, Christopher Latham Sholes filed a patent for an early writing machine with alphabetical keys. In 1873, James Densmore sold the manufacturing rights for the Sholes and Glidden typewriter to E. Remington and Sons. Remington mechanics finalized the layout, placing the R key where the period key was to help salesmen. The layout became popular with the Remington No. 2 of 1878 and remains the standard today.",
   "stats": {
    "latest": {
-    "view": 10,
+    "view": 17,
     "like": 1,
     "comment": 1,
-    "age_days": 0.25
+    "age_days": 0.62
    }
   }
  },
@@ -239,6 +254,40 @@
   "seasonal": false,
   "question": "Guess: What is the spin-orbit resonance ratio of the planet Mercury? 👇",
   "answer": "3:2",
-  "facts": "Have you ever wondered why we only see one side of the Moon? It all comes down to gravity. Earth's gravitational force pulls stronger on the Moon's near side than its far side. This gravitational gradient stretches the Moon slightly out of shape, creating two distinct tidal bulges across its surface. Because the Moon was spinning faster, these bulges shifted out of alignment, allowing Earth's gravity to exert a constant slowing torque. Over millions of years, this process slowed the Moon's rotation period to match its orbital period of 27.3 Earth days. Known as tidal locking, this interaction is even lengthening Earth's day from 6 hours over 4.5 billion years. With rotation and orbit now in total harmony, the Moon locks its face toward Earth, forcing us to ask..."
+  "facts": "Have you ever wondered why we only see one side of the Moon? It all comes down to gravity. Earth's gravitational force pulls stronger on the Moon's near side than its far side. This gravitational gradient stretches the Moon slightly out of shape, creating two distinct tidal bulges across its surface. Because the Moon was spinning faster, these bulges shifted out of alignment, allowing Earth's gravity to exert a constant slowing torque. Over millions of years, this process slowed the Moon's rotation period to match its orbital period of 27.3 Earth days. Known as tidal locking, this interaction is even lengthening Earth's day from 6 hours over 4.5 billion years. With rotation and orbit now in total harmony, the Moon locks its face toward Earth, forcing us to ask...",
+  "stats": {
+   "latest": {
+    "view": 4,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.36
+   }
+  }
+ },
+ {
+  "date": "2026-12-01T20:58",
+  "topic": "Why is the winter solstice the shortest day of the year?",
+  "title": "Why Winter Solstice Has the Shortest Day",
+  "video_id": "xWSkd8rEXJ0",
+  "publish_at": "2026-12-02T00:00:00Z",
+  "slot": "2026-12-02T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Winter_solstice",
+   "https://en.wikipedia.org/wiki/Summer_solstice"
+  ],
+  "hook": "This is why the winter solstice is the shortest day.",
+  "hook_score": 20.4,
+  "voice": "bm_george",
+  "seconds": 39.5,
+  "demand": 488999,
+  "music": "Defiance",
+  "theme": "science and nature",
+  "category": "explained",
+  "length": "short",
+  "words": 90,
+  "seasonal": true,
+  "question": "Guess: in what year did Emperor Aurelian establish Dies Natalis Solis Invicti? 👇",
+  "answer": "274",
+  "facts": "This is why the winter solstice is the shortest day. This occurs when Earth's pole reaches its maximum tilt away from the Sun, on December 21 or 22 in the north. During this event, that hemisphere experiences its lowest solar arc, longest night, and shortest period of daylight. Ancient cultures marked this turning point, including the Romans who celebrated the festival Dies Natalis Solis Invicti on December 25 in AD 274. Because daylight hours stop decreasing here and begin to increase again, cultures celebrated the symbolic rebirth of the Sun."
  }
 ]
