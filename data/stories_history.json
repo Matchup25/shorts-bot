@@ -430,5 +430,14 @@
   "link": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
   "headline": "AI wig adjustments aren't hurting cinema, says director.",
   "media_id": "17981077218141087"
+ },
+ {
+  "slot": "2026-12-01T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-01T20:48+00:00",
+  "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+  "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+  "headline": "AI model cracks complex UK cyber test in hours.",
+  "media_id": "17921851650531814"
  }
 ]
