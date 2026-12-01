@@ -439,5 +439,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
   "headline": "AI model cracks complex UK cyber test in hours.",
   "media_id": "17921851650531814"
+ },
+ {
+  "slot": "2026-12-01T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-01T23:47+00:00",
+  "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+  "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+  "headline": "Ghana is changing a banknote that featured the wrong sister",
+  "media_id": "18036177014858416"
  }
 ]
