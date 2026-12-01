@@ -403,5 +403,14 @@
   "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
   "headline": "Netflix was fined €400,000 over a Michelangelo’s David joke",
   "media_id": "18098965961679534"
+ },
+ {
+  "slot": "2026-12-01T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-01T02:47+00:00",
+  "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+  "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+  "headline": "DOES DOT PLAN DROP RAIL CROSSING STOPS FOR BUSES?",
+  "media_id": "18092988974277444"
  }
 ]
