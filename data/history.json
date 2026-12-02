@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 10.03
+        "age_days": 10.16
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 9.87
+        "age_days": 9.99
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 9.37
+        "age_days": 9.49
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 9.12
+        "age_days": 9.24
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 8.87
+        "age_days": 8.99
       },
       "1d": {
         "view": 87,
@@ -352,10 +352,10 @@
     },
     "stats": {
       "latest": {
-        "view": 94,
+        "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 8.37
+        "age_days": 8.49
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 188,
         "like": 1,
         "comment": 1,
-        "age_days": 8.12
+        "age_days": 8.24
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 7.99
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 141,
         "like": 1,
         "comment": 1,
-        "age_days": 7.37
+        "age_days": 7.49
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 137,
         "like": 0,
         "comment": 1,
-        "age_days": 7.12
+        "age_days": 7.24
       },
       "1d": {
         "view": 115,
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 6.99
       },
       "1d": {
         "view": 39,
@@ -896,7 +896,7 @@
         "view": 950,
         "like": 7,
         "comment": 2,
-        "age_days": 6.37
+        "age_days": 6.49
       },
       "1d": {
         "view": 921,
@@ -983,7 +983,7 @@
         "view": 181,
         "like": 2,
         "comment": 1,
-        "age_days": 6.12
+        "age_days": 6.24
       },
       "1d": {
         "view": 113,
@@ -1073,7 +1073,7 @@
         "view": 106,
         "like": 2,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 5.99
       },
       "1d": {
         "view": 83,
@@ -1150,7 +1150,7 @@
         "view": 324,
         "like": 0,
         "comment": 5,
-        "age_days": 5.37
+        "age_days": 5.49
       },
       "1d": {
         "view": 228,
@@ -1243,7 +1243,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.24
       },
       "1d": {
         "view": 1,
@@ -1332,7 +1332,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 4.99
       },
       "1d": {
         "view": 48,
@@ -1418,7 +1418,7 @@
         "view": 734,
         "like": 1,
         "comment": 1,
-        "age_days": 4.37
+        "age_days": 4.49
       },
       "1d": {
         "view": 637,
@@ -1511,7 +1511,7 @@
         "view": 37,
         "like": 0,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.24
       },
       "1d": {
         "view": 35,
@@ -1595,7 +1595,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 3.99
       },
       "1d": {
         "view": 68,
@@ -1680,7 +1680,7 @@
         "view": 92,
         "like": 0,
         "comment": 1,
-        "age_days": 3.37
+        "age_days": 3.49
       },
       "1d": {
         "view": 81,
@@ -1769,7 +1769,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 3.12
+        "age_days": 3.24
       },
       "2d": {
         "view": 49,
@@ -1853,7 +1853,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 2.99
       },
       "2d": {
         "view": 96,
@@ -1917,7 +1917,7 @@
         "view": 63,
         "like": 0,
         "comment": 1,
-        "age_days": 2.37
+        "age_days": 2.49
       },
       "2d": {
         "view": 62,
@@ -2005,7 +2005,7 @@
         "view": 210,
         "like": 2,
         "comment": 3,
-        "age_days": 2.12
+        "age_days": 2.24
       },
       "1d": {
         "view": 207,
@@ -2094,7 +2094,7 @@
         "view": 5,
         "like": 0,
         "comment": 1,
-        "age_days": 0.24
+        "age_days": 0.36
       }
     }
   },
@@ -2158,6 +2158,76 @@
     },
     "hook_score": 47.8,
     "voice": "bf_emma",
-    "music": "Daybreak"
+    "music": "Daybreak",
+    "stats": {
+      "latest": {
+        "view": 7,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.12
+      }
+    }
+  },
+  {
+    "date": "2026-12-02T17:50",
+    "title": "Pentagon: China Tested Space-Based Weapon",
+    "links": [
+      "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+    ],
+    "video_id": "nNu3dPz-3IU",
+    "publish_at": null,
+    "slot": "2026-12-02T18:00:00Z",
+    "category": "space",
+    "hook": "A new space-based weapon was tested by China, the Pentagon says.",
+    "words": 47,
+    "seconds": 15.2,
+    "demand": {
+      "query": "china space based weapon",
+      "videos": 10,
+      "views": 207278,
+      "top": 150141
+    },
+    "editor_rank": 6,
+    "contest": {
+      "titles": [
+        [
+          25.0,
+          "Pentagon: China Tested Space-Based Weapon"
+        ],
+        [
+          25.0,
+          "China's Space-Based Weapon Test Confirmed"
+        ],
+        [
+          24.5,
+          "China Tested a New Space-Based Weapon"
+        ],
+        [
+          23.0,
+          "China's New Space-Based Weapon Test"
+        ],
+        [
+          21.5,
+          "China Tested a Weapon in Space"
+        ]
+      ],
+      "hooks": [
+        [
+          27.13,
+          "A new space-based weapon was tested by China, the Pentagon says."
+        ],
+        [
+          27.01,
+          "China tested a new space-based weapon system in low Earth orbit."
+        ],
+        [
+          24.57,
+          "China tested a new space weapon in low Earth orbit."
+        ]
+      ]
+    },
+    "hook_score": 40.8,
+    "voice": "am_fenrir",
+    "music": "The Forest Awakes"
   }
 ]
