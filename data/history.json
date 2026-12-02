@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 7.78
+        "age_days": 9.78
       },
       "1d": {
         "view": 79,
@@ -31,9 +31,9 @@
       }
     },
     "retention": {
-      "views": 46,
-      "avg_pct": 31.8,
-      "avg_sec": 15
+      "views": 47,
+      "avg_pct": 33.7,
+      "avg_sec": 16
     }
   },
   {
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 7.62
+        "age_days": 9.62
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 7.12
+        "age_days": 9.12
       },
       "1d": {
         "view": 23,
@@ -176,10 +176,10 @@
     },
     "stats": {
       "latest": {
-        "view": 39,
+        "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 6.87
+        "age_days": 8.87
       },
       "1d": {
         "view": 6,
@@ -193,7 +193,7 @@
       }
     },
     "retention": {
-      "views": 38,
+      "views": 39,
       "avg_pct": 60.7,
       "avg_sec": 20
     }
@@ -266,10 +266,10 @@
     },
     "stats": {
       "latest": {
-        "view": 120,
+        "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 6.62
+        "age_days": 8.62
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 6.12
+        "age_days": 8.12
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 188,
         "like": 1,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 7.87
       },
       "1d": {
         "view": 139,
@@ -456,11 +456,16 @@
         "view": 184,
         "like": 1,
         "comment": 1
+      },
+      "7d": {
+        "view": 188,
+        "like": 1,
+        "comment": 1
       }
     },
     "retention": {
-      "views": 184,
-      "avg_pct": 35.8,
+      "views": 188,
+      "avg_pct": 37.0,
       "avg_sec": 10
     }
   },
@@ -531,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 5.62
+        "age_days": 7.62
       },
       "1d": {
         "view": 170,
@@ -540,6 +545,11 @@
       },
       "2d": {
         "view": 404,
+        "like": 4,
+        "comment": 1
+      },
+      "7d": {
+        "view": 403,
         "like": 4,
         "comment": 1
       }
@@ -614,10 +624,10 @@
     },
     "stats": {
       "latest": {
-        "view": 138,
+        "view": 141,
         "like": 1,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 7.12
       },
       "1d": {
         "view": 97,
@@ -628,10 +638,15 @@
         "view": 136,
         "like": 1,
         "comment": 1
+      },
+      "7d": {
+        "view": 141,
+        "like": 1,
+        "comment": 1
       }
     },
     "retention": {
-      "views": 139,
+      "views": 138,
       "avg_pct": 66.1,
       "avg_sec": 13
     }
@@ -704,10 +719,10 @@
     },
     "stats": {
       "latest": {
-        "view": 134,
+        "view": 137,
         "like": 0,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 6.87
       },
       "1d": {
         "view": 115,
@@ -789,7 +804,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 4.62
+        "age_days": 6.62
       },
       "1d": {
         "view": 39,
@@ -873,10 +888,10 @@
     },
     "stats": {
       "latest": {
-        "view": 948,
+        "view": 950,
         "like": 7,
         "comment": 2,
-        "age_days": 4.12
+        "age_days": 6.12
       },
       "1d": {
         "view": 921,
@@ -960,10 +975,10 @@
     },
     "stats": {
       "latest": {
-        "view": 180,
+        "view": 181,
         "like": 2,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 5.87
       },
       "1d": {
         "view": 113,
@@ -977,8 +992,8 @@
       }
     },
     "retention": {
-      "views": 173,
-      "avg_pct": 72.8,
+      "views": 180,
+      "avg_pct": 71.6,
       "avg_sec": 15
     }
   },
@@ -1050,10 +1065,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 105,
+        "view": 106,
         "like": 2,
         "comment": 1,
-        "age_days": 3.62
+        "age_days": 5.62
       },
       "1d": {
         "view": 83,
@@ -1068,7 +1083,7 @@
     },
     "retention": {
       "views": 105,
-      "avg_pct": 88.1,
+      "avg_pct": 86.4,
       "avg_sec": 18
     }
   },
@@ -1127,10 +1142,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 322,
+        "view": 324,
         "like": 0,
         "comment": 5,
-        "age_days": 3.12
+        "age_days": 5.12
       },
       "1d": {
         "view": 228,
@@ -1144,9 +1159,9 @@
       }
     },
     "retention": {
-      "views": 235,
-      "avg_pct": 105.3,
-      "avg_sec": 17
+      "views": 323,
+      "avg_pct": 97.3,
+      "avg_sec": 16
     }
   },
   {
@@ -1223,7 +1238,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 4.87
       },
       "1d": {
         "view": 1,
@@ -1237,7 +1252,7 @@
       }
     },
     "retention": {
-      "views": 1,
+      "views": 2,
       "avg_pct": 0,
       "avg_sec": 0
     }
@@ -1309,10 +1324,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 61,
+        "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 2.62
+        "age_days": 4.62
       },
       "1d": {
         "view": 48,
@@ -1326,9 +1341,9 @@
       }
     },
     "retention": {
-      "views": 24,
-      "avg_pct": 39.3,
-      "avg_sec": 10
+      "views": 61,
+      "avg_pct": 44.1,
+      "avg_sec": 11
     }
   },
   {
@@ -1395,10 +1410,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 725,
+        "view": 734,
         "like": 1,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 4.12
       },
       "1d": {
         "view": 637,
@@ -1412,9 +1427,9 @@
       }
     },
     "retention": {
-      "views": 61,
-      "avg_pct": 37.9,
-      "avg_sec": 10
+      "views": 730,
+      "avg_pct": 47.0,
+      "avg_sec": 12
     }
   },
   {
@@ -1488,16 +1503,21 @@
     "music": "Syntheticity",
     "stats": {
       "latest": {
-        "view": 35,
+        "view": 37,
         "like": 0,
         "comment": 1,
-        "age_days": 1.87
+        "age_days": 3.87
       },
       "1d": {
         "view": 35,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 40,
+      "avg_pct": 44.2,
+      "avg_sec": 13
     }
   },
   {
@@ -1567,16 +1587,21 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 68,
+        "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 1.62
+        "age_days": 3.62
       },
       "1d": {
         "view": 68,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 77,
+      "avg_pct": 48.7,
+      "avg_sec": 16
     }
   },
   {
@@ -1647,16 +1672,21 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 81,
+        "view": 92,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 3.12
       },
       "1d": {
         "view": 81,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 87,
+      "avg_pct": 39.7,
+      "avg_sec": 6
     }
   },
   {
@@ -1731,11 +1761,21 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 39,
+        "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 2.87
+      },
+      "2d": {
+        "view": 49,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 45,
+      "avg_pct": 86.5,
+      "avg_sec": 33
     }
   },
   {
@@ -1805,11 +1845,21 @@
     "music": "Syntheticity",
     "stats": {
       "latest": {
-        "view": 62,
+        "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 0.62
+        "age_days": 2.62
+      },
+      "2d": {
+        "view": 96,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 68,
+      "avg_pct": 61.4,
+      "avg_sec": 9
     }
   },
   {
@@ -1859,11 +1909,21 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 0,
+        "view": 62,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 2.12
+      },
+      "2d": {
+        "view": 62,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 3,
+      "avg_pct": 74,
+      "avg_sec": 18
     }
   },
   {
@@ -1934,6 +1994,90 @@
     },
     "hook_score": 49.2,
     "voice": "af_heart",
+    "music": "Destiny",
+    "stats": {
+      "latest": {
+        "view": 207,
+        "like": 2,
+        "comment": 3,
+        "age_days": 1.87
+      },
+      "1d": {
+        "view": 207,
+        "like": 2,
+        "comment": 3
+      }
+    }
+  },
+  {
+    "date": "2026-12-02T09:05",
+    "title": "Why Nvidia's CEO Faced a 12-Hour Congress Hearing 🇺🇸",
+    "links": [
+      "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
+    ],
+    "video_id": "9PlD1oxTyaw",
+    "publish_at": null,
+    "slot": "2026-12-02T06:00:00Z",
+    "category": "tech",
+    "hook": "Nvidia's chief executive faced nearly twelve hours of closed-door questioning by US lawmakers.",
+    "words": 73,
+    "seconds": 34.3,
+    "demand": {
+      "query": "nvidia jensen huang congress hearing",
+      "videos": 10,
+      "views": 597292,
+      "top": 462426
+    },
+    "editor_rank": 6,
+    "contest": {
+      "titles": [
+        [
+          27.0,
+          "Inside Jensen Huang’s 12-Hour Congress Hearing 🇺🇸"
+        ],
+        [
+          26.5,
+          "Jensen Huang Nvidia Congress Hearing: Spy Scandal?"
+        ],
+        [
+          26.0,
+          "Why Nvidia CEO Jensen Huang Faced Congress Hearing"
+        ],
+        [
+          25.5,
+          "Why Lawmakers Grilled Nvidia CEO Jensen Huang 🇺🇸"
+        ],
+        [
+          25.5,
+          "Nvidia CEO Jensen Huang’s 12-Hour Congress Hearing"
+        ],
+        [
+          23.0,
+          "Why Nvidia's CEO Faced a 12-Hour Congress Hearing 🇺🇸"
+        ]
+      ],
+      "hooks": [
+        [
+          28.47,
+          "12 hours of questioning targeted Nvidia's CEO over Chinese spy allegations."
+        ],
+        [
+          26.97,
+          "Nvidia's CEO faced 12 hours of questioning over Chinese spy claims."
+        ],
+        [
+          26.47,
+          "12 hours of closed-door questioning targeted Nvidia's chief executive."
+        ],
+        [
+          23.65,
+          "Nvidia's chief executive faced nearly twelve hours of closed-door questioning by US lawmakers."
+        ]
+      ]
+    },
+    "hook_score": 41.2,
+    "voice": "am_michael",
     "music": "Destiny"
   }
 ]
