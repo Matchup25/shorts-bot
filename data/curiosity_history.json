@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 4.17
+    "age_days": 5.03
    },
    "2d": {
     "view": 348,
@@ -30,8 +30,8 @@
    }
   },
   "retention": {
-   "views": 348,
-   "avg_pct": 63.3,
+   "views": 347,
+   "avg_pct": 63.5,
    "avg_sec": 53
   }
  },
@@ -57,7 +57,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 3.17
+    "age_days": 4.03
    },
    "1d": {
     "view": 23,
@@ -71,7 +71,7 @@
    }
   },
   "retention": {
-   "views": 23,
+   "views": 24,
    "avg_pct": 19.7,
    "avg_sec": 14
   }
@@ -95,10 +95,10 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 7,
+    "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 2.17
+    "age_days": 3.03
    },
    "1d": {
     "view": 4,
@@ -112,9 +112,9 @@
    }
   },
   "retention": {
-   "views": 0,
-   "avg_pct": 0,
-   "avg_sec": 0
+   "views": 5,
+   "avg_pct": 9.3,
+   "avg_sec": 7
   }
  },
  {
@@ -150,16 +150,26 @@
   "facts": "Why is Christmas celebrated on December twenty-fifth? Early church records from the second century show Christians remembered the birth of Jesus, but did not agree on a set date. The earliest document placing the birth on December twenty-fifth is the Chronograph of 354, written in Rome in 336. This date matched the Roman winter solstice and the festival of Sol Invictus, formalized by Pope Julius I between 337 and 352. Therefore, the church fixed this tradition, leading back to why December twenty-fifth remains our primary celebration.",
   "stats": {
    "latest": {
-    "view": 55,
-    "like": 11,
+    "view": 96,
+    "like": 12,
     "comment": 1,
-    "age_days": 1.3
+    "age_days": 2.16
    },
    "1d": {
     "view": 46,
     "like": 7,
     "comment": 1
+   },
+   "2d": {
+    "view": 96,
+    "like": 12,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 36,
+   "avg_pct": 50.3,
+   "avg_sec": 19
   }
  },
  {
@@ -189,11 +199,21 @@
   "facts": "In 1868, New Zealand adopted a standard time 11 hours and 30 minutes ahead of GMT. While most global regions use whole hourly offsets from Coordinated Universal Time, others deviate by half or quarter hours. On November 2, 1868, New Zealand adopted a standard time based on longitude 172 degrees 30 minutes east, giving an 11 hour 30 minute offset. By 1929, the majority of countries adopted hourly zones, though countries like India and Myanmar kept a 30 minute offset. Nepal was the last country to adopt a standard offset, shifting slightly to UTC plus 05:45 in 1986. Also, parts of Western Australia and South Australia use UTC plus 08:45, a practice dating back to at least 1935. These regional variations developed because areas kept local offsets instead of strict hourly zones, explaining why some time zones change by 30 or 45 minutes.",
   "stats": {
    "latest": {
-    "view": 17,
+    "view": 34,
     "like": 1,
     "comment": 1,
-    "age_days": 0.88
+    "age_days": 1.74
+   },
+   "1d": {
+    "view": 34,
+    "like": 1,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 6,
+   "avg_pct": 103.2,
+   "avg_sec": 66
   }
  },
  {
@@ -223,11 +243,21 @@
   "facts": "Why are letters on keyboards arranged in QWERTY order? In October 1867, Christopher Latham Sholes filed a patent for an early writing machine with alphabetical keys. In 1873, James Densmore sold the manufacturing rights for the Sholes and Glidden typewriter to E. Remington and Sons. Remington mechanics finalized the layout, placing the R key where the period key was to help salesmen. The layout became popular with the Remington No. 2 of 1878 and remains the standard today.",
   "stats": {
    "latest": {
-    "view": 23,
+    "view": 55,
     "like": 1,
     "comment": 1,
-    "age_days": 0.76
+    "age_days": 1.62
+   },
+   "1d": {
+    "view": 55,
+    "like": 1,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 7,
+   "avg_pct": 29.1,
+   "avg_sec": 10
   }
  },
  {
@@ -257,10 +287,15 @@
   "facts": "Have you ever wondered why we only see one side of the Moon? It all comes down to gravity. Earth's gravitational force pulls stronger on the Moon's near side than its far side. This gravitational gradient stretches the Moon slightly out of shape, creating two distinct tidal bulges across its surface. Because the Moon was spinning faster, these bulges shifted out of alignment, allowing Earth's gravity to exert a constant slowing torque. Over millions of years, this process slowed the Moon's rotation period to match its orbital period of 27.3 Earth days. Known as tidal locking, this interaction is even lengthening Earth's day from 6 hours over 4.5 billion years. With rotation and orbit now in total harmony, the Moon locks its face toward Earth, forcing us to ask...",
   "stats": {
    "latest": {
-    "view": 4,
+    "view": 11,
     "like": 0,
     "comment": 1,
-    "age_days": 0.5
+    "age_days": 1.36
+   },
+   "1d": {
+    "view": 11,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -291,10 +326,10 @@
   "facts": "This is why the winter solstice is the shortest day. This occurs when Earth's pole reaches its maximum tilt away from the Sun, on December 21 or 22 in the north. During this event, that hemisphere experiences its lowest solar arc, longest night, and shortest period of daylight. Ancient cultures marked this turning point, including the Romans who celebrated the festival Dies Natalis Solis Invicti on December 25 in AD 274. Because daylight hours stop decreasing here and begin to increase again, cultures celebrated the symbolic rebirth of the Sun.",
   "stats": {
    "latest": {
-    "view": 0,
+    "view": 28,
     "like": 0,
     "comment": 1,
-    "age_days": 0.0
+    "age_days": 0.87
    }
   }
  },
@@ -322,6 +357,41 @@
   "seasonal": false,
   "question": "Guess: what country borders Kaliningrad to the south? 👇",
   "answer": "Poland",
-  "facts": "Why is part of Russia located inside the middle of Europe? This territory was formerly the northern part of East Prussia and was overwhelmingly inhabited by Germans for centuries. Following the defeat of Nazi Germany in World War Two, the Soviet Union annexed the region into the Russian SFSR in 1945. In the post-war era, the flight and expulsion of Germans left the area largely unpopulated until it was resettled by Soviet citizens. Today, this semi-exclave on the Baltic Sea has an area of 15,125 square kilometres and is bordered by Poland and Lithuania. In the 2021 Russian census, Kaliningrad Oblast recorded a population of roughly one million people, mostly ethnic Russians. That is why this westernmost Russian subject sits entirely surrounded by Europe."
+  "facts": "Why is part of Russia located inside the middle of Europe? This territory was formerly the northern part of East Prussia and was overwhelmingly inhabited by Germans for centuries. Following the defeat of Nazi Germany in World War Two, the Soviet Union annexed the region into the Russian SFSR in 1945. In the post-war era, the flight and expulsion of Germans left the area largely unpopulated until it was resettled by Soviet citizens. Today, this semi-exclave on the Baltic Sea has an area of 15,125 square kilometres and is bordered by Poland and Lithuania. In the 2021 Russian census, Kaliningrad Oblast recorded a population of roughly one million people, mostly ethnic Russians. That is why this westernmost Russian subject sits entirely surrounded by Europe.",
+  "stats": {
+   "latest": {
+    "view": 54,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.74
+   }
+  }
+ },
+ {
+  "date": "2026-12-02T20:55",
+  "topic": "Why does the US government own the entire coin supply?",
+  "title": "How US Coins Are Made by the Government",
+  "video_id": "ZAKypXrL4ZY",
+  "publish_at": "2026-12-03T00:00:00Z",
+  "slot": "2026-12-03T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_States_Mint",
+   "https://en.wikipedia.org/wiki/Penny_(United_States_coin)"
+  ],
+  "hook": "Why does the US government own the entire coin supply?",
+  "hook_score": 30.0,
+  "voice": "am_michael",
+  "seconds": 23.7,
+  "demand": 8518331,
+  "music": "Defiance",
+  "theme": "economics and money",
+  "category": "explained",
+  "length": "short",
+  "words": 55,
+  "seasonal": false,
+  "question": "Guess: in what year was the first United States Mint created? 👇",
+  "rubric": null,
+  "answer": "1792",
+  "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them."
  }
 ]
