@@ -448,5 +448,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
   "headline": "Ghana is changing a banknote that featured the wrong sister",
   "media_id": "18036177014858416"
+ },
+ {
+  "slot": "2026-12-02T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-02T02:47+00:00",
+  "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+  "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+  "headline": "São Paulo removes costly Christmas decorations after public outcry",
+  "media_id": "17906900475366653"
  }
 ]
