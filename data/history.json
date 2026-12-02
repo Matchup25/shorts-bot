@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 9.78
+        "age_days": 10.03
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 9.62
+        "age_days": 9.87
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 9.12
+        "age_days": 9.37
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 8.87
+        "age_days": 9.12
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 8.62
+        "age_days": 8.87
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 8.12
+        "age_days": 8.37
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 188,
         "like": 1,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 8.12
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 7.62
+        "age_days": 7.87
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 141,
         "like": 1,
         "comment": 1,
-        "age_days": 7.12
+        "age_days": 7.37
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 137,
         "like": 0,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 7.12
       },
       "1d": {
         "view": 115,
@@ -731,6 +731,11 @@
       },
       "2d": {
         "view": 133,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
+        "view": 137,
         "like": 0,
         "comment": 1
       }
@@ -804,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 6.62
+        "age_days": 6.87
       },
       "1d": {
         "view": 39,
@@ -891,7 +896,7 @@
         "view": 950,
         "like": 7,
         "comment": 2,
-        "age_days": 6.12
+        "age_days": 6.37
       },
       "1d": {
         "view": 921,
@@ -978,7 +983,7 @@
         "view": 181,
         "like": 2,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 6.12
       },
       "1d": {
         "view": 113,
@@ -1068,7 +1073,7 @@
         "view": 106,
         "like": 2,
         "comment": 1,
-        "age_days": 5.62
+        "age_days": 5.87
       },
       "1d": {
         "view": 83,
@@ -1145,7 +1150,7 @@
         "view": 324,
         "like": 0,
         "comment": 5,
-        "age_days": 5.12
+        "age_days": 5.37
       },
       "1d": {
         "view": 228,
@@ -1238,7 +1243,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.12
       },
       "1d": {
         "view": 1,
@@ -1327,7 +1332,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 4.62
+        "age_days": 4.87
       },
       "1d": {
         "view": 48,
@@ -1413,7 +1418,7 @@
         "view": 734,
         "like": 1,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.37
       },
       "1d": {
         "view": 637,
@@ -1506,7 +1511,7 @@
         "view": 37,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.12
       },
       "1d": {
         "view": 35,
@@ -1590,7 +1595,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 3.62
+        "age_days": 3.87
       },
       "1d": {
         "view": 68,
@@ -1675,7 +1680,7 @@
         "view": 92,
         "like": 0,
         "comment": 1,
-        "age_days": 3.12
+        "age_days": 3.37
       },
       "1d": {
         "view": 81,
@@ -1764,7 +1769,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.12
       },
       "2d": {
         "view": 49,
@@ -1848,7 +1853,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 2.62
+        "age_days": 2.87
       },
       "2d": {
         "view": 96,
@@ -1909,10 +1914,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 62,
+        "view": 63,
         "like": 0,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 2.37
       },
       "2d": {
         "view": 62,
@@ -1997,13 +2002,18 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 207,
+        "view": 210,
         "like": 2,
         "comment": 3,
-        "age_days": 1.87
+        "age_days": 2.12
       },
       "1d": {
         "view": 207,
+        "like": 2,
+        "comment": 3
+      },
+      "2d": {
+        "view": 210,
         "like": 2,
         "comment": 3
       }
@@ -2078,6 +2088,76 @@
     },
     "hook_score": 41.2,
     "voice": "am_michael",
-    "music": "Destiny"
+    "music": "Destiny",
+    "stats": {
+      "latest": {
+        "view": 5,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.24
+      }
+    }
+  },
+  {
+    "date": "2026-12-02T14:56",
+    "title": "Can an AI-assisted Mathematician Win $1M?",
+    "links": [
+      "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+    ],
+    "video_id": "oTmBvkieY7s",
+    "publish_at": null,
+    "slot": "2026-12-02T12:00:00Z",
+    "category": "tech",
+    "hook": "One million dollars is on the line because an AI helped crack math.",
+    "words": 70,
+    "seconds": 25.4,
+    "demand": {
+      "query": "ai solves riemann hypothesis",
+      "videos": 10,
+      "views": 23939,
+      "top": 16606
+    },
+    "editor_rank": 2,
+    "contest": {
+      "titles": [
+        [
+          24.0,
+          "Can an AI-assisted mathematician win $1M?"
+        ],
+        [
+          23.5,
+          "Who Gets a $1M Prize If AI Solves Math?"
+        ],
+        [
+          23.0,
+          "AI helps crack math problem, but can it win $1M?"
+        ],
+        [
+          22.0,
+          "AI-assisted math and the $1M prize dilemma"
+        ]
+      ],
+      "hooks": [
+        [
+          28.41,
+          "One million dollars is on the line because an AI helped crack math."
+        ],
+        [
+          28.01,
+          "An unreleased chatbot just helped work out the Riemann hypothesis."
+        ],
+        [
+          26.18,
+          "Can an AI-assisted mathematician claim a one million dollar prize?"
+        ],
+        [
+          23.45,
+          "An AI-assisted mathematician might win a one million dollar prize for solving an ancient math problem."
+        ]
+      ]
+    },
+    "hook_score": 47.8,
+    "voice": "bf_emma",
+    "music": "Daybreak"
   }
 ]
