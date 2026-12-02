@@ -457,5 +457,14 @@
   "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
   "headline": "São Paulo removes costly Christmas decorations after public outcry",
   "media_id": "17906900475366653"
+ },
+ {
+  "slot": "2026-12-02T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-02T11:48+00:00",
+  "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+  "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+  "headline": "AI helped solve one of math's oldest unsolved problems",
+  "media_id": "18092777672509880"
  }
 ]
