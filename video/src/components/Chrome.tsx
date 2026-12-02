@@ -46,7 +46,7 @@ export const Grain: React.FC = () => {
 };
 
 /** Channel badge, category and image credit at the top. */
-export const Brand: React.FC<{ channel: string; category: string }> = ({ channel, category }) => {
+export const Brand: React.FC<{ channel: string; category: string; label?: string }> = ({ channel, category, label }) => {
   const YELLOW = useAccent();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -101,7 +101,7 @@ export const Brand: React.FC<{ channel: string; category: string }> = ({ channel
             color: "#0B0B10",
           }}
         >
-          {category.toUpperCase()}
+          {(label || category).toUpperCase()}
         </div>
       </div>
     </div>

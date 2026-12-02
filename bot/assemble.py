@@ -152,7 +152,7 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
         scenes.append(scene)
     flat = [{"text": w["word"], "start": round(w["start"], 3), "end": round(w["end"], 3)}
             for scene_words in words for w in scene_words]
-    return {
+    props = {
         "channel": channel,
         "category": script["category"],
         "audio": audio_rel,
@@ -160,6 +160,9 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
         "scenes": scenes,
         "words": flat,
     }
+    if script.get("label"):   # e.g. the weekly rubric, "FOOTBALL WEEK"
+        props["label"] = script["label"]
+    return props
 
 
 def write_props(props: dict, path: str) -> None:

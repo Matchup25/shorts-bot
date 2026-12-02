@@ -542,9 +542,11 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
         return [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
 
     def curiosity_topics(self, done: list, themes: list | None = None, avoid_themes: list | None = None,
-                         occasions: list | None = None, seasonal_ok: bool = True) -> list:
-        """Evergreen curiosities for "World Explained" (the channel's only format since Nov 30)."""
+                         occasions: list | None = None, seasonal_ok: bool = True, rubric: dict | None = None) -> list:
+        """Evergreen curiosities for "World Explained"; during a weekly rubric (football, biology...) only on it."""
         themes = themes or ["geography and borders", "history", "science and nature"]
+        focus = (f"THIS WEEK'S RUBRIC: {rubric.get('name')}. Every topic must be about {rubric.get('about')}.\n"
+                 if rubric else "")
         if occasions and seasonal_ok:
             season = (f"Today is {dt.date.today():%B} {dt.date.today().day}. Coming up for our viewers: "
                       f"{'; '.join(occasions)}.\nMake 2 of the 10 topics SEASONAL: they explain the history, science or "
@@ -553,13 +555,15 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
                       "all the others \"seasonal\": false.\n")
         else:
             season = 'Mark every topic "seasonal": false.\n'
-        prompt = f"""Propose 10 topics for one-minute YouTube Shorts that TEACH a surprising, evergreen fact about how
-the world works and WHY it is that way. Spread them over these themes: {", ".join(themes)}.
+        prompt = f"""Propose 10 topics for 30-second YouTube Shorts that TEACH a surprising, evergreen fact about how
+the world works and WHY it is that way. {focus}Spread them over these themes: {", ".join(themes)}.
+Prefer a SPECIFIC surprising fact with a concrete hook (a record, an odd rule, an unexpected origin, a striking
+number) over broad textbook subjects (how tides work, why the sky is blue) that big channels already cover.
 Our viewers are mostly adults in the United States (then India and the UK). List the topics from the MOST to the
 least likely to make them stop scrolling and watch to the end.
 {"Prefer themes OTHER than these (used in the last videos): " + ", ".join(avoid_themes) + "." if avoid_themes else ""}
-Good examples: why China has one time zone, why some houses sit in two countries, why Saint Martin is split,
-why the Dead Sea is so salty, why money has serial numbers, why English spelling is so strange.
+Good examples of the style: why China has one time zone, why some houses sit in two countries, why a football
+match lasts 90 minutes, why flamingos are pink, why some birds sleep while flying.
 Each topic must be explainable from one English Wikipedia article and must NOT be breaking news.
 Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious conflict; no medical advice.
 {season}Already done (do not repeat, not even reworded): {"; ".join(done[-120:]) or "(none)"}
@@ -573,7 +577,7 @@ Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious con
         return [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
 
     def write_curiosity(self, topic: dict, sources: list, feedback: str = "", words: tuple = (125, 140)) -> dict:
-        """One-minute Short that teaches the 'why' behind a curiosity about the world."""
+        """Short (25-40 s) that teaches the 'why' behind a curiosity about the world."""
         place = topic.get("place") if isinstance(topic.get("place"), dict) and topic["place"].get("country") else {}
         if place:
             map_rule = (f'- Scene 1 visual is a map: {{"kind": "map", "place": {json.dumps(place)}}}\n'
@@ -586,19 +590,18 @@ Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious con
         source_block = "\n\n".join(f"SOURCE {i+1} ({s['source']}): {s['title']}\n{s['text'][:9000]}"
                                     for i, s in enumerate(sources))
         fix = f"\nA fact-checker rejected your previous draft. Fix these problems:\n{feedback}\n" if feedback else ""
-        prompt = f"""Write a one-minute YouTube Short for "World Explained", the series of an English channel.
+        prompt = f"""Write a short YouTube Short (25-40 seconds) for "World Explained", the series of an English channel.
 It must TEACH something: the history, geography, law or economics that explains the curiosity, not just state it.
 TOPIC: {topic['topic']}
 Use ONLY facts stated in the sources below; never invent numbers, dates or names.
 Be strictly neutral: if a territory or name is disputed, say who claims what, without taking sides or judging.
 {fix}{self._playbook()}
 RULES
-- {"6 or 7" if words[1] > 110 else "5 or 6"} scenes. Total narration {words[0]}-{words[1]} words (about {round(words[1] / 2.3 / 5) * 5} seconds,
-  not more). Simple words, short sentences, fast rhythm.
+- {"6 or 7" if words[1] > 110 else "5 or 6" if words[1] > 80 else "4 or 5"} scenes. Total narration {words[0]}-{words[1]} words (about {round(words[1] / 2.3 / 5) * 5} seconds,
+  not more). Simple words, short sentences, fast rhythm: every sentence must add a new fact.
 - Scene 1 is the hook (max 14 words): the surprising fact or a question viewers want answered. Never start
   with a date. No later scene may repeat the hook or another scene.
-- Then explain step by step WHY (cause -> consequence), with at least two concrete dates, numbers or names
-  from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops).
+- Then explain step by step WHY (cause -> consequence), with concrete dates, numbers or names from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops).
 - "headline" for each scene: 2-4 words in capitals-friendly style (e.g. "A 1945 DECISION", "CUT OFF BY LAND").
   Scene 1's headline is on screen from the very first frame: make it the intriguing question or claim in 2-5
   words (e.g. "ONE TIME ZONE?", "A HOUSE IN 2 COUNTRIES").
@@ -610,8 +613,10 @@ RULES
    "nasa": ""}}
   or for 1 scene with a striking number from the sources:
    {{"kind": "stat", "value": "<number only>", "unit": "<short unit>", "footage": "...", "ai_prompt": "...", "nasa": ""}}
-- "title": max 50 characters, a question or a curiosity, TRUE, with the main search keyword, 0-1 emoji
-  (e.g. "Why Is Kaliningrad Part of Russia? 🇷🇺").
+- "title": max 50 characters, TRUE, with the main search keyword and 0-1 emoji. A specific, surprising claim or
+  question with a concrete detail (a number, a name, a place) that makes people curious, e.g. "Russia Owns a
+  Piece of the EU 🇷🇺" or "Why a Football Match Lasts 90 Minutes". Never a textbook heading like "Tidal Locking
+  Explained" or "The Origin of the QWERTY Keyboard".
 - "category": "explained".
 - "description": 2 sentences on what the video explains.
 - "search_keywords": 3-4 keywords.

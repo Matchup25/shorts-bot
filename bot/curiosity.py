@@ -1,6 +1,6 @@
-"""World Explained: four Shorts a day (US prime time) that each teach an evergreen curiosity about the world
-(odd borders, enclaves, why a territory belongs to a country, flags, time zones...), with seasonal topics
-before holidays (bot/occasions.py).
+"""World Explained: two Shorts a day (US evening) that each teach an evergreen curiosity, next to the three news
+Shorts. Each week has a rubric (football, biology, space... see config.yaml -> curiosity.rubrics); weeks without
+one mix themes (odd borders, time zones, history...) with seasonal topics before holidays (bot/occasions.py).
 
 Same channel and the same safeguards as the news Shorts: facts only from encyclopedia articles (research.py),
 strict fact-check, neutral wording; plus a globe that turns to the place. Also posted as an Instagram Reel.
@@ -34,6 +34,35 @@ def _overlap(a: str, b: str) -> float:
 
 def load_history() -> list:
     return json.loads(HISTORY.read_text()) if HISTORY.exists() else []
+
+
+def rubric_for(cfg: dict, when: dt.datetime | str | None = None) -> dict | None:
+    """The weekly rubric (football, biology...) of the week (Monday-Sunday, Zurich time) a video goes live in."""
+    from zoneinfo import ZoneInfo
+    cur = cfg.get("curiosity") or {}
+    rubrics, plan, start = cur.get("rubrics") or {}, cur.get("rubrics_plan") or [], cur.get("rubrics_start")
+    if not (rubrics and plan and start):
+        return None
+    if isinstance(when, str):
+        when = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+    when = when or dt.datetime.now(dt.timezone.utc)
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=dt.timezone.utc)
+    day = when.astimezone(ZoneInfo(cfg.get("timezone") or "Europe/Zurich")).date()
+    first = dt.date.fromisoformat(start)
+    week = (day - first).days // 7
+    if week < 0:
+        return None
+    if week < len(plan):
+        key = plan[week]
+    else:  # after the plan: the rubrics that may come back, in turn
+        cycle = [k for k in plan if (rubrics.get(k) or {}).get("repeat", True)]
+        if not cycle:
+            return None
+        key = cycle[(week - len(plan)) % len(cycle)]
+    if key not in rubrics:
+        return None
+    return {**rubrics[key], "key": key, "week": (first + dt.timedelta(weeks=week)).isoformat()}
 
 
 def _slot_cfg(cfg: dict) -> dict:
@@ -82,20 +111,22 @@ def listed_topics() -> list:
             if ln.strip() and not ln.strip().startswith("#")]
 
 
-def candidates(brain, history: list, yt) -> list:
-    """Topics to try, best first: the list file in order, otherwise proposals ranked by YouTube interest."""
+def candidates(brain, history: list, yt, rubric: dict | None = None) -> list:
+    """Topics to try, best first: the list file in order, otherwise proposals ranked by the AI."""
     from . import youtube
     done = {_norm(h["topic"]) for h in history}
     mine = [{"topic": t, "wikipedia": "", "query": t} for t in listed_topics() if _norm(t) not in done]
-    if mine:
+    if mine and not rubric:
         return mine[:3]
     from . import occasions
     cur = load_config().get("curiosity") or {}
     recent_themes = [h.get("theme") for h in history[-3:] if h.get("theme")]
-    # seasonal topics (Christmas, solstice...): at most one of the last four videos, i.e. about one a day
-    seasonal_ok = cur.get("seasonal", True) and not any(h.get("seasonal") for h in history[-3:])
-    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], cur.get("themes"), recent_themes,
-                                               occasions.upcoming(), seasonal_ok)
+    # seasonal topics (Christmas, solstice...): only in weeks without a rubric, about one a day
+    seasonal_ok = (not rubric and cur.get("seasonal", True)
+                   and not any(h.get("seasonal") for h in history[-1:]))
+    themes = (rubric or {}).get("themes") or cur.get("themes")
+    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], themes, recent_themes,
+                                               occasions.upcoming(), seasonal_ok, rubric)
              if _norm(t["topic"]) not in done]
     for t in ideas:
         t["seasonal"] = seasonal_ok and str(t.get("seasonal")).lower() in {"true", "1", "yes"}
@@ -151,8 +182,12 @@ def main() -> None:
         compilation.update_stats(yt)
     except Exception as exc:
         log(f"  learning step skipped: {exc}")
+    rubric = rubric_for(cfg, publish_slot or slot)
+    if rubric:
+        log(f"This week's rubric: {rubric['emoji']} {rubric['name']}")
     forced = os.environ.get("FORCE_TOPIC", "").strip()
-    picks = [{"topic": forced, "wikipedia": "", "query": forced}] if forced else candidates(brain, history, yt)
+    picks = ([{"topic": forced, "wikipedia": "", "query": forced}] if forced
+             else candidates(brain, history, yt, rubric))
 
     for pick in picks:
         topic = pick["topic"]
@@ -205,10 +240,15 @@ def main() -> None:
         log(f"  title: {script['title']}\n  hook score: {hook_check['score']} ({hook_check['verdict']})"
             f"\n  words: {sum(len(sc['narration'].split()) for sc in script['scenes'])}")
         tags = brain.choose_hashtags(script, youtube.popular_hashtags(yt, script["search_keywords"]), [])
+        if rubric:
+            script["label"] = rubric.get("label") or rubric["name"].upper()   # the chip at the top of the video
+            main_tag = (rubric.get("hashtags") or [""])[0]
+            if main_tag and main_tag.lower() not in [t.lower() for t in tags]:
+                tags = [main_tag] + tags[:2]
 
         run_dir = render.reset_run_dir()
-        # illustrations first: stock sites rarely have the exact thing (e.g. a border line painted on a library floor)
-        media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=True)
+        # real footage first (Dec 2: the videos with AI pictures got far fewer views); AI pictures only as a fallback
+        media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False)
         voice_name = pick_voice(cfg, history + [{}] * 3)   # shifted, so it rarely matches the 19:00 news voice
         log(f"  voice: {voice_name}")
         audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
@@ -221,8 +261,10 @@ def main() -> None:
                           "Pexels" if "Pexels" in (m or {}).get("credit", "") else
                           "AI-generated images (FLUX)" if "AI" in (m or {}).get("credit", "") else ""
                           for m in media_list} - {""})
+        intro = (f"{rubric['emoji']} {rubric['name']} Week on World Explained: a new curiosity every evening."
+                 if rubric else "🌍 World Explained: a new curiosity about our world every evening.")
         description = (
-            "🌍 World Explained: why the world is the way it is, 4 new curiosities every day.\n\n"
+            f"{intro}\n\n"
             f"{script['description']}\n\n"
             + (f"💬 {script['question']}\n\n" if script.get("question") else "")
             + "Sources (Wikipedia, CC BY-SA):\n" + "\n".join(f"• {s['title']}: {s['link']}" for s in sources)
@@ -233,7 +275,9 @@ def main() -> None:
         caption = instagram.caption_for(script["title"], script["description"], ["Wikipedia"], tags,
                                         script.get("question", ""), cfg.get("youtube_handle", ""),
                                         assemble.music_credit(short=True),
-                                        extra_tags=tuple(cur.get("instagram_tags") or ("#geography", "#history")))
+                                        extra_tags=tuple(dict.fromkeys(
+                                            list(cur.get("instagram_tags") or ("#geography", "#history"))
+                                            + list((rubric or {}).get("hashtags") or []))))
         if dry_run:
             polish.check_caption(caption, script["search_keywords"])
             log("Test mode: not uploading.")
@@ -245,7 +289,10 @@ def main() -> None:
         log(f"  done: https://youtube.com/shorts/{video_id}")
         if cur.get("playlist"):
             youtube.add_to_playlist(yt, video_id, cur["playlist"],
-                                    "Why the world is the way it is: one surprising fact in about a minute.")
+                                    "Why the world is the way it is: one surprising fact in under a minute.")
+        if rubric:
+            youtube.add_to_playlist(yt, video_id, f"{rubric['emoji']} {rubric['name']} | World Explained",
+                                    f"Surprising facts about {rubric['name'].lower()}, explained in under a minute.")
         history.append({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "topic": topic,
                         "title": script["title"], "video_id": video_id, "publish_at": publish_at, "slot": slot,
                         "sources": [s["link"] for s in sources], "hook": script["scenes"][0]["narration"],
@@ -254,6 +301,7 @@ def main() -> None:
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
+                        "rubric": (rubric or {}).get("key"),
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))

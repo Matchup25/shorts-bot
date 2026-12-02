@@ -29,6 +29,7 @@ export type ShortProps = {
   accent?: string; // channel colour (default yellow)
   look?: "3d"; // "3d": stills get a slow orbiting camera (explainer channel)
   category: string;
+  label?: string; // text of the category chip, e.g. "FOOTBALL WEEK" (default: the category)
   audio: string; // path inside public/
   duration: number; // seconds
   scenes: Scene[];

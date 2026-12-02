@@ -98,25 +98,103 @@ explainer:
   categories: [homes and construction, electricity and energy, transport, the human body, food and farming,
                internet and technology, money and the economy, nature and weather, factories and materials, space]
 
-# "World Explained": one extra Short a day that teaches an evergreen curiosity about the world (borders, enclaves,
-# flags, time zones...). Same channel, also posted as a Reel. Topics to do first: curiosity_topics.txt
+# "World Explained": evergreen curiosities, also posted as Reels. Since Dec 2: 2 a day next to the 3 news Shorts,
+# each week on one rubric (football, biology...). Topics to do first: curiosity_topics.txt
 curiosity:
   enabled: true
-  # the four daily videos (Nov 30: the channel switched from news to curiosities only)
-  start_date: "2026-11-27"   # first video Nov 27 at 21:00 (today the free AI allowances were used up by tests)
-  # US prime times (37% of viewers are in the US): 07:00, 12:00, 19:00, 22:00 New York time
-  # = 13:00, 18:00, 01:00, 04:00 in Zurich. Times below are in the timezone just under.
-  publish_times: ["07:00", "12:00", "19:00", "22:00"]
+  start_date: "2026-11-27"
+  # US evening prime time (37% of viewers are in the US): 19:00 and 22:00 New York = 01:00 and 04:00 in Zurich,
+  # so they never clash with the news Shorts (07:00, 13:00, 19:00 Zurich). Times below are New York time.
+  publish_times: ["19:00", "22:00"]
   timezone: America/New_York
   instagram_tags: ["#didyouknow", "#facts"]
+  # themes for weeks without a rubric (and the mix before Dec 7)
   themes: [geography and borders, geopolitics, history, science and nature, space, economics and money,
            languages and culture, inventions and technology, the human body, cities and architecture]
-  # length test (Nov 30, one week): every other video is ~40 s instead of ~60 s; then keep the better one
+  # Dec 2: curiosities got ~4x fewer views than news Shorts (16-35 s). Now 25-40 s; the test continues:
+  # every other video is ~25-30 s ("short") or ~35-40 s ("long"); the Monday report says which wins.
   lengths:
-    long: {words: [125, 140], min: 115, max: 150}    # ~60 s (165-185 words gave 72-84 s)
-    short: {words: [85, 100], min: 78, max: 110}     # ~40 s
+    long: {words: [85, 100], min: 78, max: 110}      # ~35-40 s
+    short: {words: [60, 72], min: 55, max: 82}       # ~25-30 s
   playlist: "World Explained"
   seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion
+  # Weekly rubrics (Monday to Sunday). "plan" gives the order from the first Monday; afterwards the rubrics marked
+  # repeat: true come back in turn. Each week shows which niche the audience likes; keep the winners.
+  rubrics_start: "2026-12-07"
+  rubrics_plan: [football, biology, christmas, space, birds, human_body, geography, history]
+  rubrics:
+    football:
+      name: Football
+      label: FOOTBALL WEEK
+      facts: Football Facts           # Sunday compilation: "14 Football Facts You Didn't Know"
+      emoji: "⚽"
+      about: "football (soccer): its history, the World Cup, famous records, rules and why they exist, stadiums, balls and kits, tactics, clubs and national teams"
+      themes: [history of the game, World Cup, records, rules, stadiums, equipment, tactics, clubs and national teams]
+      hashtags: ["#football", "#soccer"]
+      repeat: true
+    biology:
+      name: Biology
+      label: BIOLOGY WEEK
+      facts: Biology Facts
+      emoji: "🧬"
+      about: "biology: surprising animals, plants, cells, DNA, evolution and how living things survive"
+      themes: [animals, plants, evolution, cells and DNA, ocean life, insects, extreme survival, microbes]
+      hashtags: ["#biology", "#animals"]
+      repeat: true
+    christmas:
+      name: Christmas Around the World
+      label: CHRISTMAS WEEK
+      facts: Christmas Facts
+      emoji: "🎄"
+      about: "Christmas and winter traditions around the world: where they come from and how countries celebrate differently"
+      themes: [Christmas history, traditions by country, food, Santa Claus, winter solstice, New Year customs]
+      hashtags: ["#christmas", "#traditions"]
+      repeat: false
+    space:
+      name: Space
+      label: SPACE WEEK
+      facts: Space Facts
+      emoji: "🚀"
+      about: "space: planets, the Moon, stars, black holes, space missions and astronauts"
+      themes: [planets, the Moon, stars and galaxies, black holes, space missions, astronauts, the Sun]
+      hashtags: ["#space", "#astronomy"]
+      repeat: true
+    birds:
+      name: Birds
+      label: BIRD WEEK
+      facts: Bird Facts
+      emoji: "🦅"
+      about: "birds: record-breaking species, migration, how birds fly, sing and navigate, and surprising bird behaviour"
+      themes: [migration, flight, birdsong, record birds, bird intelligence, nests and eggs, birds of prey]
+      hashtags: ["#birds", "#nature"]
+      repeat: true
+    human_body:
+      name: The Human Body
+      label: HUMAN BODY WEEK
+      facts: Human Body Facts
+      emoji: "🫀"
+      about: "the human body: how organs, senses, sleep, the brain and the immune system work (no medical advice)"
+      themes: [brain, senses, heart and blood, sleep, muscles and bones, immune system, skin and hair]
+      hashtags: ["#humanbody", "#science"]
+      repeat: true
+    geography:
+      name: Geography
+      label: GEOGRAPHY WEEK
+      facts: Geography Facts
+      emoji: "🗺️"
+      about: "geography: strange borders, enclaves, time zones, flags, countries and cities that break the rules"
+      themes: [borders and enclaves, time zones, flags, islands, capitals, rivers and mountains, microstates]
+      hashtags: ["#geography", "#maps"]
+      repeat: true
+    history:
+      name: History
+      label: HISTORY WEEK
+      facts: History Facts
+      emoji: "🏛️"
+      about: "history: surprising origins of everyday things, forgotten events, empires and inventions"
+      themes: [origins of everyday things, ancient world, empires, inventions, famous mistakes, forgotten events]
+      hashtags: ["#history", "#facts"]
+      repeat: true
 
 # Every Sunday: the week's curiosities in ONE long 16:9 video with chapters (bot/compilation.py, no AI used).
 # Long videos build the 4,000/8,000 watch hours YouTube asks for (Shorts-feed views do not count).
@@ -126,12 +204,12 @@ compilation:
   weekday: 6                  # Sunday (Monday = 0)
   publish_time: "09:00"       # New York time = 15:00 Zurich (the weekly news show is at 13:00 New York)
   timezone: America/New_York
-  min_videos: 8
+  min_videos: 7
   max_videos: 30
   keep_days: 28               # the Shorts' files are kept this long in the GitHub release "curiosity-archive"
   playlist: "World Explained: the week in curiosities"
 
-# Nov 30: no more news Shorts (only World Explained curiosities, 4 a day). The weekly news show stays.
-news_shorts: false
+# Dec 2: news Shorts are back (3 a day at publish_times above): they got ~4x more views than curiosities.
+news_shorts: true
 # Instagram stories: only "DID YOU KNOW?" cards (no more "LAST MINUTE" news flashes)
 story_kinds: ["fact"]

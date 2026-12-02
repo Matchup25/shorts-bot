@@ -191,7 +191,7 @@ def _wrap(draw, text: str, font, width: int, max_lines: int) -> list:
     return lines
 
 
-def panel(path, number: int, total: int, title: str, theme: str, week: str) -> None:
+def panel(path, number: int, total: int, title: str, theme: str, week: str, rubric: dict | None = None) -> None:
     """Transparent 1920x1080 overlay: chapter on the left, channel and week on the right."""
     from PIL import Image, ImageDraw
     head, body = _fonts()
@@ -201,7 +201,7 @@ def panel(path, number: int, total: int, title: str, theme: str, week: str) -> N
     d.rectangle([0, 0, FG_X, H], fill=(6, 10, 20, 120))
     d.rectangle([FG_X + FG_W, 0, W, H], fill=(6, 10, 20, 120))
     x, width = 70, FG_X - 120
-    d.text((x, 90), "WORLD EXPLAINED", font=body(30, 800), fill=ACCENT + (255,))
+    d.text((x, 90), (rubric or {}).get("label") or "WORLD EXPLAINED", font=body(30, 800), fill=ACCENT + (255,))
     d.text((x, 140), f"#{number}", font=head(190), fill=(255, 255, 255, 255))
     d.text((x + 8, 392), f"OF {total}", font=body(30, 700), fill=(200, 210, 225, 255))
     y = 470
@@ -224,7 +224,8 @@ def panel(path, number: int, total: int, title: str, theme: str, week: str) -> N
     tw = d.textlength("WORLD IN A SHOT", font=f)
     d.text((rx + (rw - tw) / 2, 265), "WORLD IN A SHOT", font=f, fill=(255, 255, 255, 255))
     y = 400
-    for ln in _wrap(d, f"{total} THINGS YOU DIDN'T KNOW THIS WEEK", body(40, 800), rw, 3):
+    what = (rubric or {}).get("facts", "things").upper()
+    for ln in _wrap(d, f"{total} {what} YOU DIDN'T KNOW" + ("" if rubric else " THIS WEEK"), body(40, 800), rw, 3):
         tw = d.textlength(ln, font=body(40, 800))
         d.text((rx + (rw - tw) / 2, y), ln, font=body(40, 800), fill=ACCENT + (255,))
         y += 54
@@ -238,7 +239,7 @@ def panel(path, number: int, total: int, title: str, theme: str, week: str) -> N
     img.save(path)
 
 
-def thumbnail(first_clip, path, total: int) -> None:
+def thumbnail(first_clip, path, total: int, rubric: dict | None = None) -> None:
     from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
     head, body = _fonts()
     frame = WORK / "thumb_frame.jpg"
@@ -256,10 +257,14 @@ def thumbnail(first_clip, path, total: int) -> None:
     img = bg.convert("RGBA")
     d = ImageDraw.Draw(img)
     d.text((60, 40), str(total), font=head(300), fill=ACCENT + (255,), stroke_width=4, stroke_fill=(0, 0, 0, 255))
-    d.text((60, 390), "THINGS YOU", font=head(130), fill=(255, 255, 255, 255), stroke_width=4,
-           stroke_fill=(0, 0, 0, 255))
-    d.text((60, 545), "DIDN'T KNOW", font=head(130), fill=(255, 225, 80, 255), stroke_width=4,
-           stroke_fill=(0, 0, 0, 255))
+    line1, line2 = ((rubric["facts"].upper(), "YOU DIDN'T KNOW") if rubric and rubric.get("facts")
+                    else ("THINGS YOU", "DIDN'T KNOW"))
+    for text, y, color in ((line1, 390, (255, 255, 255, 255)), (line2, 545, (255, 225, 80, 255))):
+        size = 130
+        while size > 70 and d.textlength(text, font=head(size)) > 1160:   # long rubric names: smaller letters
+            size -= 6
+        d.text((60, y + (130 - size) // 2), text, font=head(size), fill=color, stroke_width=4,
+               stroke_fill=(0, 0, 0, 255))
     logo = ROOT / "video" / "public" / "brand" / "logo.png"
     if logo.exists():
         img.alpha_composite(Image.open(logo).convert("RGBA").resize((170, 170)), (1080, 30))
@@ -311,7 +316,7 @@ def _range_label(start: dt.date, end: dt.date) -> str:
     return f"{MONTHS[start.month - 1]} {start.day}, {start.year} – {MONTHS[end.month - 1]} {end.day}, {end.year}"
 
 
-def build(chosen: list, week: str) -> tuple:
+def build(chosen: list, week: str, rubric: dict | None = None) -> tuple:
     """Download, convert and join the Shorts. Returns (video path, chapter list, list of [entry, start])."""
     WORK.mkdir(exist_ok=True)
     assets = {a["name"]: a for a in archive_assets()}
@@ -327,7 +332,7 @@ def build(chosen: list, week: str) -> tuple:
     jobs = []
     for i, (h, src) in enumerate(ready, start=1):
         ov = WORK / f"panel_{i:02d}.png"
-        panel(ov, i, total, h.get("title", ""), h.get("theme") or "", week)
+        panel(ov, i, total, h.get("title", ""), h.get("theme") or "", week, rubric)
         jobs.append((src, ov, WORK / f"part_{i:02d}.mp4"))
     log(f"  converting {total} Shorts to 16:9 chapters…")
     with ThreadPoolExecutor(max_workers=2) as pool:
@@ -343,14 +348,15 @@ def build(chosen: list, week: str) -> tuple:
         chapters.append((t, h))
         t += sec
     if ready:
-        thumbnail(ready[0][1], WORK / "thumb.jpg", total)
+        thumbnail(ready[0][1], WORK / "thumb.jpg", total, rubric)
     log(f"  video ready: {total} chapters, {t / 60:.1f} minutes")
     return out, chapters, t
 
 
-def describe(chapters: list, week: str, total_sec: float) -> tuple[str, str, list]:
+def describe(chapters: list, week: str, total_sec: float, rubric: dict | None = None) -> tuple[str, str, list]:
     n = len(chapters)
-    title = f"{n} Things You Didn't Know About the World | {week}"
+    title = (f"{n} {rubric['facts']} You Didn't Know {rubric.get('emoji', '')} | {week}".replace("  ", " ")
+             if rubric and rubric.get("facts") else f"{n} Things You Didn't Know About the World | {week}")
     chapter_lines = [f"{_ts(t)} {h['title']}" for t, h in chapters]
     short_lines = [f"{i}. {h['title']}: https://youtube.com/shorts/{h['video_id']}"
                    for i, (_, h) in enumerate(chapters, start=1)]
@@ -359,7 +365,8 @@ def describe(chapters: list, week: str, total_sec: float) -> tuple[str, str, lis
     credits = ("Narration voices are AI-generated. Maps: Natural Earth. Footage: Pixabay and Pexels contributors"
                + (f". Music: {', '.join(chr(34) + m + chr(34) for m in music)} by Tanner Helland, CC BY 4.0 "
                   "(creativecommons.org/licenses/by/4.0), github.com/tannerhelland/free-music" if music else "") + ".")
-    head = (f"{n} surprising facts about how the world works, from this week's World Explained Shorts, in one "
+    about = f"{rubric['name'].lower()}" if rubric else "how the world works"
+    head = (f"{n} surprising facts about {about}, from this week's World Explained Shorts, in one "
             f"{max(1, round(total_sec / 60))}-minute video.\n💬 Which one surprised you most? Tell us its number 👇\n\n"
             "Chapters:\n" + "\n".join(chapter_lines) + "\n\n")
     tail = f"\n\n{credits}\n\nNew curiosities every day: subscribe!\n\n#didyouknow #facts #worldexplained"
@@ -374,6 +381,18 @@ def describe(chapters: list, week: str, total_sec: float) -> tuple[str, str, lis
         if len(body) <= 4900:
             break
     return title[:100], body[:4900], chapter_lines
+
+
+def week_rubric(chosen: list) -> dict | None:
+    """The rubric most of the week's Shorts belong to (at least 60% of them), from config.yaml."""
+    keys = [h.get("rubric") for h in chosen if h.get("rubric")]
+    if not keys:
+        return None
+    key = max(set(keys), key=keys.count)
+    if keys.count(key) < 0.6 * len(chosen):
+        return None
+    r = ((load_config().get("curiosity") or {}).get("rubrics") or {}).get(key)
+    return {**r, "key": key} if r else None
 
 
 def _already_uploaded(yt, title: str) -> str | None:
@@ -405,10 +424,13 @@ def main() -> None:
     zone = ZoneInfo(c["timezone"])
     week = _range_label(_when(chosen[0]).astimezone(zone).date(), _when(chosen[-1]).astimezone(zone).date())
     log(f"Weekly compilation: {len(ordered)} Shorts ({week})")
-    video, chapters, seconds = build(ordered, week)
+    rubric = week_rubric(chosen)
+    if rubric:
+        log(f"  rubric of the week: {rubric['name']}")
+    video, chapters, seconds = build(ordered, week, rubric)
     if len(chapters) < (1 if test else int(c["min_videos"])):
         sys.exit(f"Only {len(chapters)} Shorts could be used: no compilation this week.")
-    title, description, chapter_lines = describe(chapters, week, seconds)
+    title, description, chapter_lines = describe(chapters, week, seconds, rubric)
     log(f"  title: {title}")
     if test:
         log("Test mode: not uploading.\n" + description)

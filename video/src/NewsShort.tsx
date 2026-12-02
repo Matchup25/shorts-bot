@@ -14,7 +14,7 @@ import type { ShortProps } from "./types";
 const OVERLAP = 10; // frames the next scene overlaps the previous one (its entrance)
 const CUT_AFTER = 4.2; // seconds: longer scenes are split into two shots
 
-export const NewsShort: React.FC<ShortProps> = ({ channel, category, audio, scenes, words, accent, look }) => {
+export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audio, scenes, words, accent, look }) => {
   const { fps, durationInFrames } = useVideoConfig();
   const starts = scenes.map((s, i) => (i === 0 ? 0 : Math.round(s.start * fps) - 4));
   const orbit = look === "3d";
@@ -82,7 +82,7 @@ export const NewsShort: React.FC<ShortProps> = ({ channel, category, audio, scen
         );
       })}
 
-      <Brand channel={channel} category={category} />
+      <Brand channel={channel} category={category} label={label} />
       <Captions words={words} />
 
       {scenes.slice(1).map((scene, i) =>
