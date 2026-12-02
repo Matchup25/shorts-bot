@@ -172,7 +172,8 @@ def main() -> None:
                 log(f"  could not write it: {exc}")
                 break
             n_words = sum(len(sc["narration"].split()) for sc in draft["scenes"])
-            if n_words < int(size.get("min", lo - 10)):
+            short_ok = attempt == 2 and n_words >= 0.75 * int(size.get("min", lo - 10))   # last try: close enough
+            if n_words < int(size.get("min", lo - 10)) and not short_ok:
                 feedback = (f"- The narration has only {n_words} words; it must have {lo}-{hi}. "
                             "Explain the WHY in more depth with more facts from the sources; do not repeat sentences.")
                 log(f"  draft {attempt + 1} too short ({n_words} words), asking for a longer one")

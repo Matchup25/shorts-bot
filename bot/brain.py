@@ -357,8 +357,12 @@ Return JSON:
 {{"impressions": [{{"claim": "...", "evidence": "...", "supported": true}}],
  "stronger_than_outlet": false, "approved": true, "problems": ["..."]}}"""
         result = self.ask(prompt, temperature=0.0, prefer=self.cfg.get("checker_models"))
-        problems = list(result.get("problems") or [])
-        impressions = result.get("impressions") or []
+        if isinstance(result, list):   # some models wrap the answer in a list (crashed the Nov 30 run)
+            result = next((r for r in result if isinstance(r, dict)), {})
+        if not isinstance(result, dict) or "approved" not in result:
+            result = {"approved": False, "problems": ["The checker's answer was incomplete; check again."]}
+        problems = [str(p) for p in (result.get("problems") or []) if p]
+        impressions = [i for i in (result.get("impressions") or []) if isinstance(i, dict)]
         all_text = "\n".join(f"{s['title']}\n{s['text']}" for s in sources)
         weak = [i for i in impressions if not i.get("supported") or not evidence_in(i.get("evidence", ""), all_text)]
         unbacked = numbers_backed(f"{script['title']} {script['scenes'][0]['narration']}",
@@ -611,9 +615,10 @@ RULES
 - "category": "explained".
 - "description": 2 sentences on what the video explains.
 - "search_keywords": 3-4 keywords.
-- "question": a comment prompt people can answer in one word, a number or a name (max 15 words), like a quiz or a
-  guess that the video does NOT answer, e.g. "Guess: how many time zones does Russia have? 👇" or "Which country
-  would you add to this list? 👇". Never a yes/no "Would you...?" question.
+- "question": an EASY comment prompt anyone can answer in a few seconds with one word, a number or a name (max 15
+  words), like a quiz or a guess that the video does NOT answer, e.g. "Guess: how many time zones does Russia
+  have? 👇", "Which country would you add to this list? 👇" or "Spain or Portugal: which one? 👇". Never an obscure
+  year, a Latin name or a technical term nobody can guess, and never a yes/no "Would you...?" question.
 - "answer": the correct answer to the question in a few words, stated in the sources (we reply to viewers' guesses
   with it), or "" if the question has no single right answer.
 - "claims": every factual claim used in the narration and title.

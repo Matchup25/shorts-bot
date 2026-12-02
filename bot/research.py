@@ -44,9 +44,30 @@ def search(query: str, limit: int = 3) -> list:
         return []
 
 
+MEDIA = re.compile(r"\b(album|song|single|film|movie|band|television series|TV series|episode|novel|video game|"
+                   r"soundtrack|musical|sitcom|cartoon|animated series|comic|manga|anime)\b", re.I)
+
+
+def _words(text: str) -> set:
+    return {w.lower()[:5] for w in re.findall(r"[A-Za-z]{4,}", text) if w.lower() not in STOP}
+
+
+def relevant(art: dict, topic: str) -> bool:
+    """A searched article must be about the topic itself, not a list, an album or a TV show that shares a word."""
+    title = art["title"]
+    if re.match(r"(List|Lists|Index|Outline|Timeline) of ", title) or "(disambiguation)" in title:
+        return False
+    if re.search(r"\((album|song|film|band|TV series|novel|video game|[^)]*episode[^)]*)\)", title, re.I):
+        return False
+    first = re.split(r"(?<=[.!?])\s", art["text"][:600], maxsplit=1)[0]
+    if MEDIA.search(first) and not MEDIA.search(topic):
+        return False
+    return bool(_words(title) & _words(topic))
+
+
 def sources_for(topic: str, wiki_title: str = "") -> list:
-    """One or two encyclopedia articles about the topic."""
-    titles = ([wiki_title] if wiki_title else []) + search(topic)
+    """One or two encyclopedia articles about the topic (the one the AI named, then the best search hits)."""
+    titles = ([wiki_title] if wiki_title else []) + search(topic, limit=5)
     out, seen = [], set()
     for t in titles:
         if not t or t in seen:
@@ -56,6 +77,10 @@ def sources_for(topic: str, wiki_title: str = "") -> list:
             art = _extract(t)
         except requests.RequestException:
             art = None
+        named = bool(wiki_title) and t == wiki_title
+        if art and not named and not relevant(art, f"{topic} {wiki_title}"):
+            log(f"  left out an unrelated article: {art['title']}")
+            continue
         if art and art["title"] not in {a["title"] for a in out}:
             out.append(art)
         if len(out) >= 2:
