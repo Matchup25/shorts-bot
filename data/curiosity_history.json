@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 5.03
+    "age_days": 5.16
    },
    "2d": {
     "view": 348,
@@ -57,7 +57,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 4.03
+    "age_days": 4.16
    },
    "1d": {
     "view": 23,
@@ -98,7 +98,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 3.03
+    "age_days": 3.16
    },
    "1d": {
     "view": 4,
@@ -150,10 +150,10 @@
   "facts": "Why is Christmas celebrated on December twenty-fifth? Early church records from the second century show Christians remembered the birth of Jesus, but did not agree on a set date. The earliest document placing the birth on December twenty-fifth is the Chronograph of 354, written in Rome in 336. This date matched the Roman winter solstice and the festival of Sol Invictus, formalized by Pope Julius I between 337 and 352. Therefore, the church fixed this tradition, leading back to why December twenty-fifth remains our primary celebration.",
   "stats": {
    "latest": {
-    "view": 96,
+    "view": 94,
     "like": 12,
     "comment": 1,
-    "age_days": 2.16
+    "age_days": 2.28
    },
    "1d": {
     "view": 46,
@@ -199,10 +199,10 @@
   "facts": "In 1868, New Zealand adopted a standard time 11 hours and 30 minutes ahead of GMT. While most global regions use whole hourly offsets from Coordinated Universal Time, others deviate by half or quarter hours. On November 2, 1868, New Zealand adopted a standard time based on longitude 172 degrees 30 minutes east, giving an 11 hour 30 minute offset. By 1929, the majority of countries adopted hourly zones, though countries like India and Myanmar kept a 30 minute offset. Nepal was the last country to adopt a standard offset, shifting slightly to UTC plus 05:45 in 1986. Also, parts of Western Australia and South Australia use UTC plus 08:45, a practice dating back to at least 1935. These regional variations developed because areas kept local offsets instead of strict hourly zones, explaining why some time zones change by 30 or 45 minutes.",
   "stats": {
    "latest": {
-    "view": 34,
+    "view": 37,
     "like": 1,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.87
    },
    "1d": {
     "view": 34,
@@ -243,10 +243,10 @@
   "facts": "Why are letters on keyboards arranged in QWERTY order? In October 1867, Christopher Latham Sholes filed a patent for an early writing machine with alphabetical keys. In 1873, James Densmore sold the manufacturing rights for the Sholes and Glidden typewriter to E. Remington and Sons. Remington mechanics finalized the layout, placing the R key where the period key was to help salesmen. The layout became popular with the Remington No. 2 of 1878 and remains the standard today.",
   "stats": {
    "latest": {
-    "view": 55,
+    "view": 57,
     "like": 1,
     "comment": 1,
-    "age_days": 1.62
+    "age_days": 1.75
    },
    "1d": {
     "view": 55,
@@ -287,10 +287,10 @@
   "facts": "Have you ever wondered why we only see one side of the Moon? It all comes down to gravity. Earth's gravitational force pulls stronger on the Moon's near side than its far side. This gravitational gradient stretches the Moon slightly out of shape, creating two distinct tidal bulges across its surface. Because the Moon was spinning faster, these bulges shifted out of alignment, allowing Earth's gravity to exert a constant slowing torque. Over millions of years, this process slowed the Moon's rotation period to match its orbital period of 27.3 Earth days. Known as tidal locking, this interaction is even lengthening Earth's day from 6 hours over 4.5 billion years. With rotation and orbit now in total harmony, the Moon locks its face toward Earth, forcing us to ask...",
   "stats": {
    "latest": {
-    "view": 11,
+    "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 1.36
+    "age_days": 1.49
    },
    "1d": {
     "view": 11,
@@ -329,7 +329,7 @@
     "view": 28,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.99
    }
   }
  },
@@ -360,10 +360,10 @@
   "facts": "Why is part of Russia located inside the middle of Europe? This territory was formerly the northern part of East Prussia and was overwhelmingly inhabited by Germans for centuries. Following the defeat of Nazi Germany in World War Two, the Soviet Union annexed the region into the Russian SFSR in 1945. In the post-war era, the flight and expulsion of Germans left the area largely unpopulated until it was resettled by Soviet citizens. Today, this semi-exclave on the Baltic Sea has an area of 15,125 square kilometres and is bordered by Poland and Lithuania. In the 2021 Russian census, Kaliningrad Oblast recorded a population of roughly one million people, mostly ethnic Russians. That is why this westernmost Russian subject sits entirely surrounded by Europe.",
   "stats": {
    "latest": {
-    "view": 54,
+    "view": 81,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.87
    }
   }
  },
@@ -393,5 +393,32 @@
   "rubric": null,
   "answer": "1792",
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them."
+ },
+ {
+  "date": "2026-12-02T23:59",
+  "topic": "Why does a 15-minute train ride cross 4 different countries?",
+  "title": "Inside Europe's Most Complex Borders",
+  "video_id": "UFTbojmmw8Q",
+  "publish_at": "2026-12-03T03:00:00Z",
+  "slot": "2026-12-03T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baarle-Hertog",
+   "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)"
+  ],
+  "hook": "Restaurants split across complex borders had to move customers.",
+  "hook_score": 28.6,
+  "voice": "bf_emma",
+  "seconds": 38.8,
+  "demand": 462343,
+  "music": "Syntheticity",
+  "theme": "geography and borders",
+  "category": "explained",
+  "length": "long",
+  "words": 95,
+  "seasonal": false,
+  "question": "Guess: what year was the Treaty of Maastricht agreed for these borders? 👇",
+  "rubric": null,
+  "answer": "1843",
+  "facts": "Restaurants split across complex borders had to move customers. This unusual border complexity results from medieval treaties and land sales between the Lords of Breda and the Dukes of Brabant. These historical distributions were ratified in the 1843 Treaty of Maastricht. As of 2021, the Belgian municipality of Baarle-Hertog had a population of 2,935 people across 26 separate parcels of land. Different local laws meant restaurants in the Netherlands had to close earlier than those in Belgium. Customers simply moved to a table on the Belgian side, explaining why some houses sit in two countries."
  }
 ]
