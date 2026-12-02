@@ -466,5 +466,14 @@
   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
   "headline": "AI helped solve one of math's oldest unsolved problems",
   "media_id": "18092777672509880"
+ },
+ {
+  "slot": "2026-12-02T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-02T14:47+00:00",
+  "title": "Billions of stars, new planets and hidden black holes revealed in new map of Milky Way",
+  "link": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
+  "headline": "New map reveals two billion stars and hidden black holes",
+  "media_id": "18115134413236430"
  }
 ]
