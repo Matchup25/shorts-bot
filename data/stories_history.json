@@ -538,5 +538,14 @@
   "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
   "headline": "China proposes new rules to stop human-robot romances.",
   "media_id": "18143090611724660"
+ },
+ {
+  "slot": "2026-12-03T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-03T23:48+00:00",
+  "title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
+  "link": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
+  "headline": "Stolen NASA Lunar Rover Wheel Listed on Facebook",
+  "media_id": "18152790571529289"
  }
 ]
