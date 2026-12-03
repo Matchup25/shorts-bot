@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 10.16
+        "age_days": 10.53
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 9.99
+        "age_days": 10.37
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 9.49
+        "age_days": 9.87
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 9.24
+        "age_days": 9.62
       },
       "1d": {
         "view": 6,
@@ -193,7 +193,7 @@
       }
     },
     "retention": {
-      "views": 39,
+      "views": 40,
       "avg_pct": 60.7,
       "avg_sec": 20
     }
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 8.99
+        "age_days": 9.37
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 8.49
+        "age_days": 8.87
       },
       "1d": {
         "view": 56,
@@ -442,10 +442,10 @@
     },
     "stats": {
       "latest": {
-        "view": 188,
+        "view": 189,
         "like": 1,
         "comment": 1,
-        "age_days": 8.24
+        "age_days": 8.62
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 7.99
+        "age_days": 8.37
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 141,
         "like": 1,
         "comment": 1,
-        "age_days": 7.49
+        "age_days": 7.87
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 137,
         "like": 0,
         "comment": 1,
-        "age_days": 7.24
+        "age_days": 7.62
       },
       "1d": {
         "view": 115,
@@ -741,7 +741,7 @@
       }
     },
     "retention": {
-      "views": 134,
+      "views": 135,
       "avg_pct": 35.1,
       "avg_sec": 8
     }
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 6.99
+        "age_days": 7.37
       },
       "1d": {
         "view": 39,
@@ -817,6 +817,11 @@
         "comment": 1
       },
       "2d": {
+        "view": 43,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
         "view": 43,
         "like": 0,
         "comment": 1
@@ -896,7 +901,7 @@
         "view": 950,
         "like": 7,
         "comment": 2,
-        "age_days": 6.49
+        "age_days": 6.87
       },
       "1d": {
         "view": 921,
@@ -910,8 +915,8 @@
       }
     },
     "retention": {
-      "views": 948,
-      "avg_pct": 62.9,
+      "views": 950,
+      "avg_pct": 63.1,
       "avg_sec": 15
     }
   },
@@ -983,7 +988,7 @@
         "view": 181,
         "like": 2,
         "comment": 1,
-        "age_days": 6.24
+        "age_days": 6.62
       },
       "1d": {
         "view": 113,
@@ -997,7 +1002,7 @@
       }
     },
     "retention": {
-      "views": 180,
+      "views": 181,
       "avg_pct": 71.6,
       "avg_sec": 15
     }
@@ -1070,10 +1075,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 106,
+        "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 5.99
+        "age_days": 6.37
       },
       "1d": {
         "view": 83,
@@ -1087,9 +1092,9 @@
       }
     },
     "retention": {
-      "views": 105,
-      "avg_pct": 86.4,
-      "avg_sec": 18
+      "views": 106,
+      "avg_pct": 83.6,
+      "avg_sec": 17
     }
   },
   {
@@ -1150,7 +1155,7 @@
         "view": 324,
         "like": 0,
         "comment": 5,
-        "age_days": 5.49
+        "age_days": 5.87
       },
       "1d": {
         "view": 228,
@@ -1243,7 +1248,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 5.24
+        "age_days": 5.62
       },
       "1d": {
         "view": 1,
@@ -1332,7 +1337,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 4.99
+        "age_days": 5.37
       },
       "1d": {
         "view": 48,
@@ -1346,8 +1351,8 @@
       }
     },
     "retention": {
-      "views": 61,
-      "avg_pct": 44.1,
+      "views": 67,
+      "avg_pct": 45.3,
       "avg_sec": 11
     }
   },
@@ -1415,10 +1420,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 734,
+        "view": 738,
         "like": 1,
         "comment": 1,
-        "age_days": 4.49
+        "age_days": 4.87
       },
       "1d": {
         "view": 637,
@@ -1432,8 +1437,8 @@
       }
     },
     "retention": {
-      "views": 730,
-      "avg_pct": 47.0,
+      "views": 733,
+      "avg_pct": 46.9,
       "avg_sec": 12
     }
   },
@@ -1508,10 +1513,10 @@
     "music": "Syntheticity",
     "stats": {
       "latest": {
-        "view": 37,
+        "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 4.24
+        "age_days": 4.62
       },
       "1d": {
         "view": 35,
@@ -1520,7 +1525,7 @@
       }
     },
     "retention": {
-      "views": 40,
+      "views": 35,
       "avg_pct": 44.2,
       "avg_sec": 13
     }
@@ -1595,7 +1600,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 3.99
+        "age_days": 4.37
       },
       "1d": {
         "view": 68,
@@ -1604,7 +1609,7 @@
       }
     },
     "retention": {
-      "views": 77,
+      "views": 73,
       "avg_pct": 48.7,
       "avg_sec": 16
     }
@@ -1680,7 +1685,7 @@
         "view": 92,
         "like": 0,
         "comment": 1,
-        "age_days": 3.49
+        "age_days": 3.87
       },
       "1d": {
         "view": 81,
@@ -1689,9 +1694,9 @@
       }
     },
     "retention": {
-      "views": 87,
-      "avg_pct": 39.7,
-      "avg_sec": 6
+      "views": 96,
+      "avg_pct": 51.1,
+      "avg_sec": 8
     }
   },
   {
@@ -1766,10 +1771,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 49,
+        "view": 50,
         "like": 0,
         "comment": 1,
-        "age_days": 3.24
+        "age_days": 3.62
       },
       "2d": {
         "view": 49,
@@ -1778,7 +1783,7 @@
       }
     },
     "retention": {
-      "views": 45,
+      "views": 52,
       "avg_pct": 86.5,
       "avg_sec": 33
     }
@@ -1853,7 +1858,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 2.99
+        "age_days": 3.37
       },
       "2d": {
         "view": 96,
@@ -1862,9 +1867,9 @@
       }
     },
     "retention": {
-      "views": 68,
-      "avg_pct": 61.4,
-      "avg_sec": 9
+      "views": 96,
+      "avg_pct": 65.3,
+      "avg_sec": 10
     }
   },
   {
@@ -1914,10 +1919,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 63,
+        "view": 64,
         "like": 0,
         "comment": 1,
-        "age_days": 2.49
+        "age_days": 2.87
       },
       "2d": {
         "view": 62,
@@ -1926,9 +1931,9 @@
       }
     },
     "retention": {
-      "views": 3,
-      "avg_pct": 74,
-      "avg_sec": 18
+      "views": 51,
+      "avg_pct": 68.0,
+      "avg_sec": 16
     }
   },
   {
@@ -2002,10 +2007,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 210,
+        "view": 219,
         "like": 2,
         "comment": 3,
-        "age_days": 2.24
+        "age_days": 2.62
       },
       "1d": {
         "view": 207,
@@ -2017,6 +2022,11 @@
         "like": 2,
         "comment": 3
       }
+    },
+    "retention": {
+      "views": 160,
+      "avg_pct": 79.0,
+      "avg_sec": 24
     }
   },
   {
@@ -2091,10 +2101,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 5,
+        "view": 14,
         "like": 0,
         "comment": 1,
-        "age_days": 0.36
+        "age_days": 0.74
       }
     }
   },
@@ -2161,10 +2171,10 @@
     "music": "Daybreak",
     "stats": {
       "latest": {
-        "view": 7,
+        "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.49
       }
     }
   },
@@ -2228,6 +2238,81 @@
     },
     "hook_score": 40.8,
     "voice": "am_fenrir",
-    "music": "The Forest Awakes"
+    "music": "The Forest Awakes",
+    "stats": {
+      "latest": {
+        "view": 61,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.37
+      }
+    }
+  },
+  {
+    "date": "2026-12-03T02:54",
+    "title": "What's Hiding in the New Milky Way Map?",
+    "links": [
+      "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
+      "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+    ],
+    "video_id": "gJIlOa-ZeFA",
+    "publish_at": "2026-12-03T06:00:00Z",
+    "slot": "2026-12-03T06:00:00Z",
+    "category": "space",
+    "hook": "A billion-star space map just revealed thousands of hidden worlds and silent black holes.",
+    "words": 59,
+    "seconds": 24.4,
+    "demand": {
+      "query": "milky way map new black holes",
+      "videos": 10,
+      "views": 198550,
+      "top": 99500
+    },
+    "editor_rank": 1,
+    "contest": {
+      "titles": [
+        [
+          27.5,
+          "New Milky Way Map Reveals Black Holes 🌌"
+        ],
+        [
+          26.0,
+          "Milky Way Map: New Black Holes Found"
+        ],
+        [
+          26.0,
+          "Hidden Black Holes in New Milky Way Map"
+        ],
+        [
+          25.0,
+          "New Milky Way Map Shows Hidden Worlds"
+        ],
+        [
+          24.0,
+          "What's Hiding in the New Milky Way Map?"
+        ],
+        [
+          23.5,
+          "What the New Milky Way Map Found"
+        ]
+      ],
+      "hooks": [
+        [
+          28.06,
+          "Thousands of hidden worlds and silent black holes just appeared on a new space map."
+        ],
+        [
+          26.32,
+          "A billion-star space map just revealed thousands of hidden worlds and silent black holes."
+        ],
+        [
+          24.97,
+          "Nearly three billion celestial objects were just mapped by a space telescope."
+        ]
+      ]
+    },
+    "hook_score": 33.1,
+    "voice": "af_bella",
+    "music": "Destiny"
   }
 ]
