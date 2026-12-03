@@ -529,5 +529,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
   "headline": "China proposes emotions kill switch for companion robots.",
   "media_id": "18116188898145502"
+ },
+ {
+  "slot": "2026-12-03T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-03T21:09+00:00",
+  "title": "China seeks to regulate relationships between humans and robots",
+  "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+  "headline": "China proposes new rules to stop human-robot romances.",
+  "media_id": "18143090611724660"
  }
 ]
