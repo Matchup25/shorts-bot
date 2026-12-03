@@ -520,5 +520,14 @@
   "link": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
   "headline": "North Korea’s taekwondo added to UNESCO heritage list",
   "media_id": "18129177694917819"
+ },
+ {
+  "slot": "2026-12-03T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-03T17:47+00:00",
+  "title": "China proposes ‘emotions kill switch’ for robot companions",
+  "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+  "headline": "China proposes emotions kill switch for companion robots.",
+  "media_id": "18116188898145502"
  }
 ]
