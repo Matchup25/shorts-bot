@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 11.03
+        "age_days": 11.62
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 10.87
+        "age_days": 11.45
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 10.37
+        "age_days": 10.95
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 10.12
+        "age_days": 10.7
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 9.87
+        "age_days": 10.45
       },
       "1d": {
         "view": 87,
@@ -283,7 +283,7 @@
       }
     },
     "retention": {
-      "views": 120,
+      "views": 121,
       "avg_pct": 62.5,
       "avg_sec": 19
     }
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 9.37
+        "age_days": 9.95
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 191,
         "like": 1,
         "comment": 1,
-        "age_days": 9.12
+        "age_days": 9.7
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 8.87
+        "age_days": 9.45
       },
       "1d": {
         "view": 170,
@@ -624,10 +624,10 @@
     },
     "stats": {
       "latest": {
-        "view": 141,
+        "view": 142,
         "like": 1,
         "comment": 1,
-        "age_days": 8.37
+        "age_days": 8.95
       },
       "1d": {
         "view": 97,
@@ -646,8 +646,8 @@
       }
     },
     "retention": {
-      "views": 138,
-      "avg_pct": 66.1,
+      "views": 141,
+      "avg_pct": 64.7,
       "avg_sec": 13
     }
   },
@@ -722,7 +722,7 @@
         "view": 137,
         "like": 0,
         "comment": 1,
-        "age_days": 8.12
+        "age_days": 8.7
       },
       "1d": {
         "view": 115,
@@ -741,7 +741,7 @@
       }
     },
     "retention": {
-      "views": 135,
+      "views": 137,
       "avg_pct": 35.1,
       "avg_sec": 8
     }
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 8.45
       },
       "1d": {
         "view": 39,
@@ -898,10 +898,10 @@
     },
     "stats": {
       "latest": {
-        "view": 950,
-        "like": 7,
+        "view": 951,
+        "like": 8,
         "comment": 2,
-        "age_days": 7.37
+        "age_days": 7.95
       },
       "1d": {
         "view": 921,
@@ -990,10 +990,10 @@
     },
     "stats": {
       "latest": {
-        "view": 181,
+        "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 7.12
+        "age_days": 7.7
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 7.45
       },
       "1d": {
         "view": 83,
@@ -1097,6 +1097,11 @@
       },
       "2d": {
         "view": 106,
+        "like": 2,
+        "comment": 1
+      },
+      "7d": {
+        "view": 108,
         "like": 2,
         "comment": 1
       }
@@ -1165,7 +1170,7 @@
         "view": 324,
         "like": 0,
         "comment": 5,
-        "age_days": 6.37
+        "age_days": 6.95
       },
       "1d": {
         "view": 228,
@@ -1179,8 +1184,8 @@
       }
     },
     "retention": {
-      "views": 323,
-      "avg_pct": 97.3,
+      "views": 324,
+      "avg_pct": 97,
       "avg_sec": 16
     }
   },
@@ -1258,7 +1263,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 6.12
+        "age_days": 6.7
       },
       "1d": {
         "view": 1,
@@ -1347,7 +1352,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 6.45
       },
       "1d": {
         "view": 48,
@@ -1361,7 +1366,7 @@
       }
     },
     "retention": {
-      "views": 67,
+      "views": 69,
       "avg_pct": 45.3,
       "avg_sec": 11
     }
@@ -1430,10 +1435,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 738,
+        "view": 742,
         "like": 1,
         "comment": 1,
-        "age_days": 5.37
+        "age_days": 5.95
       },
       "1d": {
         "view": 637,
@@ -1447,8 +1452,8 @@
       }
     },
     "retention": {
-      "views": 733,
-      "avg_pct": 46.9,
+      "views": 734,
+      "avg_pct": 47.1,
       "avg_sec": 12
     }
   },
@@ -1526,7 +1531,7 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.7
       },
       "1d": {
         "view": 35,
@@ -1535,9 +1540,9 @@
       }
     },
     "retention": {
-      "views": 35,
-      "avg_pct": 44.2,
-      "avg_sec": 13
+      "views": 36,
+      "avg_pct": 38.1,
+      "avg_sec": 11
     }
   },
   {
@@ -1610,7 +1615,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.45
       },
       "1d": {
         "view": 68,
@@ -1619,7 +1624,7 @@
       }
     },
     "retention": {
-      "views": 73,
+      "views": 72,
       "avg_pct": 48.7,
       "avg_sec": 16
     }
@@ -1695,7 +1700,7 @@
         "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 4.37
+        "age_days": 4.95
       },
       "1d": {
         "view": 81,
@@ -1704,7 +1709,7 @@
       }
     },
     "retention": {
-      "views": 96,
+      "views": 92,
       "avg_pct": 51.1,
       "avg_sec": 8
     }
@@ -1784,7 +1789,7 @@
         "view": 50,
         "like": 0,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.7
       },
       "2d": {
         "view": 49,
@@ -1793,7 +1798,7 @@
       }
     },
     "retention": {
-      "views": 52,
+      "views": 50,
       "avg_pct": 86.5,
       "avg_sec": 33
     }
@@ -1868,7 +1873,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.45
       },
       "2d": {
         "view": 96,
@@ -1929,10 +1934,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 70,
+        "view": 75,
         "like": 0,
         "comment": 1,
-        "age_days": 3.37
+        "age_days": 3.95
       },
       "2d": {
         "view": 62,
@@ -1941,9 +1946,9 @@
       }
     },
     "retention": {
-      "views": 51,
-      "avg_pct": 68.0,
-      "avg_sec": 16
+      "views": 63,
+      "avg_pct": 68.6,
+      "avg_sec": 17
     }
   },
   {
@@ -2017,10 +2022,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 229,
+        "view": 236,
         "like": 2,
         "comment": 3,
-        "age_days": 3.12
+        "age_days": 3.7
       },
       "1d": {
         "view": 207,
@@ -2034,9 +2039,9 @@
       }
     },
     "retention": {
-      "views": 160,
-      "avg_pct": 79.0,
-      "avg_sec": 24
+      "views": 210,
+      "avg_pct": 70.8,
+      "avg_sec": 21
     }
   },
   {
@@ -2111,10 +2116,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 32,
+        "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 1.24
+        "age_days": 1.82
       },
       "1d": {
         "view": 32,
@@ -2186,10 +2191,15 @@
     "music": "Daybreak",
     "stats": {
       "latest": {
-        "view": 35,
+        "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 0.99
+        "age_days": 1.58
+      },
+      "1d": {
+        "view": 47,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -2256,10 +2266,15 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 87,
+        "view": 116,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.46
+      },
+      "1d": {
+        "view": 116,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -2331,10 +2346,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 16,
+        "view": 31,
         "like": 0,
         "comment": 1,
-        "age_days": 0.37
+        "age_days": 0.95
       }
     }
   },
@@ -2407,10 +2422,10 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 0,
+        "view": 11,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.7
       }
     }
   },
@@ -2482,6 +2497,80 @@
     },
     "hook_score": 39.2,
     "voice": "af_heart",
-    "music": "Defiance"
+    "music": "Defiance",
+    "stats": {
+      "latest": {
+        "view": 4,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.45
+      }
+    }
+  },
+  {
+    "date": "2026-12-04T04:56",
+    "title": "World's Largest Wildlife Crossing Opens",
+    "links": [
+      "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss"
+    ],
+    "video_id": "qgvwK68cpbM",
+    "publish_at": "2026-12-04T06:00:00Z",
+    "slot": "2026-12-04T06:00:00Z",
+    "category": "world",
+    "hook": "California just opened the world's largest wildlife crossing over ten freeway lanes.",
+    "words": 46,
+    "seconds": 20.6,
+    "demand": {
+      "query": "worlds largest wildlife crossing california",
+      "videos": 10,
+      "views": 653906,
+      "top": 178104
+    },
+    "editor_rank": 5,
+    "contest": {
+      "titles": [
+        [
+          25.5,
+          "World's Largest Wildlife Crossing Opens"
+        ],
+        [
+          25.5,
+          "$114M Wildlife Crossing Opens in California"
+        ],
+        [
+          25.0,
+          "Inside California's $114M Wildlife Crossing"
+        ],
+        [
+          24.0,
+          "The World's Largest Wildlife Crossing in CA"
+        ],
+        [
+          23.5,
+          "California's Massive Wildlife Crossing Opens"
+        ],
+        [
+          22.5,
+          "Why Did This Freeway Bridge Cost $114M?"
+        ]
+      ],
+      "hooks": [
+        [
+          27.56,
+          "California just opened the world's largest wildlife crossing over ten freeway lanes."
+        ],
+        [
+          26.41,
+          "One hundred fourteen million dollars was spent on this massive California wildlife bridge."
+        ],
+        [
+          23.45,
+          "This bridge over ten freeway lanes cost one hundred fourteen million dollars."
+        ]
+      ]
+    },
+    "hook_score": 39.0,
+    "voice": "am_michael",
+    "music": "Syntheticity"
   }
 ]
