@@ -574,5 +574,14 @@
   "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
   "headline": "1,098-carat diamond formed deep beneath Earth",
   "media_id": "18138890875780512"
+ },
+ {
+  "slot": "2026-12-04T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-04T20:47+00:00",
+  "title": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
+  "link": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
+  "headline": "An astronaut is preparing to run a marathon in space.",
+  "media_id": "17982832530152397"
  }
 ]
