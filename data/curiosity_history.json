@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 6.04
+    "age_days": 6.16
    },
    "2d": {
     "view": 348,
@@ -57,7 +57,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 5.04
+    "age_days": 5.16
    },
    "1d": {
     "view": 23,
@@ -98,7 +98,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 4.04
+    "age_days": 4.16
    },
    "1d": {
     "view": 4,
@@ -153,7 +153,7 @@
     "view": 94,
     "like": 12,
     "comment": 1,
-    "age_days": 3.16
+    "age_days": 3.28
    },
    "1d": {
     "view": 46,
@@ -202,7 +202,7 @@
     "view": 39,
     "like": 1,
     "comment": 1,
-    "age_days": 2.75
+    "age_days": 2.87
    },
    "1d": {
     "view": 34,
@@ -251,7 +251,7 @@
     "view": 63,
     "like": 1,
     "comment": 1,
-    "age_days": 2.63
+    "age_days": 2.75
    },
    "1d": {
     "view": 55,
@@ -300,7 +300,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 2.37
+    "age_days": 2.49
    },
    "1d": {
     "view": 11,
@@ -346,10 +346,10 @@
   "facts": "This is why the winter solstice is the shortest day. This occurs when Earth's pole reaches its maximum tilt away from the Sun, on December 21 or 22 in the north. During this event, that hemisphere experiences its lowest solar arc, longest night, and shortest period of daylight. Ancient cultures marked this turning point, including the Romans who celebrated the festival Dies Natalis Solis Invicti on December 25 in AD 274. Because daylight hours stop decreasing here and begin to increase again, cultures celebrated the symbolic rebirth of the Sun.",
   "stats": {
    "latest": {
-    "view": 37,
+    "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.99
    },
    "1d": {
     "view": 37,
@@ -393,7 +393,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 1.75
+    "age_days": 1.87
    },
    "1d": {
     "view": 98,
@@ -435,10 +435,10 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 47,
-    "like": 2,
+    "view": 57,
+    "like": 1,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.99
    }
   }
  },
@@ -470,10 +470,10 @@
   "facts": "Restaurants split across complex borders had to move customers. This unusual border complexity results from medieval treaties and land sales between the Lords of Breda and the Dukes of Brabant. These historical distributions were ratified in the 1843 Treaty of Maastricht. As of 2021, the Belgian municipality of Baarle-Hertog had a population of 2,935 people across 26 separate parcels of land. Different local laws meant restaurants in the Netherlands had to close earlier than those in Belgium. Customers simply moved to a table on the Belgian side, explaining why some houses sit in two countries.",
   "stats": {
    "latest": {
-    "view": 19,
+    "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 0.75
+    "age_days": 0.87
    }
   }
  },
@@ -503,5 +503,32 @@
   "rubric": null,
   "answer": "Netherlands",
   "facts": "Ever wonder why carrots are orange? The wild carrot was first cultivated in Iran for its leaves and seeds. Its bright orange colour comes from beta‑carotene, a vitamin A pigment. Later, Dutch growers bred orange varieties, making orange the common carrot colour today. That pigment not only gives the hue but also supplies vitamin A, completing the story of the orange carrot."
+ },
+ {
+  "date": "2026-12-04T00:00",
+  "topic": "Why Is Bluetooth Named After a 10th-Century Viking King?",
+  "title": "Bluetooth Name Origin: A Viking King?",
+  "video_id": "kvjhveECJxM",
+  "publish_at": "2026-12-04T03:00:00Z",
+  "slot": "2026-12-04T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bluetooth",
+   "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+  ],
+  "hook": "Bluetooth was only meant to be a temporary placeholder name.",
+  "hook_score": 44.4,
+  "voice": "af_bella",
+  "seconds": 32.4,
+  "demand": 771385,
+  "music": "The Forest Awakes",
+  "theme": "inventions and technology",
+  "category": "explained",
+  "length": "long",
+  "words": 81,
+  "seasonal": false,
+  "question": "Guess: in what year was Bluetooth first proposed as a codename? 👇",
+  "rubric": null,
+  "answer": "1997",
+  "facts": "Bluetooth was only meant to be a temporary placeholder name. In 1997, Intel employee Jim Kardach proposed the codename after reading a novel about Vikings. He learned about King Harald Bluetooth, who had united disparate Danish tribes into a single kingdom. Kardach chose the name because the technology similarly unites communication protocols. It was only meant as a temporary placeholder until marketing chose a permanent name. However, a trademark search for alternative names could not be completed in time for launch."
  }
 ]
