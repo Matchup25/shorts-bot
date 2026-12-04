@@ -21,10 +21,15 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 6.16
+    "age_days": 7.03
    },
    "2d": {
     "view": 348,
+    "like": 6,
+    "comment": 1
+   },
+   "7d": {
+    "view": 347,
     "like": 6,
     "comment": 1
    }
@@ -57,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 5.16
+    "age_days": 6.03
    },
    "1d": {
     "view": 23,
@@ -95,10 +100,10 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 6,
+    "view": 7,
     "like": 0,
     "comment": 1,
-    "age_days": 4.16
+    "age_days": 5.03
    },
    "1d": {
     "view": 4,
@@ -150,10 +155,10 @@
   "facts": "Why is Christmas celebrated on December twenty-fifth? Early church records from the second century show Christians remembered the birth of Jesus, but did not agree on a set date. The earliest document placing the birth on December twenty-fifth is the Chronograph of 354, written in Rome in 336. This date matched the Roman winter solstice and the festival of Sol Invictus, formalized by Pope Julius I between 337 and 352. Therefore, the church fixed this tradition, leading back to why December twenty-fifth remains our primary celebration.",
   "stats": {
    "latest": {
-    "view": 94,
+    "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 3.28
+    "age_days": 4.16
    },
    "1d": {
     "view": 46,
@@ -167,9 +172,9 @@
    }
   },
   "retention": {
-   "views": 80,
-   "avg_pct": 75.0,
-   "avg_sec": 29
+   "views": 97,
+   "avg_pct": 66.8,
+   "avg_sec": 26
   }
  },
  {
@@ -202,7 +207,7 @@
     "view": 39,
     "like": 1,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 3.74
    },
    "1d": {
     "view": 34,
@@ -216,9 +221,9 @@
    }
   },
   "retention": {
-   "views": 33,
-   "avg_pct": 48.5,
-   "avg_sec": 31
+   "views": 39,
+   "avg_pct": 48.1,
+   "avg_sec": 30
   }
  },
  {
@@ -248,10 +253,10 @@
   "facts": "Why are letters on keyboards arranged in QWERTY order? In October 1867, Christopher Latham Sholes filed a patent for an early writing machine with alphabetical keys. In 1873, James Densmore sold the manufacturing rights for the Sholes and Glidden typewriter to E. Remington and Sons. Remington mechanics finalized the layout, placing the R key where the period key was to help salesmen. The layout became popular with the Remington No. 2 of 1878 and remains the standard today.",
   "stats": {
    "latest": {
-    "view": 63,
+    "view": 64,
     "like": 1,
     "comment": 1,
-    "age_days": 2.75
+    "age_days": 3.62
    },
    "1d": {
     "view": 55,
@@ -265,9 +270,9 @@
    }
   },
   "retention": {
-   "views": 38,
-   "avg_pct": 56.3,
-   "avg_sec": 19
+   "views": 64,
+   "avg_pct": 48.3,
+   "avg_sec": 16
   }
  },
  {
@@ -297,10 +302,10 @@
   "facts": "Have you ever wondered why we only see one side of the Moon? It all comes down to gravity. Earth's gravitational force pulls stronger on the Moon's near side than its far side. This gravitational gradient stretches the Moon slightly out of shape, creating two distinct tidal bulges across its surface. Because the Moon was spinning faster, these bulges shifted out of alignment, allowing Earth's gravity to exert a constant slowing torque. Over millions of years, this process slowed the Moon's rotation period to match its orbital period of 27.3 Earth days. Known as tidal locking, this interaction is even lengthening Earth's day from 6 hours over 4.5 billion years. With rotation and orbit now in total harmony, the Moon locks its face toward Earth, forcing us to ask...",
   "stats": {
    "latest": {
-    "view": 15,
+    "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 2.49
+    "age_days": 3.36
    },
    "1d": {
     "view": 11,
@@ -314,9 +319,9 @@
    }
   },
   "retention": {
-   "views": 10,
-   "avg_pct": 12.1,
-   "avg_sec": 6
+   "views": 15,
+   "avg_pct": 33.8,
+   "avg_sec": 16
   }
  },
  {
@@ -346,20 +351,25 @@
   "facts": "This is why the winter solstice is the shortest day. This occurs when Earth's pole reaches its maximum tilt away from the Sun, on December 21 or 22 in the north. During this event, that hemisphere experiences its lowest solar arc, longest night, and shortest period of daylight. Ancient cultures marked this turning point, including the Romans who celebrated the festival Dies Natalis Solis Invicti on December 25 in AD 274. Because daylight hours stop decreasing here and begin to increase again, cultures celebrated the symbolic rebirth of the Sun.",
   "stats": {
    "latest": {
-    "view": 38,
+    "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 1.99
+    "age_days": 2.87
    },
    "1d": {
     "view": 37,
     "like": 0,
     "comment": 1
+   },
+   "2d": {
+    "view": 41,
+    "like": 0,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 19,
-   "avg_pct": 29.8,
+   "views": 35,
+   "avg_pct": 30.0,
    "avg_sec": 11
   }
  },
@@ -390,21 +400,26 @@
   "facts": "Why is part of Russia located inside the middle of Europe? This territory was formerly the northern part of East Prussia and was overwhelmingly inhabited by Germans for centuries. Following the defeat of Nazi Germany in World War Two, the Soviet Union annexed the region into the Russian SFSR in 1945. In the post-war era, the flight and expulsion of Germans left the area largely unpopulated until it was resettled by Soviet citizens. Today, this semi-exclave on the Baltic Sea has an area of 15,125 square kilometres and is bordered by Poland and Lithuania. In the 2021 Russian census, Kaliningrad Oblast recorded a population of roughly one million people, mostly ethnic Russians. That is why this westernmost Russian subject sits entirely surrounded by Europe.",
   "stats": {
    "latest": {
-    "view": 98,
+    "view": 112,
     "like": 1,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 2.74
    },
    "1d": {
     "view": 98,
     "like": 1,
     "comment": 1
+   },
+   "2d": {
+    "view": 112,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 12,
-   "avg_pct": 33.1,
-   "avg_sec": 16
+   "views": 92,
+   "avg_pct": 33.6,
+   "avg_sec": 17
   }
  },
  {
@@ -435,11 +450,21 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 57,
+    "view": 70,
     "like": 1,
     "comment": 1,
-    "age_days": 0.99
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 70,
+    "like": 1,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 27,
+   "avg_pct": 24.6,
+   "avg_sec": 5
   }
  },
  {
@@ -470,11 +495,21 @@
   "facts": "Restaurants split across complex borders had to move customers. This unusual border complexity results from medieval treaties and land sales between the Lords of Breda and the Dukes of Brabant. These historical distributions were ratified in the 1843 Treaty of Maastricht. As of 2021, the Belgian municipality of Baarle-Hertog had a population of 2,935 people across 26 separate parcels of land. Different local laws meant restaurants in the Netherlands had to close earlier than those in Belgium. Customers simply moved to a table on the Belgian side, explaining why some houses sit in two countries.",
   "stats": {
    "latest": {
-    "view": 23,
+    "view": 40,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 1.74
+   },
+   "1d": {
+    "view": 40,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 1,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -502,7 +537,15 @@
   "question": "Guess which country first bred the orange carrot? 👇",
   "rubric": null,
   "answer": "Netherlands",
-  "facts": "Ever wonder why carrots are orange? The wild carrot was first cultivated in Iran for its leaves and seeds. Its bright orange colour comes from beta‑carotene, a vitamin A pigment. Later, Dutch growers bred orange varieties, making orange the common carrot colour today. That pigment not only gives the hue but also supplies vitamin A, completing the story of the orange carrot."
+  "facts": "Ever wonder why carrots are orange? The wild carrot was first cultivated in Iran for its leaves and seeds. Its bright orange colour comes from beta‑carotene, a vitamin A pigment. Later, Dutch growers bred orange varieties, making orange the common carrot colour today. That pigment not only gives the hue but also supplies vitamin A, completing the story of the orange carrot.",
+  "stats": {
+   "latest": {
+    "view": 63,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
  },
  {
   "date": "2026-12-04T00:00",
@@ -529,6 +572,40 @@
   "question": "Guess: in what year was Bluetooth first proposed as a codename? 👇",
   "rubric": null,
   "answer": "1997",
-  "facts": "Bluetooth was only meant to be a temporary placeholder name. In 1997, Intel employee Jim Kardach proposed the codename after reading a novel about Vikings. He learned about King Harald Bluetooth, who had united disparate Danish tribes into a single kingdom. Kardach chose the name because the technology similarly unites communication protocols. It was only meant as a temporary placeholder until marketing chose a permanent name. However, a trademark search for alternative names could not be completed in time for launch."
+  "facts": "Bluetooth was only meant to be a temporary placeholder name. In 1997, Intel employee Jim Kardach proposed the codename after reading a novel about Vikings. He learned about King Harald Bluetooth, who had united disparate Danish tribes into a single kingdom. Kardach chose the name because the technology similarly unites communication protocols. It was only meant as a temporary placeholder until marketing chose a permanent name. However, a trademark search for alternative names could not be completed in time for launch.",
+  "stats": {
+   "latest": {
+    "view": 9,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.74
+   }
+  }
+ },
+ {
+  "date": "2026-12-04T20:55",
+  "topic": "Why Do Our Ears Pop When We Fly?",
+  "title": "Why Do Our Ears Pop When We Fly? ✈️",
+  "video_id": "PfJZRRAKw7o",
+  "publish_at": "2026-12-05T00:00:00Z",
+  "slot": "2026-12-05T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eustachian_tube"
+  ],
+  "hook": "Thirty-five millimeters long, this tube explains why ears pop on an airplane.",
+  "hook_score": 28.6,
+  "voice": "bm_george",
+  "seconds": 29.3,
+  "demand": 68195,
+  "music": "The Forest Awakes",
+  "theme": "the human body",
+  "category": "explained",
+  "length": "short",
+  "words": 66,
+  "seasonal": false,
+  "question": "Guess: what is the length of the Eustachian tube in adult humans in millimeters? 👇",
+  "rubric": null,
+  "answer": "35 mm",
+  "facts": "Thirty-five millimeters long, this tube explains why ears pop on an airplane. In adult humans, the Eustachian tube links the nasopharynx to the middle ear and is about 35 millimeters long. Normally collapsed, this tube gapes open with swallowing so the middle ear adjusts to changing atmospheric pressure. Named after Italian anatomist Bartolomeo Eustachi, this natural valve prevents damage by equalizing pressure every time you swallow."
  }
 ]
