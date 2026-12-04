@@ -547,5 +547,14 @@
   "link": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
   "headline": "Stolen NASA Lunar Rover Wheel Listed on Facebook",
   "media_id": "18152790571529289"
+ },
+ {
+  "slot": "2026-12-04T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-04T03:09+00:00",
+  "title": "Watch: World's largest wildlife crossing opens in California",
+  "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+  "headline": "The world's largest wildlife crossing has opened in California",
+  "media_id": "17943757626403753"
  }
 ]
