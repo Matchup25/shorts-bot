@@ -583,5 +583,14 @@
   "link": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
   "headline": "An astronaut is preparing to run a marathon in space.",
   "media_id": "17982832530152397"
+ },
+ {
+  "slot": "2026-12-04T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-04T23:47+00:00",
+  "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+  "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+  "headline": "Thousands flock to Cuban beach for washed-up chocolate",
+  "media_id": "18099904496134730"
  }
 ]
