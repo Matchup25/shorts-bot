@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 11.78
+        "age_days": 12.06
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 11.62
+        "age_days": 11.89
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 11.12
+        "age_days": 11.39
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 10.87
+        "age_days": 11.14
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 10.62
+        "age_days": 10.89
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 10.12
+        "age_days": 10.39
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 191,
         "like": 1,
         "comment": 1,
-        "age_days": 9.87
+        "age_days": 10.14
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 9.62
+        "age_days": 9.89
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 142,
         "like": 1,
         "comment": 1,
-        "age_days": 9.12
+        "age_days": 9.39
       },
       "1d": {
         "view": 97,
@@ -719,10 +719,10 @@
     },
     "stats": {
       "latest": {
-        "view": 137,
+        "view": 138,
         "like": 0,
         "comment": 1,
-        "age_days": 8.87
+        "age_days": 9.14
       },
       "1d": {
         "view": 115,
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 8.62
+        "age_days": 8.89
       },
       "1d": {
         "view": 39,
@@ -901,7 +901,7 @@
         "view": 951,
         "like": 8,
         "comment": 2,
-        "age_days": 8.12
+        "age_days": 8.39
       },
       "1d": {
         "view": 921,
@@ -993,7 +993,7 @@
         "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 8.14
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 7.62
+        "age_days": 7.89
       },
       "1d": {
         "view": 83,
@@ -1170,7 +1170,7 @@
         "view": 325,
         "like": 0,
         "comment": 5,
-        "age_days": 7.12
+        "age_days": 7.39
       },
       "1d": {
         "view": 228,
@@ -1268,7 +1268,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 7.14
       },
       "1d": {
         "view": 1,
@@ -1276,6 +1276,11 @@
         "comment": 1
       },
       "2d": {
+        "view": 2,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
         "view": 2,
         "like": 0,
         "comment": 1
@@ -1357,7 +1362,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 6.62
+        "age_days": 6.89
       },
       "1d": {
         "view": 48,
@@ -1440,10 +1445,10 @@
     "music": "The Forest Awakes",
     "stats": {
       "latest": {
-        "view": 742,
+        "view": 744,
         "like": 1,
         "comment": 1,
-        "age_days": 6.12
+        "age_days": 6.39
       },
       "1d": {
         "view": 637,
@@ -1536,7 +1541,7 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 6.14
       },
       "1d": {
         "view": 35,
@@ -1620,7 +1625,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 5.62
+        "age_days": 5.89
       },
       "1d": {
         "view": 68,
@@ -1705,7 +1710,7 @@
         "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.39
       },
       "1d": {
         "view": 81,
@@ -1794,7 +1799,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.14
       },
       "2d": {
         "view": 49,
@@ -1878,7 +1883,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 4.62
+        "age_days": 4.89
       },
       "2d": {
         "view": 96,
@@ -1939,10 +1944,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 75,
+        "view": 77,
         "like": 0,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.39
       },
       "2d": {
         "view": 62,
@@ -2030,7 +2035,7 @@
         "view": 236,
         "like": 2,
         "comment": 3,
-        "age_days": 3.87
+        "age_days": 4.14
       },
       "1d": {
         "view": 207,
@@ -2121,13 +2126,18 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 44,
+        "view": 45,
         "like": 0,
         "comment": 1,
-        "age_days": 1.99
+        "age_days": 2.26
       },
       "1d": {
         "view": 32,
+        "like": 0,
+        "comment": 1
+      },
+      "2d": {
+        "view": 45,
         "like": 0,
         "comment": 1
       }
@@ -2197,13 +2207,18 @@
     "stats": {
       "latest": {
         "view": 48,
-        "like": 0,
+        "like": 1,
         "comment": 1,
-        "age_days": 1.74
+        "age_days": 2.02
       },
       "1d": {
         "view": 47,
         "like": 0,
+        "comment": 1
+      },
+      "2d": {
+        "view": 48,
+        "like": 1,
         "comment": 1
       }
     }
@@ -2274,7 +2289,7 @@
         "view": 116,
         "like": 0,
         "comment": 1,
-        "age_days": 1.62
+        "age_days": 1.9
       },
       "1d": {
         "view": 116,
@@ -2351,10 +2366,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 33,
+        "view": 39,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.39
       },
       "1d": {
         "view": 33,
@@ -2432,10 +2447,15 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 13,
-        "like": 0,
+        "view": 16,
+        "like": 1,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.14
+      },
+      "1d": {
+        "view": 16,
+        "like": 1,
+        "comment": 1
       }
     }
   },
@@ -2510,10 +2530,10 @@
     "music": "Defiance",
     "stats": {
       "latest": {
-        "view": 4,
+        "view": 7,
         "like": 0,
         "comment": 1,
-        "age_days": 0.62
+        "age_days": 0.89
       }
     }
   },
@@ -2587,7 +2607,7 @@
         "view": 12,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.39
       }
     }
   },
@@ -2660,6 +2680,76 @@
     },
     "hook_score": 63.4,
     "voice": "bf_emma",
+    "music": "Destiny",
+    "stats": {
+      "latest": {
+        "view": 1,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.14
+      }
+    }
+  },
+  {
+    "date": "2026-12-04T15:33",
+    "title": "Spotting the Geminid Meteor Shower in the West",
+    "links": [
+      "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss"
+    ],
+    "video_id": "Hduecj99VjE",
+    "publish_at": "2026-12-04T18:00:00Z",
+    "slot": "2026-12-04T18:00:00Z",
+    "category": "space",
+    "hook": "Over 120 multi-coloured meteors per hour streak across the night sky every December.",
+    "words": 77,
+    "seconds": 33.3,
+    "demand": {
+      "query": "geminid meteor shower",
+      "videos": 10,
+      "views": 2040216,
+      "top": 1693856
+    },
+    "editor_rank": 3,
+    "contest": {
+      "titles": [
+        [
+          24.5,
+          "Spotting the Geminid meteor shower in the West"
+        ],
+        [
+          24.5,
+          "Geminid meteor shower West viewing spots"
+        ],
+        [
+          24.5,
+          "Geminid meteor shower West viewing guide"
+        ],
+        [
+          24.0,
+          "Where to spot Geminid meteor shower in the West"
+        ],
+        [
+          24.0,
+          "Where to see the Geminid meteor shower"
+        ]
+      ],
+      "hooks": [
+        [
+          25.41,
+          "Over 120 multi-coloured meteors per hour streak across the night sky every December."
+        ],
+        [
+          23.97,
+          "Over 120 meteors per hour light up the night sky every December."
+        ],
+        [
+          22.97,
+          "Over 120 multi-coloured meteors streak across the night sky every December."
+        ]
+      ]
+    },
+    "hook_score": 47.8,
+    "voice": "am_fenrir",
     "music": "Destiny"
   }
 ]
