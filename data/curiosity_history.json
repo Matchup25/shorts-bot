@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 7.03
+    "age_days": 7.11
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 6.03
+    "age_days": 6.11
    },
    "1d": {
     "view": 23,
@@ -103,7 +103,7 @@
     "view": 7,
     "like": 0,
     "comment": 1,
-    "age_days": 5.03
+    "age_days": 5.11
    },
    "1d": {
     "view": 4,
@@ -158,7 +158,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 4.16
+    "age_days": 4.24
    },
    "1d": {
     "view": 46,
@@ -207,7 +207,7 @@
     "view": 39,
     "like": 1,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.82
    },
    "1d": {
     "view": 34,
@@ -256,7 +256,7 @@
     "view": 64,
     "like": 1,
     "comment": 1,
-    "age_days": 3.62
+    "age_days": 3.7
    },
    "1d": {
     "view": 55,
@@ -305,7 +305,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 3.36
+    "age_days": 3.44
    },
    "1d": {
     "view": 11,
@@ -354,7 +354,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.95
    },
    "1d": {
     "view": 37,
@@ -403,7 +403,7 @@
     "view": 112,
     "like": 1,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.82
    },
    "1d": {
     "view": 98,
@@ -453,7 +453,7 @@
     "view": 70,
     "like": 1,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.95
    },
    "1d": {
     "view": 70,
@@ -498,7 +498,7 @@
     "view": 40,
     "like": 0,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.82
    },
    "1d": {
     "view": 40,
@@ -543,7 +543,7 @@
     "view": 63,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.95
    }
   }
  },
@@ -578,7 +578,7 @@
     "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.82
    }
   }
  },
@@ -607,5 +607,32 @@
   "rubric": null,
   "answer": "35 mm",
   "facts": "Thirty-five millimeters long, this tube explains why ears pop on an airplane. In adult humans, the Eustachian tube links the nasopharynx to the middle ear and is about 35 millimeters long. Normally collapsed, this tube gapes open with swallowing so the middle ear adjusts to changing atmospheric pressure. Named after Italian anatomist Bartolomeo Eustachi, this natural valve prevents damage by equalizing pressure every time you swallow."
+ },
+ {
+  "date": "2026-12-04T22:53",
+  "topic": "Why Are These Two Islands 2 Miles Apart but 21 Hours Ahead? 🇺🇸🇷🇺",
+  "title": "Diomede Islands: 2 Miles Apart, 21 Hours Apart",
+  "video_id": "cn3JI6liIwE",
+  "publish_at": "2026-12-05T03:00:00Z",
+  "slot": "2026-12-05T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diomede_Islands",
+   "https://en.wikipedia.org/wiki/Chatham_Islands"
+  ],
+  "hook": "How can two islands be two miles apart and 21 hours apart?",
+  "hook_score": 50.6,
+  "voice": "af_heart",
+  "seconds": 28.4,
+  "demand": 230720,
+  "music": "Defiance",
+  "theme": "geography and borders",
+  "category": "explained",
+  "length": "long",
+  "words": 81,
+  "seasonal": false,
+  "question": "Guess: in which U.S. State is Little Diomede located? 👇",
+  "rubric": null,
+  "answer": "Alaska",
+  "facts": "How can two islands be two miles apart and 21 hours apart? The Diomede Islands sit in the middle of the Bering Strait between Alaska and Siberia. Big Diomede is part of Russia, while Little Diomede belongs to the United States. An international border runs directly between them, serving as the International Date Line. Because of locally defined time zones, Big Diomede is twenty-one hours ahead of Little Diomede. That is why these neighbors are nicknamed Yesterday Island and Tomorrow Island."
  }
 ]
