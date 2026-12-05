@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 12.77
+        "age_days": 13.03
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 12.6
+        "age_days": 12.87
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 12.1
+        "age_days": 12.37
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 11.85
+        "age_days": 12.12
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 11.6
+        "age_days": 11.87
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 11.1
+        "age_days": 11.37
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 191,
         "like": 1,
         "comment": 1,
-        "age_days": 10.85
+        "age_days": 11.12
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 10.6
+        "age_days": 10.87
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 142,
         "like": 1,
         "comment": 1,
-        "age_days": 10.1
+        "age_days": 10.37
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 138,
         "like": 0,
         "comment": 1,
-        "age_days": 9.85
+        "age_days": 10.12
       },
       "1d": {
         "view": 115,
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 9.6
+        "age_days": 9.87
       },
       "1d": {
         "view": 39,
@@ -901,7 +901,7 @@
         "view": 953,
         "like": 8,
         "comment": 2,
-        "age_days": 9.1
+        "age_days": 9.37
       },
       "1d": {
         "view": 921,
@@ -993,7 +993,7 @@
         "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 8.85
+        "age_days": 9.12
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 8.6
+        "age_days": 8.87
       },
       "1d": {
         "view": 83,
@@ -1167,10 +1167,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 325,
+        "view": 326,
         "like": 0,
         "comment": 5,
-        "age_days": 8.1
+        "age_days": 8.37
       },
       "1d": {
         "view": 228,
@@ -1268,7 +1268,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 7.85
+        "age_days": 8.12
       },
       "1d": {
         "view": 1,
@@ -1362,7 +1362,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 7.6
+        "age_days": 7.87
       },
       "1d": {
         "view": 48,
@@ -1453,7 +1453,7 @@
         "view": 746,
         "like": 1,
         "comment": 1,
-        "age_days": 7.1
+        "age_days": 7.37
       },
       "1d": {
         "view": 637,
@@ -1551,10 +1551,15 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 6.85
+        "age_days": 7.12
       },
       "1d": {
         "view": 35,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
+        "view": 36,
         "like": 0,
         "comment": 1
       }
@@ -1635,7 +1640,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 6.6
+        "age_days": 6.87
       },
       "1d": {
         "view": 68,
@@ -1720,7 +1725,7 @@
         "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 6.1
+        "age_days": 6.37
       },
       "1d": {
         "view": 81,
@@ -1809,7 +1814,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 5.85
+        "age_days": 6.12
       },
       "2d": {
         "view": 49,
@@ -1893,7 +1898,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 5.6
+        "age_days": 5.87
       },
       "2d": {
         "view": 96,
@@ -1957,7 +1962,7 @@
         "view": 79,
         "like": 0,
         "comment": 1,
-        "age_days": 5.1
+        "age_days": 5.37
       },
       "2d": {
         "view": 62,
@@ -2045,7 +2050,7 @@
         "view": 237,
         "like": 2,
         "comment": 3,
-        "age_days": 4.85
+        "age_days": 5.12
       },
       "1d": {
         "view": 207,
@@ -2139,7 +2144,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 2.98
+        "age_days": 3.24
       },
       "1d": {
         "view": 32,
@@ -2224,7 +2229,7 @@
         "view": 51,
         "like": 1,
         "comment": 1,
-        "age_days": 2.73
+        "age_days": 2.99
       },
       "1d": {
         "view": 47,
@@ -2309,7 +2314,7 @@
         "view": 110,
         "like": 0,
         "comment": 1,
-        "age_days": 2.61
+        "age_days": 2.87
       },
       "1d": {
         "view": 116,
@@ -2399,7 +2404,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 2.1
+        "age_days": 2.37
       },
       "1d": {
         "view": 33,
@@ -2487,13 +2492,18 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 22,
+        "view": 23,
         "like": 1,
         "comment": 1,
-        "age_days": 1.85
+        "age_days": 2.12
       },
       "1d": {
         "view": 16,
+        "like": 1,
+        "comment": 1
+      },
+      "2d": {
+        "view": 23,
         "like": 1,
         "comment": 1
       }
@@ -2570,10 +2580,10 @@
     "music": "Defiance",
     "stats": {
       "latest": {
-        "view": 12,
+        "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 1.6
+        "age_days": 1.87
       },
       "1d": {
         "view": 12,
@@ -2649,10 +2659,10 @@
     "music": "Syntheticity",
     "stats": {
       "latest": {
-        "view": 85,
-        "like": 0,
+        "view": 101,
+        "like": 1,
         "comment": 1,
-        "age_days": 1.1
+        "age_days": 1.37
       },
       "1d": {
         "view": 85,
@@ -2733,10 +2743,15 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 38,
+        "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 0.85
+        "age_days": 1.12
+      },
+      "1d": {
+        "view": 44,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -2803,10 +2818,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 34,
+        "view": 55,
         "like": 0,
         "comment": 1,
-        "age_days": 0.6
+        "age_days": 0.87
       }
     }
   },
@@ -2877,10 +2892,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 38,
-        "like": 1,
+        "view": 59,
+        "like": 0,
         "comment": 1,
-        "age_days": 0.11
+        "age_days": 0.37
       }
     }
   },
@@ -2953,6 +2968,84 @@
     },
     "hook_score": 37.8,
     "voice": "bm_george",
-    "music": "Destiny"
+    "music": "Destiny",
+    "stats": {
+      "latest": {
+        "view": 2,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.12
+      }
+    }
+  },
+  {
+    "date": "2026-12-05T14:56",
+    "title": "Thousands Rush for Cuba Beach Shipwreck Goods",
+    "links": [
+      "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima"
+    ],
+    "video_id": "RRZRKPtY9I4",
+    "publish_at": "2026-12-05T18:00:00Z",
+    "slot": "2026-12-05T18:00:00Z",
+    "category": "world",
+    "hook": "Only one-fifth of shipwreck containers washed onto a Cuban beach.",
+    "words": 76,
+    "seconds": 28.1,
+    "demand": {
+      "query": "cuba beach shipwreck goods",
+      "videos": 6,
+      "views": 8154,
+      "top": 6677
+    },
+    "editor_rank": 1,
+    "contest": {
+      "titles": [
+        [
+          27.5,
+          "Thousands Rush for Cuba Beach Shipwreck Goods"
+        ],
+        [
+          27.5,
+          "Thousands Find Cuba Beach Shipwreck Goods 🇨🇺"
+        ],
+        [
+          26.5,
+          "Shipwreck Goods Wash Up on Cuba Beach 🇨🇺"
+        ],
+        [
+          26.0,
+          "Cuba Beach Shipwreck Goods Attract Thousands"
+        ],
+        [
+          25.5,
+          "Cuba Beach Shipwreck: Thousands Gather Goods"
+        ],
+        [
+          22.5,
+          "Why Did Cargo Wash Up on a Cuban Beach? 🇨🇺"
+        ]
+      ],
+      "hooks": [
+        [
+          30.33,
+          "Only one-fifth of shipwreck containers washed onto a Cuban beach."
+        ],
+        [
+          29.51,
+          "Thousands rushed to a Cuban beach when shipwreck goods washed ashore."
+        ],
+        [
+          28.47,
+          "208 containers sank off Cuba, sending shipwreck goods to shore."
+        ],
+        [
+          26.35,
+          "Thousands of people rushed to a Cuban beach when cargo from a shipwreck washed ashore."
+        ]
+      ]
+    },
+    "hook_score": 58.2,
+    "voice": "af_heart",
+    "music": "Familiar Roads"
   }
 ]
