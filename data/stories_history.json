@@ -619,5 +619,14 @@
   "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
   "headline": "First US military firing squad execution since 1945 scheduled",
   "media_id": "18005328471010679"
+ },
+ {
+  "slot": "2026-12-05T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-05T20:47+00:00",
+  "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+  "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+  "headline": "Billie Holiday was sentenced to a year in prison",
+  "media_id": "18183707071453763"
  }
 ]
