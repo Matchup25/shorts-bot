@@ -610,5 +610,14 @@
   "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
   "headline": "Germany returned over 8,000 prehistoric artifacts to Greece.",
   "media_id": "18122450474101722"
+ },
+ {
+  "slot": "2026-12-05T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-05T17:48+00:00",
+  "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+  "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+  "headline": "First US military firing squad execution since 1945 scheduled",
+  "media_id": "18005328471010679"
  }
 ]
