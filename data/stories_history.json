@@ -628,5 +628,14 @@
   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
   "headline": "Billie Holiday was sentenced to a year in prison",
   "media_id": "18183707071453763"
+ },
+ {
+  "slot": "2026-12-05T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-05T23:48+00:00",
+  "title": "Meet the goats soft-launching Scottish-grown cashmere",
+  "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+  "headline": "Goats in Scotland are reviving local cashmere production",
+  "media_id": "18133570180873069"
  }
 ]
