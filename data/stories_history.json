@@ -682,5 +682,14 @@
   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
   "headline": "Trade US stocks 23 hours a day, five days a week.",
   "media_id": "18658395928027753"
+ },
+ {
+  "slot": "2026-12-06T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-06T23:48+00:00",
+  "title": "Iran grants women motorcycle licences, requires hijab",
+  "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+  "headline": "Iran grants motorcycle licences to women for the first time",
+  "media_id": "18113833166337643"
  }
 ]
