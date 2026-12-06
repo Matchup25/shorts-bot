@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 7.93
+    "age_days": 8.28
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 6.93
+    "age_days": 7.28
    },
    "1d": {
     "view": 23,
@@ -70,6 +70,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 24,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
     "view": 24,
     "like": 0,
     "comment": 1
@@ -100,10 +105,10 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 8,
+    "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 5.93
+    "age_days": 6.28
    },
    "1d": {
     "view": 4,
@@ -158,7 +163,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 5.06
+    "age_days": 5.41
    },
    "1d": {
     "view": 46,
@@ -207,7 +212,7 @@
     "view": 39,
     "like": 1,
     "comment": 1,
-    "age_days": 4.64
+    "age_days": 4.99
    },
    "1d": {
     "view": 34,
@@ -256,7 +261,7 @@
     "view": 64,
     "like": 1,
     "comment": 1,
-    "age_days": 4.52
+    "age_days": 4.87
    },
    "1d": {
     "view": 55,
@@ -270,7 +275,7 @@
    }
   },
   "retention": {
-   "views": 64,
+   "views": 65,
    "avg_pct": 48.3,
    "avg_sec": 16
   }
@@ -305,7 +310,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 4.26
+    "age_days": 4.61
    },
    "1d": {
     "view": 11,
@@ -319,7 +324,7 @@
    }
   },
   "retention": {
-   "views": 15,
+   "views": 16,
    "avg_pct": 33.8,
    "avg_sec": 16
   }
@@ -354,7 +359,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 3.77
+    "age_days": 4.12
    },
    "1d": {
     "view": 37,
@@ -368,7 +373,7 @@
    }
   },
   "retention": {
-   "views": 35,
+   "views": 41,
    "avg_pct": 30.0,
    "avg_sec": 11
   }
@@ -403,7 +408,7 @@
     "view": 112,
     "like": 1,
     "comment": 1,
-    "age_days": 3.64
+    "age_days": 3.99
    },
    "1d": {
     "view": 98,
@@ -417,9 +422,9 @@
    }
   },
   "retention": {
-   "views": 92,
-   "avg_pct": 33.6,
-   "avg_sec": 17
+   "views": 112,
+   "avg_pct": 33.1,
+   "avg_sec": 16
   }
  },
  {
@@ -450,10 +455,10 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 72,
+    "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 2.77
+    "age_days": 3.12
    },
    "1d": {
     "view": 70,
@@ -467,9 +472,9 @@
    }
   },
   "retention": {
-   "views": 27,
-   "avg_pct": 24.6,
-   "avg_sec": 5
+   "views": 68,
+   "avg_pct": 28.8,
+   "avg_sec": 6
   }
  },
  {
@@ -503,7 +508,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 2.64
+    "age_days": 2.99
    },
    "1d": {
     "view": 40,
@@ -517,9 +522,9 @@
    }
   },
   "retention": {
-   "views": 1,
-   "avg_pct": 0,
-   "avg_sec": 0
+   "views": 30,
+   "avg_pct": 51.3,
+   "avg_sec": 20
   }
  },
  {
@@ -553,13 +558,23 @@
     "view": 86,
     "like": 0,
     "comment": 1,
-    "age_days": 1.77
+    "age_days": 2.12
    },
    "1d": {
     "view": 86,
     "like": 0,
     "comment": 1
+   },
+   "2d": {
+    "view": 86,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 51,
+   "avg_pct": 53.1,
+   "avg_sec": 12
   }
  },
  {
@@ -593,13 +608,18 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 1.64
+    "age_days": 1.99
    },
    "1d": {
     "view": 12,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 3,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -629,10 +649,15 @@
   "facts": "Thirty-five millimeters long, this tube explains why ears pop on an airplane. In adult humans, the Eustachian tube links the nasopharynx to the middle ear and is about 35 millimeters long. Normally collapsed, this tube gapes open with swallowing so the middle ear adjusts to changing atmospheric pressure. Named after Italian anatomist Bartolomeo Eustachi, this natural valve prevents damage by equalizing pressure every time you swallow.",
   "stats": {
    "latest": {
-    "view": 131,
+    "view": 182,
     "like": 1,
     "comment": 1,
-    "age_days": 0.77
+    "age_days": 1.12
+   },
+   "1d": {
+    "view": 182,
+    "like": 1,
+    "comment": 1
    }
   }
  },
@@ -667,7 +692,7 @@
     "view": 1,
     "like": 0,
     "comment": 1,
-    "age_days": 0.64
+    "age_days": 0.99
    }
   }
  },
@@ -696,6 +721,41 @@
   "question": "Guess: in what year BC did Julius Caesar reform the Roman calendar? 👇",
   "rubric": null,
   "answer": "45 BC",
-  "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years."
+  "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
+  "stats": {
+   "latest": {
+    "view": 30,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.12
+   }
+  }
+ },
+ {
+  "date": "2026-12-06T02:56",
+  "topic": "Why Is the US Dollar Symbol an 'S' With a Line Through It? 🇺🇸",
+  "title": "The Secret Dollar Sign Origin 💵",
+  "video_id": "SsCZjClNOeE",
+  "publish_at": null,
+  "slot": "2026-12-06T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dollar_sign",
+   "https://en.wikipedia.org/wiki/History_of_the_United_States_dollar"
+  ],
+  "hook": "Why does the dollar symbol use an S with a line?",
+  "hook_score": 47.6,
+  "voice": "bf_emma",
+  "seconds": 23.6,
+  "demand": 6005611,
+  "music": "Deeper",
+  "theme": "economics and money",
+  "category": "explained",
+  "length": "long",
+  "words": 61,
+  "seasonal": false,
+  "question": "Guess: in what year was the Coinage Act passed? 👇",
+  "rubric": null,
+  "answer": "1792",
+  "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins."
  }
 ]
