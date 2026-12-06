@@ -646,5 +646,14 @@
   "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
   "headline": "Meteor showers, supermoons, and a comet arrive this winter",
   "media_id": "18582816043079108"
+ },
+ {
+  "slot": "2026-12-06T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-06T11:47+00:00",
+  "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+  "link": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+  "headline": "Madrid’s historic Palacio del Capricho has opened to the public.",
+  "media_id": "18127719122514235"
  }
 ]
