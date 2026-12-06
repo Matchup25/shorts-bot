@@ -673,5 +673,14 @@
   "link": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
   "headline": "Zoo delighted to welcome new cheetah cubs",
   "media_id": "17917717071664772"
+ },
+ {
+  "slot": "2026-12-06T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-06T20:47+00:00",
+  "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+  "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+  "headline": "Trade US stocks 23 hours a day, five days a week.",
+  "media_id": "18658395928027753"
  }
 ]
