@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 8.93
+    "age_days": 9.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 7.93
+    "age_days": 8.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 6.93
+    "age_days": 7.16
    },
    "1d": {
     "view": 4,
@@ -119,10 +119,15 @@
     "view": 7,
     "like": 0,
     "comment": 1
+   },
+   "7d": {
+    "view": 9,
+    "like": 0,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 6,
+   "views": 8,
    "avg_pct": 14.5,
    "avg_sec": 11
   }
@@ -163,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 6.05
+    "age_days": 6.28
    },
    "1d": {
     "view": 46,
@@ -177,7 +182,7 @@
    }
   },
   "retention": {
-   "views": 94,
+   "views": 95,
    "avg_pct": 66.8,
    "avg_sec": 26
   }
@@ -212,7 +217,7 @@
     "view": 39,
     "like": 1,
     "comment": 1,
-    "age_days": 5.64
+    "age_days": 5.87
    },
    "1d": {
     "view": 34,
@@ -261,7 +266,7 @@
     "view": 65,
     "like": 1,
     "comment": 1,
-    "age_days": 5.51
+    "age_days": 5.75
    },
    "1d": {
     "view": 55,
@@ -275,7 +280,7 @@
    }
   },
   "retention": {
-   "views": 65,
+   "views": 64,
    "avg_pct": 48.3,
    "avg_sec": 16
   }
@@ -310,7 +315,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 5.26
+    "age_days": 5.49
    },
    "1d": {
     "view": 11,
@@ -359,7 +364,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 4.76
+    "age_days": 4.99
    },
    "1d": {
     "view": 37,
@@ -408,7 +413,7 @@
     "view": 111,
     "like": 1,
     "comment": 1,
-    "age_days": 4.63
+    "age_days": 4.87
    },
    "1d": {
     "view": 98,
@@ -458,7 +463,7 @@
     "view": 71,
     "like": 1,
     "comment": 1,
-    "age_days": 3.76
+    "age_days": 3.99
    },
    "1d": {
     "view": 70,
@@ -472,9 +477,9 @@
    }
   },
   "retention": {
-   "views": 68,
-   "avg_pct": 28.8,
-   "avg_sec": 6
+   "views": 67,
+   "avg_pct": 33.6,
+   "avg_sec": 8
   }
  },
  {
@@ -508,7 +513,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 3.63
+    "age_days": 3.87
    },
    "1d": {
     "view": 40,
@@ -522,9 +527,9 @@
    }
   },
   "retention": {
-   "views": 30,
-   "avg_pct": 51.3,
-   "avg_sec": 20
+   "views": 44,
+   "avg_pct": 36.6,
+   "avg_sec": 14
   }
  },
  {
@@ -558,7 +563,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 2.76
+    "age_days": 2.99
    },
    "1d": {
     "view": 86,
@@ -572,9 +577,9 @@
    }
   },
   "retention": {
-   "views": 51,
-   "avg_pct": 53.1,
-   "avg_sec": 12
+   "views": 91,
+   "avg_pct": 42.1,
+   "avg_sec": 10
   }
  },
  {
@@ -608,7 +613,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 2.63
+    "age_days": 2.87
    },
    "1d": {
     "view": 12,
@@ -622,7 +627,7 @@
    }
   },
   "retention": {
-   "views": 3,
+   "views": 12,
    "avg_pct": 0,
    "avg_sec": 0
   }
@@ -654,16 +659,21 @@
   "facts": "Thirty-five millimeters long, this tube explains why ears pop on an airplane. In adult humans, the Eustachian tube links the nasopharynx to the middle ear and is about 35 millimeters long. Normally collapsed, this tube gapes open with swallowing so the middle ear adjusts to changing atmospheric pressure. Named after Italian anatomist Bartolomeo Eustachi, this natural valve prevents damage by equalizing pressure every time you swallow.",
   "stats": {
    "latest": {
-    "view": 223,
+    "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 1.76
+    "age_days": 1.99
    },
    "1d": {
     "view": 182,
     "like": 1,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 90,
+   "avg_pct": 103.7,
+   "avg_sec": 31
   }
  },
  {
@@ -697,13 +707,18 @@
     "view": 2,
     "like": 0,
     "comment": 1,
-    "age_days": 1.63
+    "age_days": 1.87
    },
    "1d": {
     "view": 2,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 1,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -734,10 +749,10 @@
   "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
   "stats": {
    "latest": {
-    "view": 79,
+    "view": 89,
     "like": 1,
     "comment": 1,
-    "age_days": 0.76
+    "age_days": 0.99
    }
   }
  },
@@ -769,10 +784,10 @@
   "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins.",
   "stats": {
    "latest": {
-    "view": 51,
+    "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 0.64
+    "age_days": 0.87
    }
   }
  },
@@ -802,5 +817,32 @@
   "rubric": "football",
   "answer": "England",
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname."
+ },
+ {
+  "date": "2026-12-06T23:58",
+  "topic": "Why Did a Football Team Score 149 Own Goals in One Match? 🇲🇬",
+  "title": "Why A Team Scored 149 0 In Protest 🇲🇬",
+  "video_id": "2BLSELf_CwE",
+  "publish_at": "2026-12-07T03:00:00Z",
+  "slot": "2026-12-07T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Adema_149%E2%80%930_SO_l%27Emyrne",
+   "https://en.wikipedia.org/wiki/San_Marino_national_football_team"
+  ],
+  "hook": "A football team scored one hundred forty-nine own goals as a protest.",
+  "hook_score": 42.6,
+  "voice": "af_bella",
+  "seconds": 33.4,
+  "demand": 1511168,
+  "music": "Deeper",
+  "theme": "records",
+  "category": "explained",
+  "length": "long",
+  "words": 83,
+  "seasonal": false,
+  "question": "Guess: what year did this record-breaking match take place? 👇",
+  "rubric": "football",
+  "answer": "2002",
+  "facts": "A football team scored one hundred forty-nine own goals as a protest. On October thirty-first, two thousand two, in Madagascar, Stade Olympique de l'Emyrne faced AS Adema. The club intentionally lost as a self-orchestrated protest over unfavourable refereeing decisions. A previous controversial penalty in a match against DSA had cost them the national championship. Players took turns kicking the ball into their own net while the opposition watched bemusedly. So, the federation suspended their coach for three years, leading back to the question."
  }
 ]
