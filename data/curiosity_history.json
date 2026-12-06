@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 8.28
+    "age_days": 8.93
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 7.28
+    "age_days": 7.93
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 6.28
+    "age_days": 6.93
    },
    "1d": {
     "view": 4,
@@ -122,7 +122,7 @@
    }
   },
   "retention": {
-   "views": 7,
+   "views": 6,
    "avg_pct": 14.5,
    "avg_sec": 11
   }
@@ -163,7 +163,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 5.41
+    "age_days": 6.05
    },
    "1d": {
     "view": 46,
@@ -177,7 +177,7 @@
    }
   },
   "retention": {
-   "views": 97,
+   "views": 94,
    "avg_pct": 66.8,
    "avg_sec": 26
   }
@@ -212,7 +212,7 @@
     "view": 39,
     "like": 1,
     "comment": 1,
-    "age_days": 4.99
+    "age_days": 5.64
    },
    "1d": {
     "view": 34,
@@ -258,10 +258,10 @@
   "facts": "Why are letters on keyboards arranged in QWERTY order? In October 1867, Christopher Latham Sholes filed a patent for an early writing machine with alphabetical keys. In 1873, James Densmore sold the manufacturing rights for the Sholes and Glidden typewriter to E. Remington and Sons. Remington mechanics finalized the layout, placing the R key where the period key was to help salesmen. The layout became popular with the Remington No. 2 of 1878 and remains the standard today.",
   "stats": {
    "latest": {
-    "view": 64,
+    "view": 65,
     "like": 1,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 5.51
    },
    "1d": {
     "view": 55,
@@ -310,7 +310,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 4.61
+    "age_days": 5.26
    },
    "1d": {
     "view": 11,
@@ -359,7 +359,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 4.12
+    "age_days": 4.76
    },
    "1d": {
     "view": 37,
@@ -405,10 +405,10 @@
   "facts": "Why is part of Russia located inside the middle of Europe? This territory was formerly the northern part of East Prussia and was overwhelmingly inhabited by Germans for centuries. Following the defeat of Nazi Germany in World War Two, the Soviet Union annexed the region into the Russian SFSR in 1945. In the post-war era, the flight and expulsion of Germans left the area largely unpopulated until it was resettled by Soviet citizens. Today, this semi-exclave on the Baltic Sea has an area of 15,125 square kilometres and is bordered by Poland and Lithuania. In the 2021 Russian census, Kaliningrad Oblast recorded a population of roughly one million people, mostly ethnic Russians. That is why this westernmost Russian subject sits entirely surrounded by Europe.",
   "stats": {
    "latest": {
-    "view": 112,
+    "view": 111,
     "like": 1,
     "comment": 1,
-    "age_days": 3.99
+    "age_days": 4.63
    },
    "1d": {
     "view": 98,
@@ -422,7 +422,7 @@
    }
   },
   "retention": {
-   "views": 112,
+   "views": 111,
    "avg_pct": 33.1,
    "avg_sec": 16
   }
@@ -455,10 +455,10 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 73,
+    "view": 71,
     "like": 1,
     "comment": 1,
-    "age_days": 3.12
+    "age_days": 3.76
    },
    "1d": {
     "view": 70,
@@ -508,7 +508,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 2.99
+    "age_days": 3.63
    },
    "1d": {
     "view": 40,
@@ -555,10 +555,10 @@
   "facts": "Ever wonder why carrots are orange? The wild carrot was first cultivated in Iran for its leaves and seeds. Its bright orange colour comes from beta‑carotene, a vitamin A pigment. Later, Dutch growers bred orange varieties, making orange the common carrot colour today. That pigment not only gives the hue but also supplies vitamin A, completing the story of the orange carrot.",
   "stats": {
    "latest": {
-    "view": 86,
+    "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 2.12
+    "age_days": 2.76
    },
    "1d": {
     "view": 86,
@@ -605,13 +605,18 @@
   "facts": "Bluetooth was only meant to be a temporary placeholder name. In 1997, Intel employee Jim Kardach proposed the codename after reading a novel about Vikings. He learned about King Harald Bluetooth, who had united disparate Danish tribes into a single kingdom. Kardach chose the name because the technology similarly unites communication protocols. It was only meant as a temporary placeholder until marketing chose a permanent name. However, a trademark search for alternative names could not be completed in time for launch.",
   "stats": {
    "latest": {
-    "view": 12,
+    "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 1.99
+    "age_days": 2.63
    },
    "1d": {
     "view": 12,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
+    "view": 13,
     "like": 0,
     "comment": 1
    }
@@ -649,10 +654,10 @@
   "facts": "Thirty-five millimeters long, this tube explains why ears pop on an airplane. In adult humans, the Eustachian tube links the nasopharynx to the middle ear and is about 35 millimeters long. Normally collapsed, this tube gapes open with swallowing so the middle ear adjusts to changing atmospheric pressure. Named after Italian anatomist Bartolomeo Eustachi, this natural valve prevents damage by equalizing pressure every time you swallow.",
   "stats": {
    "latest": {
-    "view": 182,
+    "view": 223,
     "like": 1,
     "comment": 1,
-    "age_days": 1.12
+    "age_days": 1.76
    },
    "1d": {
     "view": 182,
@@ -689,10 +694,15 @@
   "facts": "How can two islands be two miles apart and 21 hours apart? The Diomede Islands sit in the middle of the Bering Strait between Alaska and Siberia. Big Diomede is part of Russia, while Little Diomede belongs to the United States. An international border runs directly between them, serving as the International Date Line. Because of locally defined time zones, Big Diomede is twenty-one hours ahead of Little Diomede. That is why these neighbors are nicknamed Yesterday Island and Tomorrow Island.",
   "stats": {
    "latest": {
-    "view": 1,
+    "view": 2,
     "like": 0,
     "comment": 1,
-    "age_days": 0.99
+    "age_days": 1.63
+   },
+   "1d": {
+    "view": 2,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -724,10 +734,10 @@
   "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
   "stats": {
    "latest": {
-    "view": 30,
-    "like": 0,
+    "view": 79,
+    "like": 1,
     "comment": 1,
-    "age_days": 0.12
+    "age_days": 0.76
    }
   }
  },
@@ -756,6 +766,41 @@
   "question": "Guess: in what year was the Coinage Act passed? 👇",
   "rubric": null,
   "answer": "1792",
-  "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins."
+  "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins.",
+  "stats": {
+   "latest": {
+    "view": 51,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.64
+   }
+  }
+ },
+ {
+  "date": "2026-12-06T18:26",
+  "topic": "Why Is Football Called Soccer in America? 🇺🇸",
+  "title": "Why England Stopped Calling It Soccer",
+  "video_id": "t44RcaR4n5k",
+  "publish_at": "2026-12-07T00:00:00Z",
+  "slot": "2026-12-07T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Names_for_association_football",
+   "https://en.wikipedia.org/wiki/Amputee_Football_World_Cup"
+  ],
+  "hook": "The word soccer was actually invented in England in the 1880s.",
+  "hook_score": 57.6,
+  "voice": "am_fenrir",
+  "seconds": 29.6,
+  "demand": 13530901,
+  "music": "Crossroads",
+  "theme": "history of the game",
+  "category": "explained",
+  "length": "short",
+  "words": 61,
+  "seasonal": false,
+  "question": "Guess: which country invented the word soccer, England or the USA? 👇",
+  "rubric": "football",
+  "answer": "England",
+  "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname."
  }
 ]
