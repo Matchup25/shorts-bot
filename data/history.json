@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 14.03
+        "age_days": 14.45
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 13.87
+        "age_days": 14.28
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 13.37
+        "age_days": 13.78
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 13.12
+        "age_days": 13.53
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 12.87
+        "age_days": 13.28
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 12.37
+        "age_days": 12.78
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 191,
         "like": 1,
         "comment": 1,
-        "age_days": 12.12
+        "age_days": 12.53
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 11.87
+        "age_days": 12.28
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 142,
         "like": 1,
         "comment": 1,
-        "age_days": 11.37
+        "age_days": 11.78
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 138,
         "like": 0,
         "comment": 1,
-        "age_days": 11.12
+        "age_days": 11.53
       },
       "1d": {
         "view": 115,
@@ -741,7 +741,7 @@
       }
     },
     "retention": {
-      "views": 137,
+      "views": 138,
       "avg_pct": 35.1,
       "avg_sec": 8
     }
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 10.87
+        "age_days": 11.28
       },
       "1d": {
         "view": 39,
@@ -901,7 +901,7 @@
         "view": 953,
         "like": 8,
         "comment": 2,
-        "age_days": 10.37
+        "age_days": 10.78
       },
       "1d": {
         "view": 921,
@@ -920,8 +920,8 @@
       }
     },
     "retention": {
-      "views": 951,
-      "avg_pct": 63.1,
+      "views": 953,
+      "avg_pct": 63.0,
       "avg_sec": 15
     }
   },
@@ -993,7 +993,7 @@
         "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 10.12
+        "age_days": 10.53
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 9.87
+        "age_days": 10.28
       },
       "1d": {
         "view": 83,
@@ -1170,7 +1170,7 @@
         "view": 326,
         "like": 0,
         "comment": 5,
-        "age_days": 9.37
+        "age_days": 9.78
       },
       "1d": {
         "view": 228,
@@ -1268,7 +1268,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 9.12
+        "age_days": 9.53
       },
       "1d": {
         "view": 1,
@@ -1362,7 +1362,7 @@
         "view": 69,
         "like": 1,
         "comment": 1,
-        "age_days": 8.87
+        "age_days": 9.28
       },
       "1d": {
         "view": 48,
@@ -1453,7 +1453,7 @@
         "view": 747,
         "like": 1,
         "comment": 1,
-        "age_days": 8.37
+        "age_days": 8.78
       },
       "1d": {
         "view": 637,
@@ -1472,7 +1472,7 @@
       }
     },
     "retention": {
-      "views": 744,
+      "views": 746,
       "avg_pct": 47.1,
       "avg_sec": 12
     }
@@ -1551,7 +1551,7 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 8.12
+        "age_days": 8.53
       },
       "1d": {
         "view": 35,
@@ -1640,7 +1640,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 8.28
       },
       "1d": {
         "view": 68,
@@ -1730,7 +1730,7 @@
         "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 7.37
+        "age_days": 7.78
       },
       "1d": {
         "view": 81,
@@ -1824,7 +1824,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 7.12
+        "age_days": 7.53
       },
       "2d": {
         "view": 49,
@@ -1913,10 +1913,15 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 7.28
       },
       "2d": {
         "view": 96,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
+        "view": 95,
         "like": 0,
         "comment": 1
       }
@@ -1977,7 +1982,7 @@
         "view": 80,
         "like": 0,
         "comment": 1,
-        "age_days": 6.37
+        "age_days": 6.78
       },
       "2d": {
         "view": 62,
@@ -1986,7 +1991,7 @@
       }
     },
     "retention": {
-      "views": 77,
+      "views": 79,
       "avg_pct": 64.8,
       "avg_sec": 16
     }
@@ -2065,7 +2070,7 @@
         "view": 240,
         "like": 2,
         "comment": 3,
-        "age_days": 6.12
+        "age_days": 6.53
       },
       "1d": {
         "view": 207,
@@ -2079,7 +2084,7 @@
       }
     },
     "retention": {
-      "views": 236,
+      "views": 237,
       "avg_pct": 76.2,
       "avg_sec": 23
     }
@@ -2159,7 +2164,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 4.24
+        "age_days": 4.65
       },
       "1d": {
         "view": 32,
@@ -2244,7 +2249,7 @@
         "view": 50,
         "like": 1,
         "comment": 1,
-        "age_days": 3.99
+        "age_days": 4.41
       },
       "1d": {
         "view": 47,
@@ -2329,7 +2334,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.29
       },
       "1d": {
         "view": 116,
@@ -2343,7 +2348,7 @@
       }
     },
     "retention": {
-      "views": 116,
+      "views": 109,
       "avg_pct": 88.9,
       "avg_sec": 14
     }
@@ -2419,7 +2424,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 3.37
+        "age_days": 3.78
       },
       "1d": {
         "view": 33,
@@ -2433,9 +2438,9 @@
       }
     },
     "retention": {
-      "views": 38,
-      "avg_pct": 47.4,
-      "avg_sec": 11
+      "views": 48,
+      "avg_pct": 41.2,
+      "avg_sec": 10
     }
   },
   {
@@ -2510,7 +2515,7 @@
         "view": 23,
         "like": 1,
         "comment": 1,
-        "age_days": 3.12
+        "age_days": 3.53
       },
       "1d": {
         "view": 16,
@@ -2524,8 +2529,8 @@
       }
     },
     "retention": {
-      "views": 16,
-      "avg_pct": 52.2,
+      "views": 26,
+      "avg_pct": 52.4,
       "avg_sec": 13
     }
   },
@@ -2603,7 +2608,7 @@
         "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.28
       },
       "1d": {
         "view": 12,
@@ -2617,9 +2622,9 @@
       }
     },
     "retention": {
-      "views": 4,
-      "avg_pct": 11.4,
-      "avg_sec": 4
+      "views": 13,
+      "avg_pct": 41.8,
+      "avg_sec": 15
     }
   },
   {
@@ -2689,10 +2694,10 @@
     "music": "Syntheticity",
     "stats": {
       "latest": {
-        "view": 172,
+        "view": 174,
         "like": 1,
         "comment": 1,
-        "age_days": 2.37
+        "age_days": 2.78
       },
       "1d": {
         "view": 85,
@@ -2706,9 +2711,9 @@
       }
     },
     "retention": {
-      "views": 11,
-      "avg_pct": 28.1,
-      "avg_sec": 5
+      "views": 95,
+      "avg_pct": 41.0,
+      "avg_sec": 8
     }
   },
   {
@@ -2786,7 +2791,7 @@
         "view": 55,
         "like": 0,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 2.53
       },
       "1d": {
         "view": 44,
@@ -2798,6 +2803,11 @@
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 41,
+      "avg_pct": 55.8,
+      "avg_sec": 16
     }
   },
   {
@@ -2866,13 +2876,23 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 1.87
+        "age_days": 2.28
       },
       "1d": {
         "view": 66,
         "like": 0,
         "comment": 1
+      },
+      "2d": {
+        "view": 109,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 47,
+      "avg_pct": 35.8,
+      "avg_sec": 12
     }
   },
   {
@@ -2945,13 +2965,18 @@
         "view": 212,
         "like": 0,
         "comment": 1,
-        "age_days": 1.37
+        "age_days": 1.78
       },
       "1d": {
         "view": 192,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 36,
+      "avg_pct": 32.3,
+      "avg_sec": 7
     }
   },
   {
@@ -3026,10 +3051,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 93,
+        "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.53
       },
       "1d": {
         "view": 93,
@@ -3109,10 +3134,15 @@
     "music": "Familiar Roads",
     "stats": {
       "latest": {
-        "view": 8,
+        "view": 14,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.28
+      },
+      "1d": {
+        "view": 14,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -3187,10 +3217,10 @@
     "music": "Daybreak",
     "stats": {
       "latest": {
-        "view": 45,
+        "view": 38,
         "like": 0,
         "comment": 1,
-        "age_days": 0.37
+        "age_days": 0.78
       }
     }
   },
@@ -3266,10 +3296,10 @@
     "music": "Defiance",
     "stats": {
       "latest": {
-        "view": 63,
-        "like": 1,
-        "comment": 2,
-        "age_days": 0.12
+        "view": 282,
+        "like": 5,
+        "comment": 4,
+        "age_days": 0.53
       }
     }
   },
@@ -3338,6 +3368,84 @@
     },
     "hook_score": 51.9,
     "voice": "am_fenrir",
-    "music": "Deeper"
+    "music": "Deeper",
+    "stats": {
+      "latest": {
+        "view": 7,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.28
+      }
+    }
+  },
+  {
+    "date": "2026-12-07T00:47",
+    "title": "Why India Is Using Goats to Find a Tiger 🐅",
+    "links": [
+      "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna"
+    ],
+    "video_id": "4fTTOEGVKmk",
+    "publish_at": "2026-12-07T06:00:00Z",
+    "slot": "2026-12-07T06:00:00Z",
+    "category": "world",
+    "hook": "Over two hundred personnel are hunting an escaped tiger using live goats as bait.",
+    "words": 57,
+    "seconds": 22.6,
+    "demand": {
+      "query": "tiger zoo escape drones goats",
+      "videos": 9,
+      "views": 105660,
+      "top": 104788
+    },
+    "editor_rank": 3,
+    "contest": {
+      "titles": [
+        [
+          27.5,
+          "Why India Is Using Goats to Find a Tiger 🐅"
+        ],
+        [
+          26.5,
+          "Why Is India Using Goats to Hunt a Tiger? 🐅"
+        ],
+        [
+          26.5,
+          "Why Goats Are Bait in India's Tiger Hunt"
+        ],
+        [
+          25.5,
+          "Using Goats to Hunt an Escaped Zoo Tiger"
+        ],
+        [
+          25.5,
+          "Tiger Zoo Escape Sparks Drone and Goat Search"
+        ],
+        [
+          25.0,
+          "India Searches for Escaped Tiger Using Goats"
+        ]
+      ],
+      "hooks": [
+        [
+          31.36,
+          "Over two hundred personnel are hunting an escaped tiger using live goats as bait."
+        ],
+        [
+          29.86,
+          "More than two hundred personnel hunt for a tiger using live goats as bait."
+        ],
+        [
+          29.35,
+          "Live goats are being used as bait to find an escaped zoo tiger in India."
+        ],
+        [
+          28.14,
+          "Commandos and drones are hunting a tiger using live goats as bait."
+        ]
+      ]
+    },
+    "hook_score": 46.5,
+    "voice": "af_bella",
+    "music": "Defiance"
   }
 ]
