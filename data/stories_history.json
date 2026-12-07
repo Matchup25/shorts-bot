@@ -727,5 +727,14 @@
   "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
   "headline": "Prisoner escapes by swapping clothes with her teenage daughter",
   "media_id": "17965593845998626"
+ },
+ {
+  "slot": "2026-12-07T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-07T23:48+00:00",
+  "title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
+  "link": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
+  "headline": "NASA’s Roman Space Telescope releases its first deep-space images",
+  "media_id": "18005814357043705"
  }
 ]
