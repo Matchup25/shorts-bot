@@ -27,7 +27,7 @@ jobs:
             sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg > /dev/null && break
             sleep 20
           done
-          pip install -q requests pillow numpy opencv-python-headless
+          pip install -q requests pillow numpy pyyaml opencv-python-headless
       - name: Search
         env:
           QUERIES: ${{ inputs.queries }}
