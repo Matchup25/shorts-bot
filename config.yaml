@@ -111,10 +111,9 @@ curiosity:
   # themes for weeks without a rubric (and the mix before Dec 7)
   themes: [geography and borders, geopolitics, history, science and nature, space, economics and money,
            languages and culture, inventions and technology, the human body, cities and architecture]
-  # Dec 2: curiosities got ~4x fewer views than news Shorts (16-35 s). Now 25-40 s; the test continues:
-  # every other video is ~25-30 s ("short") or ~35-40 s ("long"); the Monday report says which wins.
+  # Dec 7: the length test is over: 7 videos of ~25-30 s got a median of 84 views, 7 of ~35-40 s only 39.
+  # All curiosities are now ~25-30 s.
   lengths:
-    long: {words: [85, 100], min: 78, max: 110}      # ~35-40 s
     short: {words: [60, 72], min: 55, max: 82}       # ~25-30 s
   playlist: "World Explained"
   seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion

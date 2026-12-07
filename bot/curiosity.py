@@ -125,8 +125,9 @@ def candidates(brain, history: list, yt, rubric: dict | None = None) -> list:
     seasonal_ok = (not rubric and cur.get("seasonal", True)
                    and not any(h.get("seasonal") for h in history[-1:]))
     themes = (rubric or {}).get("themes") or cur.get("themes")
+    from .learn import top_examples
     ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], themes, recent_themes,
-                                               occasions.upcoming(), seasonal_ok, rubric)
+                                               occasions.upcoming(), seasonal_ok, rubric, top_examples(history))
              if _norm(t["topic"]) not in done]
     for t in ideas:
         t["seasonal"] = seasonal_ok and str(t.get("seasonal")).lower() in {"true", "1", "yes"}
@@ -242,13 +243,17 @@ def main() -> None:
         tags = brain.choose_hashtags(script, youtube.popular_hashtags(yt, script["search_keywords"]), [])
         if rubric:
             script["label"] = rubric.get("label") or rubric["name"].upper()   # the chip at the top of the video
-            main_tag = (rubric.get("hashtags") or [""])[0]
-            if main_tag and main_tag.lower() not in [t.lower() for t in tags]:
-                tags = [main_tag] + tags[:2]
+            first = [t for t in rubric.get("hashtags") or [] if t]
+            tags = first + [t for t in tags if t.lower() not in [f.lower() for f in first]]
+        for t in ("#didyouknow", "#facts"):   # at least 10 hashtags on YouTube (Instagram allows 5)
+            if len(tags) < 10 and t not in [x.lower() for x in tags]:
+                tags.append(t)
+        tags = tags[:12]
 
         run_dir = render.reset_run_dir()
         # real footage first (Dec 2: the videos with AI pictures got far fewer views); AI pictures only as a fallback
-        media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False)
+        media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
+                                  extra=True)
         voice_name = pick_voice(cfg, history + [{}] * 3)   # shifted, so it rarely matches the 19:00 news voice
         log(f"  voice: {voice_name}")
         audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
@@ -257,10 +262,18 @@ def main() -> None:
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
         render.render(props, out)
 
-        visuals = sorted({"Pixabay" if "Pixabay" in (m or {}).get("credit", "") else
-                          "Pexels" if "Pexels" in (m or {}).get("credit", "") else
-                          "AI-generated images (FLUX)" if "AI" in (m or {}).get("credit", "") else ""
-                          for m in media_list} - {""})
+        # free-archive pictures need author, licence and link (CC BY / CC BY-SA)
+        shown = [x for m in media_list if m for x in [m, m.get("alt")] if x]
+        credits = list(dict.fromkeys(f"• {x['credit']}: {x['link']}" for x in shown if x.get("link")))
+
+        def _source(credit: str) -> str:
+            for name in ("Pixabay", "Pexels", "NASA", "Wikimedia Commons", "iNaturalist"):
+                if name in credit:
+                    return name
+            if credit.startswith("AI-"):
+                return "AI-generated images (FLUX)"
+            return "Openverse" if " via " in credit else ""
+        visuals = sorted({_source(x.get("credit", "")) for x in shown} - {""})
         intro = (f"{rubric['emoji']} {rubric['name']} Week on World Explained: a new curiosity every evening."
                  if rubric else "🌍 World Explained: a new curiosity about our world every evening.")
         description = (
@@ -270,6 +283,7 @@ def main() -> None:
             + "Sources (Wikipedia, CC BY-SA):\n" + "\n".join(f"• {s['title']}: {s['link']}" for s in sources)
             + "\n\nNarration voice is AI-generated. Maps: Natural Earth."
             + (" Visuals: " + "; ".join(visuals) + "." if visuals else "")
+            + ("\nPhotos and clips (free licences):\n" + "\n".join(credits) if credits else "")
             + (f"\n{assemble.music_credit()}" if assemble.music_credit() else "") + "\n\n" + " ".join(tags)
         )
         caption = instagram.caption_for(script["title"], script["description"], ["Wikipedia"], tags,

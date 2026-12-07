@@ -143,6 +143,9 @@ def main() -> None:
         log("4/6 Finding trending hashtags…")
         candidates = youtube.popular_hashtags(yt, script["search_keywords"]) if yt else []
         tags = brain.choose_hashtags(script, candidates, trends)
+        for t in ("#news", "#worldnews", "#currentevents", "#newsupdate", "#didyouknow"):  # at least 10 on YouTube
+            if len(tags) < 10 and t not in [x.lower() for x in tags]:
+                tags.append(t)
         log(f"  {' '.join(tags)}")
 
         log("5/6 Pictures, voice and animation…")

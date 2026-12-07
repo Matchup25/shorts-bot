@@ -116,6 +116,22 @@ def instagram_stats() -> None:
     path.write_text(json.dumps(hist, indent=1, ensure_ascii=False))
 
 
+def top_examples(history: list, best: int = 6, worst: int = 4) -> str:
+    """Most and least watched videos at least 2 days old, as lines for a prompt ("" if too few)."""
+    rows = []
+    for h in history:
+        st = h.get("stats") or {}
+        v = (st.get("2d") or st.get("7d") or {}).get("view")
+        if v is not None and h.get("title"):
+            rows.append((int(v), h["title"]))
+    if len(rows) < best + worst:
+        return ""
+    rows.sort(reverse=True)
+    top = "\n".join(f"  {v} views: {t}" for v, t in rows[:best])
+    low = "\n".join(f"  {v} views: {t}" for v, t in rows[-worst:])
+    return f"Most watched:\n{top}\nLeast watched:\n{low}"
+
+
 def _table(history: list) -> list:
     ig = {}
     try:

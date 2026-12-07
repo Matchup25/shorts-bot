@@ -154,6 +154,14 @@ class Brain:
         return ("WHAT HAS WORKED ON OUR CHANNEL (from our own numbers; follow it when it fits, but never at the\n"
                 "expense of truth, neutrality or the other rules):\n" + text + "\n\n")
 
+    @staticmethod
+    def _worked(history: list) -> str:
+        """Our most and least watched videos, so the AI leans towards what our audience actually watches."""
+        from .learn import top_examples
+        ex = top_examples(history)
+        return (f"WHAT WORKS ON OUR CHANNEL (views 2 days after publishing):\n{ex}\nPrefer stories of the kind our "
+                "audience watched most and avoid the kind they ignored.\n\n" if ex else "")
+
     def pick_stories(self, stories: list, history: list, trends: list | None = None) -> list:
         listing = "\n".join(
             f"[{s['id']}] ({s['source']}, reported by {s.get('outlets', 1)} outlets) {s['title']} — {s['summary'][:220]}"
@@ -170,7 +178,7 @@ NEVER PICK: {avoid}. Also avoid tragedies, anything graphic, and anything that w
 Do not pick a story we already covered:
 {done}
 
-{self._playbook()}What people are searching for on Google right now (prefer stories that match these, if they fit the rules):
+{self._worked(history)}{self._playbook()}What people are searching for on Google right now (prefer stories that match these, if they fit the rules):
 {", ".join((trends or [])[:30]) or "(not available)"}
 
 Today's stories:
@@ -542,7 +550,8 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
         return [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
 
     def curiosity_topics(self, done: list, themes: list | None = None, avoid_themes: list | None = None,
-                         occasions: list | None = None, seasonal_ok: bool = True, rubric: dict | None = None) -> list:
+                         occasions: list | None = None, seasonal_ok: bool = True, rubric: dict | None = None,
+                         examples: str = "") -> list:
         """Evergreen curiosities for "World Explained"; during a weekly rubric (football, biology...) only on it."""
         themes = themes or ["geography and borders", "history", "science and nature"]
         focus = (f"THIS WEEK'S RUBRIC: {rubric.get('name')}. Every topic must be about {rubric.get('about')}.\n"
@@ -555,8 +564,12 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
                       "all the others \"seasonal\": false.\n")
         else:
             season = 'Mark every topic "seasonal": false.\n'
+        worked = (f"WHAT WORKS ON OUR CHANNEL (views 2 days after publishing):\n{examples}\nPropose topics with the "
+                  "qualities of the most watched ones (the kind of question, how everyday or surprising it is) and "
+                  "avoid the qualities of the least watched ones.\n" if examples else "")
         prompt = f"""Propose 10 topics for 30-second YouTube Shorts that TEACH a surprising, evergreen fact about how
 the world works and WHY it is that way. {focus}Spread them over these themes: {", ".join(themes)}.
+{worked}
 Prefer a SPECIFIC surprising fact with a concrete hook (a record, an odd rule, an unexpected origin, a striking
 number) over broad textbook subjects (how tides work, why the sky is blue) that big channels already cover.
 Our viewers are mostly adults in the United States (then India and the UK). List the topics from the MOST to the
@@ -607,6 +620,8 @@ RULES
   words (e.g. "ONE TIME ZONE?", "A HOUSE IN 2 COUNTRIES").
 {map_rule}
 - Other scenes: {{"kind": "media",
+   "subject": "<the exact thing to show, named as an encyclopedia would, e.g. '1930 FIFA World Cup', 'Atlantic puffin',
+              'Wembley Stadium', 'Harald Bluetooth runestone' (never a living person)>",
    "footage": "<2-3 common words a stock video site has, e.g. 'baltic sea coast', 'old treaty document', 'border crossing'>",
    "footage2": "<a DIFFERENT 2-3 word stock search for a second shot>",
    "ai_prompt": "<one sentence for a realistic illustrative image, no text, no real people's faces, no flags with errors>",
@@ -643,7 +658,7 @@ Return JSON:
         script["category"] = "explained"
         return script
 
-    def choose_hashtags(self, script: dict, candidates: list, trends: list) -> list:
+    def choose_hashtags(self, script: dict, candidates: list, trends: list, n: int = 12) -> list:
         prompt = f"""Pick hashtags for this YouTube Short. Title: "{script['title']}". Topic: {script['description']}
 
 Hashtags used right now by the most viewed similar Shorts (with how often they appear):
@@ -652,8 +667,9 @@ Hashtags used right now by the most viewed similar Shorts (with how often they a
 Google search trends right now (only use one if it is truly related to the topic):
 {trends[:25]}
 
-Choose 3 hashtags: the most popular ones that are RELEVANT to this video (misleading hashtags are against YouTube rules).
-YouTube shows the first three above the title, more do not help.
+Choose {n} hashtags, all RELEVANT to this video (misleading hashtags are against YouTube rules):
+first the 3 most important (YouTube shows them above the title), then specific ones about the subject (names,
+places, the field) and a few broad popular ones that fit (e.g. #didyouknow, #facts, #science, #history).
 Format: "#word" with no spaces. Return JSON: {{"hashtags": ["#...", ...]}}"""
         result = self.ask(prompt, temperature=0.3)
         tags = []
@@ -661,7 +677,7 @@ Format: "#word" with no spaces. Return JSON: {{"hashtags": ["#...", ...]}}"""
             tag = "#" + re.sub(r"[^A-Za-z0-9_]", "", str(tag))
             if len(tag) > 2 and tag.lower() not in [t.lower() for t in tags]:
                 tags.append(tag)
-        return tags[:3]
+        return tags[:n]
 
 
 # ---------------------------------------------------------------------- helpers
@@ -719,7 +735,7 @@ def _normalise_script(script: dict) -> dict:
             pass  # geography scene (globe turning to the place)
         elif visual.get("kind") != "stat" or not str(visual.get("value", "")).strip():
             visual["kind"] = "media"
-        for key in ("footage", "footage2", "ai_prompt", "ai_prompt2", "nasa"):
+        for key in ("footage", "footage2", "ai_prompt", "ai_prompt2", "nasa", "subject"):
             visual[key] = str(visual.get(key) or "").strip()
         scenes.append({"narration": narration, "headline": str(sc.get("headline", "")).strip()[:40], "visual": visual})
     if len(scenes) < 3:

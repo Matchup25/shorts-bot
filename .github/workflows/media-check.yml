@@ -1,0 +1,40 @@
+name: Media check
+
+# Manual test of the free picture archives (Wikimedia Commons, iNaturalist, Openverse). No AI is used.
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Searches separated by ; (empty = the built-in list)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          for i in 1 2 3; do  # the Ubuntu mirror sometimes times out: try again
+            sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg > /dev/null && break
+            sleep 20
+          done
+          pip install -q requests pillow numpy opencv-python-headless
+      - name: Search
+        env:
+          QUERIES: ${{ inputs.queries }}
+        run: |
+          if [ -n "$QUERIES" ]; then IFS=';' read -ra Q <<< "$QUERIES"; python -m bot.media_check "${Q[@]}"; else python -m bot.media_check; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: media-check
+          path: media_check/
+          retention-days: 2

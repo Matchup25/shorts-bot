@@ -369,8 +369,11 @@ def describe(chapters: list, week: str, total_sec: float, rubric: dict | None = 
     head = (f"{n} surprising facts about {about}, from this week's World Explained Shorts, in one "
             f"{max(1, round(total_sec / 60))}-minute video.\n💬 Which one surprised you most? Tell us its number 👇\n\n"
             "Chapters:\n" + "\n".join(chapter_lines) + "\n\n")
-    tail = f"\n\n{credits}\n\nNew curiosities every day: subscribe!\n\n#didyouknow #facts #worldexplained"
-    shorts = "Watch them as Shorts (each description lists its sources):\n" + "\n".join(short_lines)
+    tags = list(dict.fromkeys((rubric or {}).get("hashtags", []) + [
+        "#didyouknow", "#facts", "#funfacts", "#worldexplained", "#trivia", "#curiosity", "#learnsomethingnew",
+        "#knowledge", "#explained", "#worldinashot"]))[:12]
+    tail = f"\n\n{credits}\n\nNew curiosities every day: subscribe!\n\n" + " ".join(tags)
+    shorts = "Watch them as Shorts (each description lists its sources and photo credits):\n" + "\n".join(short_lines)
     sources = "\n\nSources (Wikipedia, CC BY-SA):\n" + "\n".join(f"• {u}" for u in links)
     note = "Sources: Wikipedia (CC BY-SA), listed in each Short's description."
     # YouTube allows ~5,000 characters: drop the least important part first (sources must stay credited)

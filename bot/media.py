@@ -3,9 +3,13 @@
 Order of preference (all free):
   1. Stock VIDEO clips from Pixabay (PIXABAY_API_KEY) or Pexels (PEXELS_API_KEY)
   2. NASA image library for space stories (no key needed, public domain)
-  3. AI image from Cloudflare Workers AI / FLUX (needs CF_ACCOUNT_ID + CF_API_TOKEN)
-  4. Stock photo from Pixabay / Pexels, then NASA for any topic
-  5. A plain designed background (never fails)
+  3. With extra=True (World Explained): real photos and clips on the exact subject from Wikimedia Commons,
+     iNaturalist (animals, plants) and Openverse (museums, archives, Flickr). Only licences that allow commercial
+     use and edits (CC0, public domain, CC BY, CC BY-SA); never close-up faces (no photos of identifiable people:
+     a licence covers the photo, not the right to one's own image). Author and licence go in the description.
+  4. AI image from Cloudflare Workers AI / FLUX (needs CF_ACCOUNT_ID + CF_API_TOKEN)
+  5. Stock photo from Pixabay / Pexels, then NASA for any topic
+  6. A plain designed background (never fails)
 """
 import base64
 import io
@@ -19,7 +23,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from .util import log
 
-UA = {"User-Agent": "ShortsNewsBot/1.0"}
+UA = {"User-Agent": "ShortsNewsBot/1.0 (https://github.com/Matchup25/shorts-bot)"}
 AI_STYLE = (", cinematic photograph, dramatic natural lighting, rich colours, shallow depth of field, "
             "vertical 9:16 composition, highly detailed, no text, no letters, no watermark, no logos")
 # explainer channel (RerumFabrica): stylised 3D "How It's Made" look
@@ -266,6 +270,166 @@ def nasa_image(query: str, path: str, used: set, min_score: float = 0.75) -> dic
     return None
 
 
+# ------------------------------------------------------------------ free archives (World Explained)
+OK_LICENCE = re.compile(r"^(cc0|cc[ -]?zero|public domain|pd\b|pdm|cc[ -]by(-sa)?(\s*[\d.]+)?|by(-sa)?)$", re.I)
+PERSON_WORDS = ("portrait", "headshot", "selfie", "mugshot", "footballer", "player", "president", "minister",
+                "politician", "actor", "actress", "singer", "celebrity", "posing", "face of")
+NOT_A_PHOTO = ("map", "diagram", "chart", "graph", "logo", "coat of arms", "flag of", "infographic", "scan of",
+               "page ", "document", "signature", "icon", "screenshot", "poster", "stamp")
+
+
+def _plain_text(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
+
+
+def _no_close_faces(path: str) -> bool:
+    """False when a face fills a noticeable part of the picture (an identifiable person); crowds are fine."""
+    try:
+        import cv2
+    except ImportError:
+        return True
+    img = cv2.imread(path, cv2.IMREAD_GRAYSCALE)
+    if img is None:
+        return False
+    h, w = img.shape
+    if max(h, w) > 900:
+        f = 900 / max(h, w)
+        img = cv2.resize(img, (int(w * f), int(h * f)))
+    cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    faces = cascade.detectMultiScale(img, scaleFactor=1.1, minNeighbors=6, minSize=(24, 24))
+    area = img.shape[0] * img.shape[1]
+    return not any(fw * fh > 0.012 * area for (_x, _y, fw, fh) in faces)
+
+
+def _relevant(text: str, words: set) -> bool:
+    text = text.lower()
+    return (not words or any(w in text for w in words)) and not any(w in text for w in PERSON_WORDS + NOT_A_PHOTO)
+
+
+def _keep_photo(data: bytes, path: str, check_faces: bool = True) -> dict | None:
+    dims = _save_image(data, path)
+    if min(dims["width"], dims["height"]) < 640 or (check_faces and not _no_close_faces(path)):
+        os.remove(path)
+        return None
+    return dims
+
+
+def commons_media(query: str, path: str, used: set, video: bool = False) -> dict | None:
+    """Wikimedia Commons: free photos (or clips) on the exact subject, e.g. a 1930 World Cup match."""
+    if not query:
+        return None
+    words = {w for w in query.lower().split() if len(w) > 3}
+    try:
+        res = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
+            "gsrsearch": f"{query} filetype:{'video' if video else 'bitmap'}",
+            "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600}).json()
+        pages = sorted((res.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        for page in pages:
+            info = (page.get("imageinfo") or [{}])[0]
+            meta = info.get("extmetadata") or {}
+            licence = _plain_text((meta.get("LicenseShortName") or {}).get("value", ""))
+            title = page.get("title", "")
+            text = " ".join([title, _plain_text((meta.get("ImageDescription") or {}).get("value", "")),
+                             (meta.get("Categories") or {}).get("value", "")])
+            if (("wmc", title) in used or not OK_LICENCE.match(licence) or not _relevant(text, words)
+                    or min(info.get("width", 0), info.get("height", 0)) < 640):
+                continue
+            author = _plain_text((meta.get("Artist") or {}).get("value", ""))[:60] or "Wikimedia Commons contributor"
+            link = info.get("descriptionurl") or ""
+            if video:
+                if info.get("size", 0) > 80_000_000 or float(info.get("duration") or 0) > 900:
+                    continue
+                raw = path + ".src"
+                with open(raw, "wb") as fh:
+                    fh.write(_get(info["url"], timeout=120).content)
+                frame = path + ".jpg"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2", "-i", raw, "-frames:v", "1", frame],
+                               check=False, timeout=60)
+                if not os.path.exists(frame) or not _no_close_faces(frame):
+                    for f in (raw, frame):
+                        if os.path.exists(f):
+                            os.remove(f)
+                    continue
+                os.remove(frame)
+                dims = _prepare_video(raw, path)
+                if not dims:
+                    continue
+                used.add(("wmc", title))
+                return {"type": "video", **dims, "credit": f"Clip: {author}, {licence}, Wikimedia Commons",
+                        "link": link}
+            dims = _keep_photo(_get(info.get("thumburl") or info["url"], timeout=60).content, path)
+            if not dims:
+                continue
+            used.add(("wmc", title))
+            return {"type": "image", **dims, "credit": f"Photo: {author}, {licence}, Wikimedia Commons",
+                    "link": link}
+    except Exception as exc:
+        log(f"    Wikimedia Commons failed: {exc}")
+    return None
+
+
+def inaturalist_photo(query: str, path: str, used: set) -> dict | None:
+    """iNaturalist: real photos of the animal or plant named in the query (research-grade observations)."""
+    words = {w for w in query.lower().split() if len(w) > 3}
+    if not words:
+        return None
+    try:
+        taxa = _get("https://api.inaturalist.org/v1/taxa/autocomplete",
+                    params={"q": query, "per_page": 3}).json().get("results", [])
+        taxon = next((t for t in taxa if any(w in f"{t.get('preferred_common_name', '')} {t.get('name', '')}".lower()
+                                             for w in words) and t.get("name") != "Homo sapiens"), None)
+        if not taxon:
+            return None
+        obs = _get("https://api.inaturalist.org/v1/observations", params={
+            "taxon_id": taxon["id"], "photo_license": "cc0,cc-by,cc-by-sa", "quality_grade": "research",
+            "order_by": "votes", "per_page": 15, "photos": "true"}).json().get("results", [])
+        for o in obs:
+            for ph in o.get("photos", [])[:2]:
+                if ("inat", ph.get("id")) in used or (ph.get("license_code") or "") not in {"cc0", "cc-by", "cc-by-sa"}:
+                    continue
+                url = (ph.get("url") or "").replace("/square.", "/large.")
+                dims = _keep_photo(_get(url, timeout=60).content, path, check_faces=False) if url else None
+                if not dims:
+                    continue
+                used.add(("inat", ph.get("id")))
+                who = (ph.get("attribution") or "iNaturalist observer").replace("(c) ", "© ")
+                return {"type": "image", **dims, "credit": f"Photo: {who}, iNaturalist",
+                        "link": f"https://www.inaturalist.org/photos/{ph.get('id')}"}
+    except Exception as exc:
+        log(f"    iNaturalist failed: {exc}")
+    return None
+
+
+def openverse_photo(query: str, path: str, used: set) -> dict | None:
+    """Openverse: openly licensed photos from museums, archives and Flickr."""
+    if not query:
+        return None
+    words = {w for w in query.lower().split() if len(w) > 3}
+    try:
+        res = _get("https://api.openverse.org/v1/images/", params={
+            "q": query, "license": "cc0,pdm,by,by-sa", "size": "large", "mature": "false",
+            "page_size": 20}).json()
+        for r in res.get("results", []):
+            text = f"{r.get('title', '')} {' '.join(t.get('name', '') for t in r.get('tags') or [])}"
+            if ("ov", r.get("id")) in used or not OK_LICENCE.match(str(r.get("license", ""))) \
+                    or not _relevant(text, words):
+                continue
+            dims = _keep_photo(_get(r["url"], timeout=60).content, path)
+            if not dims:
+                continue
+            used.add(("ov", r.get("id")))
+            licence = f"CC {str(r.get('license')).upper()} {r.get('license_version') or ''}".strip()
+            if r.get("license") in {"cc0", "pdm"}:
+                licence = "public domain" if r.get("license") == "pdm" else "CC0"
+            return {"type": "image", **dims,
+                    "credit": f"Photo: {r.get('creator') or 'unknown author'}, {licence}, via {r.get('source', 'Openverse')}",
+                    "link": r.get("foreign_landing_url") or ""}
+    except Exception as exc:
+        log(f"    Openverse failed: {exc}")
+    return None
+
+
 def _clean_secret(value: str) -> str:
     """Secrets pasted with extra lines or words (e.g. 'Bearer xyz'): keep the part that looks like a key."""
     parts = [p.strip('"\'\\,;') for p in value.split()]
@@ -314,7 +478,7 @@ def plain_background(path: str, seed: int) -> dict:
 # ------------------------------------------------------------------ main entry
 def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None = None,
            editorial: bool = False, place: dict | None = None, allow_plain: bool = True,
-           second: bool = False, look3d: bool = False) -> list:
+           second: bool = False, look3d: bool = False, extra: bool = False) -> list:
     """Return one media description per scene; files are saved in run_dir.
     With second=True each scene also gets a second, different stock clip ("alt") when one is found,
     so the animation can cut to it halfway through the scene."""
@@ -345,6 +509,16 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
         steps += [
             ("Pixabay video", lambda: pixabay_video(footage, base + ".mp4", used, place_words)),
             ("Pexels video", lambda: pexels_video(footage, base + ".mp4", used)),
+        ]
+        if extra:  # the exact subject from free archives, before any AI picture
+            subject = vis.get("subject") or footage
+            steps += [
+                ("Wikimedia clip", lambda: commons_media(subject, base + ".mp4", used, video=True)),
+                ("iNaturalist photo", lambda: inaturalist_photo(subject, base + ".jpg", used)),
+                ("Wikimedia photo", lambda: commons_media(subject, base + ".jpg", used)),
+                ("Openverse photo", lambda: openverse_photo(subject, base + ".jpg", used)),
+            ]
+        steps += [
             ("AI image", lambda: None if editorial else ai_image(prompt, base + ".jpg", style)),
             ("Pixabay photo", lambda: pixabay_photo(footage, base + ".jpg", used, place_words)),
             ("Pexels photo", lambda: pexels_photo(footage, base + ".jpg", used)),
@@ -372,7 +546,7 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
                 alt["src"] = f"run/{prefix}{i + 1}b.jpg"
                 media["alt"] = alt
                 log(f"  scene {i + 1}: second 3D view made")
-        elif second and media.get("credit"):
+        elif second and any(k in media.get("credit", "") for k in ("Pixabay", "Pexels")):  # stock clip: cut to a 2nd
             alt_q = vis.get("footage2") or footage
             alt = (pixabay_video(alt_q, base + "b.mp4", used, place_words)
                    or pexels_video(alt_q, base + "b.mp4", used))

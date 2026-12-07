@@ -201,7 +201,7 @@ def prepare(count: int, test: bool) -> None:
         "Chapters:\n" + "\n".join(chapters) + "\n\nSources:\n" + "\n".join(source_lines) + "\n\n"
         "Narration and illustrations are AI-generated; footage from Pixabay/Pexels/NASA. "
         + (assemble.music_credit() + " " if assemble.music_credit() else "")
-        + "Subscribe for a new Short every day.\n\n#news #worldnews #weeklynews #worldinashot"
+        + "Subscribe for a new Short every day.\n\n#news #worldnews #weeklynews #worldinashot #newsrecap #weeklyrecap #currentevents #headlines #globalnews #international #todaysnews #explained"
     )
     title = f"The {n} Stories That Shaped the Week | {date_short} | World in a Shot Weekly"
     meta = {
