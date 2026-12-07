@@ -700,5 +700,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
   "headline": "Women in Tehran can now obtain motorcycle licenses.",
   "media_id": "18357024955253721"
+ },
+ {
+  "slot": "2026-12-07T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-07T11:48+00:00",
+  "title": "A monumental day: couples to get the chance to marry at Stonehenge",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings",
+  "headline": "Couples will soon be able to marry inside Stonehenge",
+  "media_id": "18131464988512947"
  }
 ]
