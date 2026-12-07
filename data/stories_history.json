@@ -691,5 +691,14 @@
   "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
   "headline": "Iran grants motorcycle licences to women for the first time",
   "media_id": "18113833166337643"
+ },
+ {
+  "slot": "2026-12-07T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-07T02:47+00:00",
+  "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+  "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+  "headline": "Women in Tehran can now obtain motorcycle licenses.",
+  "media_id": "18357024955253721"
  }
 ]
