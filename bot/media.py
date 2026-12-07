@@ -298,12 +298,60 @@ def _no_close_faces(path: str) -> bool:
         img = cv2.resize(img, (int(w * f), int(h * f)))
     faces = cascade.detectMultiScale(img, scaleFactor=1.1, minNeighbors=6, minSize=(24, 24))
     area = img.shape[0] * img.shape[1]
-    return not any(fw * fh > 0.012 * area for (_x, _y, fw, fh) in faces)
+    return not any(fw * fh > 0.004 * area for (_x, _y, fw, fh) in faces)
 
 
 def _relevant(text: str, words: set) -> bool:
+    """Most search words appear in the file's title/description/categories, and it is not a portrait or a map."""
     text = text.lower()
-    return (not words or any(w in text for w in words)) and not any(w in text for w in PERSON_WORDS + NOT_A_PHOTO)
+    need = min(2, len(words))
+    return sum(w in text for w in words) >= need and not any(w in text for w in PERSON_WORDS + NOT_A_PHOTO)
+
+
+_HUMAN: dict = {}
+
+
+def _humans(qids: list) -> bool:
+    """True if any of these Wikidata items is a human being (instance of Q5)."""
+    qids = [q for q in qids if q]
+    if not qids:
+        return False
+    key = ",".join(sorted(qids))
+    if key not in _HUMAN:
+        try:
+            ents = _get("https://www.wikidata.org/w/api.php", params={
+                "action": "wbgetentities", "ids": "|".join(qids[:20]), "props": "claims", "format": "json"}).json()
+            _HUMAN[key] = any(c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") == "Q5"
+                              for e in ents.get("entities", {}).values()
+                              for c in (e.get("claims") or {}).get("P31", []))
+        except Exception:
+            _HUMAN[key] = False
+    return _HUMAN[key]
+
+
+def is_person(name: str) -> bool:
+    """The subject itself is a person (e.g. 'Diego Maradona'): then no archive photos at all."""
+    try:
+        hits = _get("https://www.wikidata.org/w/api.php", params={
+            "action": "wbsearchentities", "search": name, "language": "en", "limit": 1, "format": "json"}
+        ).json().get("search", [])
+        return bool(hits) and _humans([hits[0]["id"]])
+    except Exception:
+        return False
+
+
+def _depicts_person(page_id) -> bool:
+    """Commons structured data: does the file depict a person (P180 -> a human)?"""
+    try:
+        ent = _get("https://commons.wikimedia.org/w/api.php", params={
+            "action": "wbgetentities", "ids": f"M{page_id}", "props": "claims", "format": "json"}
+        ).json().get("entities", {}).get(f"M{page_id}", {})
+        statements = ent.get("statements") or ent.get("claims") or {}
+        qids = [c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+                for c in statements.get("P180", [])]
+        return _humans(qids)
+    except Exception:
+        return False
 
 
 def _keep_photo(data: bytes, path: str, check_faces: bool = True) -> dict | None:
@@ -316,7 +364,7 @@ def _keep_photo(data: bytes, path: str, check_faces: bool = True) -> dict | None
 
 def commons_media(query: str, path: str, used: set, video: bool = False) -> dict | None:
     """Wikimedia Commons: free photos (or clips) on the exact subject, e.g. a 1930 World Cup match."""
-    if not query:
+    if not query or is_person(query):
         return None
     words = {w for w in query.lower().split() if len(w) > 3}
     try:
@@ -336,6 +384,9 @@ def commons_media(query: str, path: str, used: set, video: bool = False) -> dict
                     or min(info.get("width", 0), info.get("height", 0)) < 640):
                 continue
             author = _plain_text((meta.get("Artist") or {}).get("value", ""))[:60] or "Wikimedia Commons contributor"
+            origin = (author + " " + _plain_text((meta.get("Credit") or {}).get("value", ""))).lower()
+            if "youtube" in origin or "broadcast" in origin or _depicts_person(page.get("pageid")):
+                continue   # TV footage re-uploaded under a "free" licence, or a picture of a person
             link = info.get("descriptionurl") or ""
             if video:
                 if info.get("size", 0) > 80_000_000 or float(info.get("duration") or 0) > 900:
@@ -403,7 +454,7 @@ def inaturalist_photo(query: str, path: str, used: set) -> dict | None:
 
 def openverse_photo(query: str, path: str, used: set) -> dict | None:
     """Openverse: openly licensed photos from museums, archives and Flickr."""
-    if not query:
+    if not query or is_person(query):
         return None
     words = {w for w in query.lower().split() if len(w) > 3}
     try:
@@ -416,6 +467,9 @@ def openverse_photo(query: str, path: str, used: set) -> dict | None:
             text = f"{r.get('title', '')} {' '.join(t.get('name', '') for t in r.get('tags') or [])}"
             if ("ov", r.get("id")) in used or not OK_LICENCE.match(str(r.get("license", ""))) \
                     or not _relevant(text, words):
+                continue
+            curid = re.search(r"curid=(\d+)", r.get("foreign_landing_url") or "")
+            if curid and _depicts_person(curid.group(1)):
                 continue
             dims = _keep_photo(_get(r["url"], timeout=60).content, path)
             if not dims:
