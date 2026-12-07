@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 10.03
+    "age_days": 10.14
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 9.03
+    "age_days": 9.14
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 8.03
+    "age_days": 8.14
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 7.16
+    "age_days": 7.26
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 40,
     "like": 1,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.84
    },
    "1d": {
     "view": 34,
@@ -271,7 +271,7 @@
     "view": 65,
     "like": 1,
     "comment": 1,
-    "age_days": 6.62
+    "age_days": 6.72
    },
    "1d": {
     "view": 55,
@@ -320,7 +320,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 6.36
+    "age_days": 6.47
    },
    "1d": {
     "view": 11,
@@ -369,7 +369,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.97
    },
    "1d": {
     "view": 37,
@@ -418,7 +418,7 @@
     "view": 111,
     "like": 1,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 5.84
    },
    "1d": {
     "view": 98,
@@ -468,7 +468,7 @@
     "view": 71,
     "like": 1,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.97
    },
    "1d": {
     "view": 70,
@@ -518,7 +518,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.84
    },
    "1d": {
     "view": 40,
@@ -568,7 +568,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 3.97
    },
    "1d": {
     "view": 86,
@@ -618,7 +618,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.84
    },
    "1d": {
     "view": 12,
@@ -667,7 +667,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.97
    },
    "1d": {
     "view": 182,
@@ -717,7 +717,7 @@
     "view": 2,
     "like": 0,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.84
    },
    "1d": {
     "view": 2,
@@ -767,7 +767,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.97
    },
    "1d": {
     "view": 98,
@@ -812,7 +812,7 @@
     "view": 50,
     "like": 0,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.85
    },
    "1d": {
     "view": 50,
@@ -854,10 +854,10 @@
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname.",
   "stats": {
    "latest": {
-    "view": 79,
-    "like": 1,
+    "view": 99,
+    "like": 3,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.97
    }
   }
  },
@@ -889,10 +889,10 @@
   "facts": "A football team scored one hundred forty-nine own goals as a protest. On October thirty-first, two thousand two, in Madagascar, Stade Olympique de l'Emyrne faced AS Adema. The club intentionally lost as a self-orchestrated protest over unfavourable refereeing decisions. A previous controversial penalty in a match against DSA had cost them the national championship. Players took turns kicking the ball into their own net while the opposition watched bemusedly. So, the federation suspended their coach for three years, leading back to the question.",
   "stats": {
    "latest": {
-    "view": 53,
+    "view": 57,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.84
    }
   }
  },
@@ -921,5 +921,31 @@
   "rubric": "football",
   "answer": "West Germany",
   "facts": "Twelve black pentagons and twenty white panels created the world's iconic football. In 1970, FIFA introduced the Adidas Telstar for the World Cup in Mexico. Because colour television was rare worldwide, the contrasting pattern aided visibility on screens. Named after the 1962 Telstar satellite, only twenty official balls were provided for Mexico. That contrast created a global standard, cementing the iconic shape of twelve black pentagons."
+ },
+ {
+  "date": "2026-12-07T23:26",
+  "topic": "Why Do Football Referees Use Yellow and Red Cards?",
+  "title": "The Traffic Light Origin of Yellow Red Cards",
+  "video_id": "b7HeNWHzkPY",
+  "publish_at": "2026-12-08T03:00:00Z",
+  "slot": "2026-12-08T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Penalty_card"
+  ],
+  "hook": "Traffic lights inspired the invention of yellow and red cards in football.",
+  "hook_score": 28.6,
+  "voice": "af_heart",
+  "seconds": 28.2,
+  "demand": 3808313,
+  "music": "Defiance",
+  "theme": "rules",
+  "category": "explained",
+  "length": "short",
+  "words": 63,
+  "seasonal": false,
+  "question": "Which World Cup introduced yellow and red cards for the first time? 👇",
+  "rubric": "football",
+  "answer": "1970",
+  "facts": "Traffic lights inspired the invention of yellow and red cards in football. During the 1966 World Cup quarter-final at Wembley Stadium between England and Argentina, confusion arose after bookings. English referee Ken Aston realized language barriers caused chaos when players and spectators could not understand penalties. Inspired by traffic lights, he invented a universal colour-coding scheme to make decisions instantly clear to everyone."
  }
 ]
