@@ -1,4 +1,5 @@
 """Agent 6 – the publisher: talks to the official YouTube Data API."""
+import time
 import collections
 import datetime as dt
 import re
@@ -157,8 +158,9 @@ def upload(yt, video_path: str, title: str, description: str, tags: list, catego
     return response["id"]
 
 
-def add_to_playlist(yt, video_id: str, title: str, description: str = "") -> None:
-    """Put the video in the channel's playlist with this title (created the first time). Never fatal."""
+def add_to_playlist(yt, video_id: str, title: str, description: str = "", also: list | None = None) -> None:
+    """Put the video in the channel's playlist with this title (created the first time). Never fatal.
+    `also`: older videos that belong there too; added at the end if they are missing."""
     try:
         pl_id = None
         req = yt.playlists().list(part="snippet", mine=True, maxResults=50)
@@ -171,9 +173,24 @@ def add_to_playlist(yt, video_id: str, title: str, description: str = "") -> Non
                 "snippet": {"title": title, "description": description},
                 "status": {"privacyStatus": "public"}}).execute()["id"]
             log(f"  playlist '{title}' created")
-        yt.playlistItems().insert(part="snippet", body={"snippet": {
-            "playlistId": pl_id, "position": 0,
-            "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
-        log(f"  added to the playlist '{title}'")
+            time.sleep(5)   # a brand-new playlist refuses videos for a few seconds
+        present = set()
+        if also:
+            res = yt.playlistItems().list(part="contentDetails", playlistId=pl_id, maxResults=50).execute()
+            present = {i["contentDetails"]["videoId"] for i in res.get("items", [])}
+        todo = [(video_id, 0)] + [(v, None) for v in (also or []) if v and v != video_id and v not in present]
+        for vid, position in todo:
+            snippet = {"playlistId": pl_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}
+            if position is not None:
+                snippet["position"] = position
+            for attempt in range(3):
+                try:
+                    yt.playlistItems().insert(part="snippet", body={"snippet": snippet}).execute()
+                    log(f"  added {vid} to the playlist '{title}'")
+                    break
+                except Exception as exc:
+                    if attempt == 2:
+                        log(f"  could not add {vid} to the playlist '{title}': {str(exc)[:120]}")
+                    time.sleep(5 * (attempt + 1))
     except Exception as exc:
         log(f"  playlist step skipped: {str(exc)[:160]}")

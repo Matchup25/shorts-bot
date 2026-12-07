@@ -83,6 +83,8 @@ def sources_for(topic: str, wiki_title: str = "") -> list:
             continue
         if art and art["title"] not in {a["title"] for a in out}:
             out.append(art)
+            if named and len(art["text"]) >= 2500:
+                break   # one solid article is enough for a short video; search hits were often off-topic
         if len(out) >= 2:
             break
     log(f"  sources: {', '.join(a['title'] for a in out) or 'none'}")

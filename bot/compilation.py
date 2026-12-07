@@ -461,7 +461,8 @@ def main() -> None:
             log(f"  thumbnail not set (verify the channel at youtube.com/verify to allow it): {str(exc)[:160]}")
     if fresh and c.get("playlist"):
         youtube.add_to_playlist(yt, vid, c["playlist"], "Every Sunday: all the week's World Explained curiosities "
-                                                       "in one video.")
+                                                       "in one video.",
+                                also=[d.get("video_id") for d in _load(HISTORY)][-30:])
     hist = _load(HISTORY)
     hist.append({"week": local.date().isoformat(), "cutoff": now.isoformat(timespec="seconds"),
                  "date": now.isoformat(timespec="minutes"), "publish_at": publish_at, "video_id": vid,

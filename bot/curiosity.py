@@ -291,8 +291,10 @@ def main() -> None:
             youtube.add_to_playlist(yt, video_id, cur["playlist"],
                                     "Why the world is the way it is: one surprising fact in under a minute.")
         if rubric:
+            same = [h["video_id"] for h in history if h.get("rubric") == rubric["key"] and h.get("video_id")]
             youtube.add_to_playlist(yt, video_id, f"{rubric['emoji']} {rubric['name']} | World Explained",
-                                    f"Surprising facts about {rubric['name'].lower()}, explained in under a minute.")
+                                    f"Surprising facts about {rubric['name'].lower()}, explained in under a minute.",
+                                    also=same[-30:])
         history.append({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "topic": topic,
                         "title": script["title"], "video_id": video_id, "publish_at": publish_at, "slot": slot,
                         "sources": [s["link"] for s in sources], "hook": script["scenes"][0]["narration"],

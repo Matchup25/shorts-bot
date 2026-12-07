@@ -696,6 +696,10 @@ def _parse_json(text: str) -> dict:
         data = json.loads(text)
         if isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict):
             return data[0]
+        if isinstance(data, list):
+            # some models answer with just the list we asked for inside an object: hand it back under every
+            # list key our prompts use (crashed runs on Dec 4 and 5)
+            return {key: data for key in ("topics", "picks", "stories", "replies", "hashtags", "items", "scenes")}
         return data
     except json.JSONDecodeError:
         match = re.search(r"\{.*\}", text, flags=re.DOTALL)
