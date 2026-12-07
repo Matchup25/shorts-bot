@@ -286,7 +286,8 @@ def _no_close_faces(path: str) -> bool:
     """False when a face fills a noticeable part of the picture (an identifiable person); crowds are fine."""
     try:
         import cv2
-    except ImportError:
+        cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    except (ImportError, AttributeError):
         return True
     img = cv2.imread(path, cv2.IMREAD_GRAYSCALE)
     if img is None:
@@ -295,7 +296,6 @@ def _no_close_faces(path: str) -> bool:
     if max(h, w) > 900:
         f = 900 / max(h, w)
         img = cv2.resize(img, (int(w * f), int(h * f)))
-    cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
     faces = cascade.detectMultiScale(img, scaleFactor=1.1, minNeighbors=6, minSize=(24, 24))
     area = img.shape[0] * img.shape[1]
     return not any(fw * fh > 0.012 * area for (_x, _y, fw, fh) in faces)
@@ -407,9 +407,11 @@ def openverse_photo(query: str, path: str, used: set) -> dict | None:
         return None
     words = {w for w in query.lower().split() if len(w) > 3}
     try:
-        res = _get("https://api.openverse.org/v1/images/", params={
-            "q": query, "license": "cc0,pdm,by,by-sa", "size": "large", "mature": "false",
-            "page_size": 20}).json()
+        r0 = _get("https://api.openverse.org/v1/images/", params={
+            "q": query, "license": "cc0,pdm,by,by-sa", "size": "large", "mature": "false", "page_size": 20})
+        if not r0.ok or "json" not in r0.headers.get("content-type", ""):
+            return None   # Openverse sometimes refuses anonymous searches: the other archives take over
+        res = r0.json()
         for r in res.get("results", []):
             text = f"{r.get('title', '')} {' '.join(t.get('name', '') for t in r.get('tags') or [])}"
             if ("ov", r.get("id")) in used or not OK_LICENCE.match(str(r.get("license", ""))) \

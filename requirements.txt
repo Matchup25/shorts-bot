@@ -10,4 +10,4 @@ google-api-python-client
 google-auth
 pyyaml
 cryptography
-opencv-python-headless
+opencv-python-headless<5   # face check for archive photos (Haar cascades)
