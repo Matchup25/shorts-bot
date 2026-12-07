@@ -20,6 +20,7 @@ export type Scene = {
   media: Media; // for "map" scenes: a dark placeholder (not shown)
   place?: { label: string; country: string; lat: number; lon: number }; // "map" scenes
   media2?: Media; // second shot for the second half of the scene (faster rhythm)
+  media3?: Media; // third shot: a new picture about every 2 seconds
   stat?: { value: string; unit: string };
   transition: "zoom" | "whip-left" | "whip-right" | "flash" | "cut";
 };

@@ -12,7 +12,7 @@ import { AccentContext, YELLOW } from "./theme";
 import type { ShortProps } from "./types";
 
 const OVERLAP = 10; // frames the next scene overlaps the previous one (its entrance)
-const CUT_AFTER = 4.2; // seconds: longer scenes are split into two shots
+const SHOT = 2.2; // seconds per shot: a new picture (or a punch-in on the same one) about every 2 seconds
 
 export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audio, scenes, words, accent, look }) => {
   const { fps, durationInFrames } = useVideoConfig();
@@ -27,8 +27,8 @@ export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audi
         const next = i + 1 < scenes.length ? starts[i + 1] : durationInFrames;
         const len = Math.max(1, next - from + OVERLAP);
         const darken = scene.kind === "stat" ? 0.55 : 0.88;
-        // Faster rhythm: scenes longer than ~4 s get a cut halfway, to a second shot
-        // (or a punch-in on the same picture when there is no second one).
+        // Fast rhythm: a scene is split into shots of about 2 s (up to 3): its pictures in turn, and a punch-in
+        // on the same picture when it has fewer pictures than shots.
         if (scene.kind === "map" && scene.place) {
           return (
             <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`Scene ${i + 1} (map)`}>
@@ -36,32 +36,37 @@ export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audi
             </Sequence>
           );
         }
-        const cut = next - from >= Math.round(CUT_AFTER * fps) ? Math.round((next - from) / 2) : 0;
-        if (!cut) {
+        const span = next - from;
+        const shots = Math.min(3, Math.max(1, Math.round(span / (SHOT * fps))));
+        if (shots === 1) {
           return (
             <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`Scene ${i + 1}`}>
               <SceneMedia scene={scene} index={i} darken={darken} orbit={orbit} />
             </Sequence>
           );
         }
-        const second = scene.media2 ?? scene.media;
-        const same = !scene.media2;
+        const pool = [scene.media, scene.media2, scene.media3].filter((m): m is NonNullable<typeof m> => Boolean(m));
         return (
           <React.Fragment key={`m${i}`}>
-            <Sequence from={from} durationInFrames={cut + 2} name={`Scene ${i + 1}a`}>
-              <SceneMedia scene={scene} index={i} darken={darken} orbit={orbit} />
-            </Sequence>
-            <Sequence from={from + cut} durationInFrames={Math.max(1, len - cut)} name={`Scene ${i + 1}b`}>
-              <SceneMedia
-                scene={{ media: second, transition: "cut" }}
-                index={i}
-                part={1}
-                darken={darken}
-                orbit={orbit}
-                zoom={same ? 1.32 : 1}
-                trimBefore={same && second.type === "video" ? cut : undefined}
-              />
-            </Sequence>
+            {Array.from({ length: shots }, (_, k) => {
+              const a = Math.round((k * span) / shots);
+              const b = k === shots - 1 ? len : Math.round(((k + 1) * span) / shots) + 2;
+              const media = pool[k % pool.length];
+              const reused = k >= pool.length;
+              return (
+                <Sequence key={`m${i}-${k}`} from={from + a} durationInFrames={Math.max(1, b - a)} name={`Scene ${i + 1}${"abc"[k]}`}>
+                  <SceneMedia
+                    scene={k === 0 ? scene : { media, transition: "cut" }}
+                    index={i}
+                    part={k}
+                    darken={darken}
+                    orbit={orbit}
+                    zoom={reused ? (k % 2 === 1 ? 1.3 : 1.16) : 1}
+                    trimBefore={reused && media.type === "video" ? a : undefined}
+                  />
+                </Sequence>
+              );
+            })}
           </React.Fragment>
         );
       })}

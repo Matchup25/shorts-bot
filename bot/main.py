@@ -150,7 +150,7 @@ def main() -> None:
 
         log("5/6 Pictures, voice and animation…")
         run_dir = render.reset_run_dir()
-        media_list = media.gather(script, run_dir, second=True)
+        media_list = media.gather(script, run_dir, second=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history)
         log(f"  voice: {voice_name}")
         audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])

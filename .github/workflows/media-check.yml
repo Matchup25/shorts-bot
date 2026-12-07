@@ -10,7 +10,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write   # the 3D-photo test frames go to the branch media-check-output
 
 jobs:
   check:
@@ -27,12 +27,21 @@ jobs:
             sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg > /dev/null && break
             sleep 20
           done
-          pip install -q requests pillow numpy pyyaml "opencv-python-headless<5"
+          pip install -q requests pillow numpy pyyaml onnxruntime "opencv-python-headless<5"
       - name: Search
         env:
           QUERIES: ${{ inputs.queries }}
         run: |
           if [ -n "$QUERIES" ]; then IFS=';' read -ra Q <<< "$QUERIES"; python -m bot.media_check "${Q[@]}"; else python -m bot.media_check; fi
+      - name: 3D photo test
+        run: python -m bot.media_check --3d
+      - name: Keep the test frames on the media-check-output branch
+        run: |
+          mkdir -p /tmp/out && cp media_check/*_tiles.jpg /tmp/out/ 2>/dev/null || true
+          cd /tmp/out && git init -q && git checkout -q -b media-check-output
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Media check frames" || exit 0
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" media-check-output
       - uses: actions/upload-artifact@v4
         with:
           name: media-check

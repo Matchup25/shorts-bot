@@ -253,7 +253,7 @@ def main() -> None:
         run_dir = render.reset_run_dir()
         # real footage first (Dec 2: the videos with AI pictures got far fewer views); AI pictures only as a fallback
         media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
-                                  extra=True)
+                                  extra=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history + [{}] * 3)   # shifted, so it rarely matches the 19:00 news voice
         log(f"  voice: {voice_name}")
         audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])

@@ -593,7 +593,7 @@ Avoid topics centred on an ongoing war, terrorism, or an ethnic or religious con
         """Short (25-40 s) that teaches the 'why' behind a curiosity about the world."""
         place = topic.get("place") if isinstance(topic.get("place"), dict) and topic["place"].get("country") else {}
         if place:
-            map_rule = (f'- Scene 1 visual is a map: {{"kind": "map", "place": {json.dumps(place)}}}\n'
+            map_rule = (f'- Scene 2 visual is a map: {{"kind": "map", "place": {json.dumps(place)}}}\n'
                         "  You may use ONE more map scene later for another place that matters to the story (English "
                         "country name, correct latitude and longitude).")
         else:
@@ -613,7 +613,8 @@ RULES
 - {"6 or 7" if words[1] > 110 else "5 or 6" if words[1] > 80 else "4 or 5"} scenes. Total narration {words[0]}-{words[1]} words (about {round(words[1] / 2.3 / 5) * 5} seconds,
   not more). Simple words, short sentences, fast rhythm: every sentence must add a new fact.
 - Scene 1 is the hook (max 14 words): the surprising fact or a question viewers want answered. Never start
-  with a date. No later scene may repeat the hook or another scene.
+  with a date. No later scene may repeat the hook or another scene. Scene 1's visual is never a map: it is the
+  most spectacular, eye-catching real view of the subject (its "subject" and "footage" must find a striking shot).
 - Then explain step by step WHY (cause -> consequence), with concrete dates, numbers or names from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops).
 - "headline" for each scene: 2-4 words in capitals-friendly style (e.g. "A 1945 DECISION", "CUT OFF BY LAND").
   Scene 1's headline is on screen from the very first frame: make it the intriguing question or claim in 2-5

@@ -142,11 +142,13 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
             "end": round(tm["end"], 3),
             "headline": sc["headline"],
             "kind": "stat" if vis.get("kind") == "stat" and vis.get("value") else "media",
-            "media": {k: v for k, v in md.items() if k != "alt"},
+            "media": {k: v for k, v in md.items() if k not in ("alt", "alt2")},
             "transition": TRANSITIONS[(i + offset) % len(TRANSITIONS)],
         }
         if md.get("alt"):
             scene["media2"] = md["alt"]
+        if md.get("alt2"):
+            scene["media3"] = md["alt2"]
         if scene["kind"] == "stat":
             scene["stat"] = {"value": str(vis.get("value", "")), "unit": str(vis.get("unit", ""))}
         scenes.append(scene)
