@@ -43,13 +43,18 @@
   "question": "Which one surprised you most? Tell us its number",
   "stats": {
    "latest": {
-    "view": 0,
+    "view": 1,
     "like": 0,
     "comment": 0,
-    "age_days": 1.39
+    "age_days": 2.29
    },
    "1d": {
     "view": 0,
+    "like": 0,
+    "comment": 0
+   },
+   "2d": {
+    "view": 1,
     "like": 0,
     "comment": 0
    }

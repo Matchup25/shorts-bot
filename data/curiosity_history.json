@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 10.14
+    "age_days": 11.03
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 9.14
+    "age_days": 10.03
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 8.14
+    "age_days": 9.03
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 7.26
+    "age_days": 8.16
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 40,
     "like": 1,
     "comment": 1,
-    "age_days": 6.84
+    "age_days": 7.74
    },
    "1d": {
     "view": 34,
@@ -231,6 +231,11 @@
    },
    "2d": {
     "view": 39,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
+    "view": 40,
     "like": 1,
     "comment": 1
    }
@@ -268,10 +273,10 @@
   "facts": "Why are letters on keyboards arranged in QWERTY order? In October 1867, Christopher Latham Sholes filed a patent for an early writing machine with alphabetical keys. In 1873, James Densmore sold the manufacturing rights for the Sholes and Glidden typewriter to E. Remington and Sons. Remington mechanics finalized the layout, placing the R key where the period key was to help salesmen. The layout became popular with the Remington No. 2 of 1878 and remains the standard today.",
   "stats": {
    "latest": {
-    "view": 65,
+    "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 6.72
+    "age_days": 7.62
    },
    "1d": {
     "view": 55,
@@ -282,10 +287,15 @@
     "view": 63,
     "like": 1,
     "comment": 1
+   },
+   "7d": {
+    "view": 66,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 64,
+   "views": 65,
    "avg_pct": 48.3,
    "avg_sec": 16
   }
@@ -320,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 6.47
+    "age_days": 7.37
    },
    "1d": {
     "view": 11,
@@ -329,6 +339,11 @@
    },
    "2d": {
     "view": 15,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
+    "view": 16,
     "like": 0,
     "comment": 1
    }
@@ -369,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 5.97
+    "age_days": 6.87
    },
    "1d": {
     "view": 37,
@@ -418,7 +433,7 @@
     "view": 111,
     "like": 1,
     "comment": 1,
-    "age_days": 5.84
+    "age_days": 6.74
    },
    "1d": {
     "view": 98,
@@ -465,10 +480,10 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 71,
+    "view": 72,
     "like": 1,
     "comment": 1,
-    "age_days": 4.97
+    "age_days": 5.87
    },
    "1d": {
     "view": 70,
@@ -518,7 +533,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 4.84
+    "age_days": 5.74
    },
    "1d": {
     "view": 40,
@@ -568,7 +583,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 3.97
+    "age_days": 4.87
    },
    "1d": {
     "view": 86,
@@ -582,7 +597,7 @@
    }
   },
   "retention": {
-   "views": 91,
+   "views": 84,
    "avg_pct": 42.1,
    "avg_sec": 10
   }
@@ -618,7 +633,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 3.84
+    "age_days": 4.74
    },
    "1d": {
     "view": 12,
@@ -664,10 +679,10 @@
   "facts": "Thirty-five millimeters long, this tube explains why ears pop on an airplane. In adult humans, the Eustachian tube links the nasopharynx to the middle ear and is about 35 millimeters long. Normally collapsed, this tube gapes open with swallowing so the middle ear adjusts to changing atmospheric pressure. Named after Italian anatomist Bartolomeo Eustachi, this natural valve prevents damage by equalizing pressure every time you swallow.",
   "stats": {
    "latest": {
-    "view": 250,
+    "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 2.97
+    "age_days": 3.87
    },
    "1d": {
     "view": 182,
@@ -681,7 +696,7 @@
    }
   },
   "retention": {
-   "views": 221,
+   "views": 249,
    "avg_pct": 69.2,
    "avg_sec": 20
   }
@@ -714,10 +729,10 @@
   "facts": "How can two islands be two miles apart and 21 hours apart? The Diomede Islands sit in the middle of the Bering Strait between Alaska and Siberia. Big Diomede is part of Russia, while Little Diomede belongs to the United States. An international border runs directly between them, serving as the International Date Line. Because of locally defined time zones, Big Diomede is twenty-one hours ahead of Little Diomede. That is why these neighbors are nicknamed Yesterday Island and Tomorrow Island.",
   "stats": {
    "latest": {
-    "view": 2,
+    "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 2.84
+    "age_days": 3.74
    },
    "1d": {
     "view": 2,
@@ -731,9 +746,9 @@
    }
   },
   "retention": {
-   "views": 1,
-   "avg_pct": 0,
-   "avg_sec": 0
+   "views": 2,
+   "avg_pct": 57.2,
+   "avg_sec": 16
   }
  },
  {
@@ -764,21 +779,26 @@
   "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
   "stats": {
    "latest": {
-    "view": 98,
+    "view": 101,
     "like": 1,
     "comment": 1,
-    "age_days": 1.97
+    "age_days": 2.87
    },
    "1d": {
     "view": 98,
     "like": 1,
     "comment": 1
+   },
+   "2d": {
+    "view": 101,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 62,
-   "avg_pct": 36.9,
-   "avg_sec": 10
+   "views": 97,
+   "avg_pct": 57.9,
+   "avg_sec": 16
   }
  },
  {
@@ -809,19 +829,24 @@
   "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins.",
   "stats": {
    "latest": {
-    "view": 50,
+    "view": 48,
     "like": 0,
     "comment": 1,
-    "age_days": 1.85
+    "age_days": 2.75
    },
    "1d": {
     "view": 50,
     "like": 0,
     "comment": 1
+   },
+   "2d": {
+    "view": 48,
+    "like": 0,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 50,
+   "views": 55,
    "avg_pct": 24.7,
    "avg_sec": 5
   }
@@ -854,11 +879,21 @@
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname.",
   "stats": {
    "latest": {
-    "view": 99,
+    "view": 298,
     "like": 3,
     "comment": 1,
-    "age_days": 0.97
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 298,
+    "like": 3,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 21,
+   "avg_pct": 30.4,
+   "avg_sec": 9
   }
  },
  {
@@ -889,11 +924,21 @@
   "facts": "A football team scored one hundred forty-nine own goals as a protest. On October thirty-first, two thousand two, in Madagascar, Stade Olympique de l'Emyrne faced AS Adema. The club intentionally lost as a self-orchestrated protest over unfavourable refereeing decisions. A previous controversial penalty in a match against DSA had cost them the national championship. Players took turns kicking the ball into their own net while the opposition watched bemusedly. So, the federation suspended their coach for three years, leading back to the question.",
   "stats": {
    "latest": {
-    "view": 57,
-    "like": 0,
+    "view": 93,
+    "like": 1,
     "comment": 1,
-    "age_days": 0.84
+    "age_days": 1.74
+   },
+   "1d": {
+    "view": 93,
+    "like": 1,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 8,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -920,7 +965,15 @@
   "question": "Guess: which country hosted the 1974 World Cup? 👇",
   "rubric": "football",
   "answer": "West Germany",
-  "facts": "Twelve black pentagons and twenty white panels created the world's iconic football. In 1970, FIFA introduced the Adidas Telstar for the World Cup in Mexico. Because colour television was rare worldwide, the contrasting pattern aided visibility on screens. Named after the 1962 Telstar satellite, only twenty official balls were provided for Mexico. That contrast created a global standard, cementing the iconic shape of twelve black pentagons."
+  "facts": "Twelve black pentagons and twenty white panels created the world's iconic football. In 1970, FIFA introduced the Adidas Telstar for the World Cup in Mexico. Because colour television was rare worldwide, the contrasting pattern aided visibility on screens. Named after the 1962 Telstar satellite, only twenty official balls were provided for Mexico. That contrast created a global standard, cementing the iconic shape of twelve black pentagons.",
+  "stats": {
+   "latest": {
+    "view": 41,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
  },
  {
   "date": "2026-12-07T23:26",
@@ -946,6 +999,41 @@
   "question": "Which World Cup introduced yellow and red cards for the first time? 👇",
   "rubric": "football",
   "answer": "1970",
-  "facts": "Traffic lights inspired the invention of yellow and red cards in football. During the 1966 World Cup quarter-final at Wembley Stadium between England and Argentina, confusion arose after bookings. English referee Ken Aston realized language barriers caused chaos when players and spectators could not understand penalties. Inspired by traffic lights, he invented a universal colour-coding scheme to make decisions instantly clear to everyone."
+  "facts": "Traffic lights inspired the invention of yellow and red cards in football. During the 1966 World Cup quarter-final at Wembley Stadium between England and Argentina, confusion arose after bookings. English referee Ken Aston realized language barriers caused chaos when players and spectators could not understand penalties. Inspired by traffic lights, he invented a universal colour-coding scheme to make decisions instantly clear to everyone.",
+  "stats": {
+   "latest": {
+    "view": 23,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.74
+   }
+  }
+ },
+ {
+  "date": "2026-12-08T20:59",
+  "topic": "Why Does Real Madrid Belong to Its Fans? 👑",
+  "title": "Why Real Madrid Belongs to Its Fans 👑",
+  "video_id": "EAbA5wqzwyw",
+  "publish_at": "2026-12-09T00:00:00Z",
+  "slot": "2026-12-09T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+  ],
+  "hook": "Unlike most clubs, Real Madrid is owned entirely by its members.",
+  "hook_score": 40.8,
+  "voice": "am_michael",
+  "seconds": 22.7,
+  "demand": 9558263,
+  "music": "Defiance",
+  "theme": "clubs and national teams",
+  "category": "explained",
+  "length": "short",
+  "words": 59,
+  "seasonal": false,
+  "question": "Guess: what year was Real Madrid officially founded? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "1902",
+  "facts": "Unlike most clubs, Real Madrid is owned entirely by its members. Yet in 2024, it reached six point six billion dollars in value. Here is why. Founded in 1902, the founders wanted a mass sport accessible to everyone. So they set membership fees at just two pesetas a month. That legacy of fan ownership stayed through every single trophy."
  }
 ]

@@ -1,12 +1,13 @@
 # What works on World in a Shot
 
-Updated 2026-12-07, based on 48 videos.
+Updated 2026-12-08, based on 53 videos.
 
-- Keep curiosity Shorts under 35 seconds: videos longer than 50 seconds suffer dramatic drops in average percentage watched (often under 35%).
-- Frame curiosity titles as direct 'Why' questions (e.g., 'Why Does...', 'Why Do...'), which consistently outperform descriptive titles.
-- Select curiosity topics with proven YouTube demand (>500k demand views) to raise the performance ceiling.
-- Hook viewers in the first sentence with a specific measurement, number, or tangible visual anchor (e.g., 'Thirty-five millimeters long...').
-- Focus on relatable human body phenomena and major nation-level quirks rather than hyper-niche geography border anomalies.
-- Aim for high video retention (>60% average percentage watched), as it strongly correlates with top-tier view counts across all series.
+- Frame titles around clear 'Why' questions to drive curiosity (e.g., 'Why Does China...', 'Why Do Our Ears...').
+- Prioritize topics rooted in everyday human experiences or massive global anomalies over obscure micro-geography.
+- Keep video duration between 20 and 35 seconds; videos over 60 seconds suffer severe drops in audience retention (<30%).
+- Select topics with high existing search/topic demand (>700k YouTube demand views).
+- Start hooks immediately with a concrete detail, number, or stark contrast (e.g., 'Thirty-five millimeters long...', 'Five zones but observe one time').
+- Add 1-2 relevant emojis (e.g., 🇨🇳, ✈️, 🥕) to titles to increase visual appeal and clicks.
+- Avoid hyper-niche geopolitical trivia which consistently draws low viewer interest.
 
-Best so far: Why Does China Use Only One Time Zone? 🇨🇳; Why Do Our Ears Pop When We Fly? ✈️; Pakistani Pilot Enters Chinese Space Station
+Best so far: Why Does China Use Only One Time Zone? 🇨🇳; Why Do Our Ears Pop When We Fly? ✈️; Why Is Christmas December 25th?
