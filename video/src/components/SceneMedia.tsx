@@ -70,7 +70,7 @@ export const SceneMedia: React.FC<{
           translate: `${enterX}px 0px`,
           scale: enterScale,
           transform: `skewX(${enterSkew}deg)`,
-          filter: `blur(${enterBlur}px) contrast(1.08) saturate(1.12) brightness(${darken})`,
+          filter: `blur(${enterBlur}px) sepia(0.1) contrast(1.12) saturate(1.28) brightness(${darken})`,
           opacity: isFirst || scene.transition === "cut" ? 1 : interpolate(frame, [0, 4], [0.6, 1], clamp),
         }}
       >

@@ -25,6 +25,13 @@ export type Scene = {
   transition: "zoom" | "whip-left" | "whip-right" | "flash" | "cut";
 };
 
+export type Flash = {
+  start: number; // seconds
+  end: number; // seconds
+  bg: "black" | "white";
+  words: Word[]; // spoken one at a time, big, on the plain screen
+};
+
 export type ShortProps = {
   channel: string;
   accent?: string; // channel colour (default yellow)
@@ -35,4 +42,6 @@ export type ShortProps = {
   duration: number; // seconds
   scenes: Scene[];
   words: Word[];
+  flashes?: Flash[]; // word flashes on black/white (style of the reference reel)
+  emphasis?: string[]; // key words (lowercase, letters/digits only) coloured in the captions
 };
