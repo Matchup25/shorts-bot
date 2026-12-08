@@ -12,7 +12,7 @@
         "view": 47,
         "like": 2,
         "comment": 0,
-        "age_days": 15.78
+        "age_days": 16.04
       },
       "1d": {
         "view": 79,
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 15.62
+        "age_days": 15.87
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 15.12
+        "age_days": 15.37
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 14.87
+        "age_days": 15.12
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 14.62
+        "age_days": 14.87
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 14.12
+        "age_days": 14.37
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 192,
         "like": 1,
         "comment": 1,
-        "age_days": 13.87
+        "age_days": 14.12
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 13.62
+        "age_days": 13.87
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 142,
         "like": 1,
         "comment": 1,
-        "age_days": 13.12
+        "age_days": 13.37
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 138,
         "like": 0,
         "comment": 1,
-        "age_days": 12.87
+        "age_days": 13.12
       },
       "1d": {
         "view": 115,
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 12.62
+        "age_days": 12.87
       },
       "1d": {
         "view": 39,
@@ -901,7 +901,7 @@
         "view": 953,
         "like": 8,
         "comment": 2,
-        "age_days": 12.12
+        "age_days": 12.37
       },
       "1d": {
         "view": 921,
@@ -993,7 +993,7 @@
         "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 11.87
+        "age_days": 12.12
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 11.62
+        "age_days": 11.87
       },
       "1d": {
         "view": 83,
@@ -1170,7 +1170,7 @@
         "view": 326,
         "like": 0,
         "comment": 5,
-        "age_days": 11.12
+        "age_days": 11.37
       },
       "1d": {
         "view": 228,
@@ -1268,7 +1268,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 10.87
+        "age_days": 11.12
       },
       "1d": {
         "view": 1,
@@ -1359,10 +1359,10 @@
     "music": "Deeper",
     "stats": {
       "latest": {
-        "view": 69,
+        "view": 70,
         "like": 1,
         "comment": 1,
-        "age_days": 10.62
+        "age_days": 10.87
       },
       "1d": {
         "view": 48,
@@ -1453,7 +1453,7 @@
         "view": 748,
         "like": 1,
         "comment": 1,
-        "age_days": 10.12
+        "age_days": 10.37
       },
       "1d": {
         "view": 637,
@@ -1551,7 +1551,7 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 9.87
+        "age_days": 10.12
       },
       "1d": {
         "view": 35,
@@ -1640,7 +1640,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 9.62
+        "age_days": 9.87
       },
       "1d": {
         "view": 68,
@@ -1730,7 +1730,7 @@
         "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 9.12
+        "age_days": 9.37
       },
       "1d": {
         "view": 81,
@@ -1824,7 +1824,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 8.87
+        "age_days": 9.12
       },
       "2d": {
         "view": 49,
@@ -1913,7 +1913,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 8.62
+        "age_days": 8.87
       },
       "2d": {
         "view": 96,
@@ -1982,7 +1982,7 @@
         "view": 81,
         "like": 0,
         "comment": 1,
-        "age_days": 8.12
+        "age_days": 8.37
       },
       "2d": {
         "view": 62,
@@ -2075,7 +2075,7 @@
         "view": 241,
         "like": 2,
         "comment": 3,
-        "age_days": 7.87
+        "age_days": 8.12
       },
       "1d": {
         "view": 207,
@@ -2174,7 +2174,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 5.99
+        "age_days": 6.24
       },
       "1d": {
         "view": 32,
@@ -2259,7 +2259,7 @@
         "view": 51,
         "like": 1,
         "comment": 1,
-        "age_days": 5.74
+        "age_days": 6.0
       },
       "1d": {
         "view": 47,
@@ -2344,7 +2344,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 5.62
+        "age_days": 5.87
       },
       "1d": {
         "view": 116,
@@ -2434,7 +2434,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.37
       },
       "1d": {
         "view": 33,
@@ -2522,10 +2522,10 @@
     "music": "Crossroads",
     "stats": {
       "latest": {
-        "view": 23,
+        "view": 24,
         "like": 1,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.12
       },
       "1d": {
         "view": 16,
@@ -2618,7 +2618,7 @@
         "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 4.62
+        "age_days": 4.87
       },
       "1d": {
         "view": 12,
@@ -2707,7 +2707,7 @@
         "view": 174,
         "like": 1,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.37
       },
       "1d": {
         "view": 85,
@@ -2801,7 +2801,7 @@
         "view": 55,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.12
       },
       "1d": {
         "view": 44,
@@ -2886,7 +2886,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 3.62
+        "age_days": 3.87
       },
       "1d": {
         "view": 66,
@@ -2975,7 +2975,7 @@
         "view": 217,
         "like": 0,
         "comment": 1,
-        "age_days": 3.12
+        "age_days": 3.37
       },
       "1d": {
         "view": 192,
@@ -3069,7 +3069,7 @@
         "view": 112,
         "like": 0,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.12
       },
       "1d": {
         "view": 93,
@@ -3162,7 +3162,7 @@
         "view": 21,
         "like": 0,
         "comment": 1,
-        "age_days": 2.62
+        "age_days": 2.87
       },
       "1d": {
         "view": 14,
@@ -3252,10 +3252,10 @@
     "music": "Daybreak",
     "stats": {
       "latest": {
-        "view": 50,
+        "view": 51,
         "like": 0,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 2.37
       },
       "1d": {
         "view": 43,
@@ -3346,15 +3346,20 @@
     "music": "Defiance",
     "stats": {
       "latest": {
-        "view": 800,
-        "like": 23,
-        "comment": 6,
-        "age_days": 1.87
+        "view": 936,
+        "like": 26,
+        "comment": 7,
+        "age_days": 2.12
       },
       "1d": {
         "view": 543,
         "like": 13,
         "comment": 6
+      },
+      "2d": {
+        "view": 936,
+        "like": 26,
+        "comment": 7
       }
     }
   },
@@ -3429,7 +3434,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 1.62
+        "age_days": 1.87
       },
       "1d": {
         "view": 17,
@@ -3509,10 +3514,10 @@
     "music": "Defiance",
     "stats": {
       "latest": {
-        "view": 67,
+        "view": 70,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.37
       },
       "1d": {
         "view": 67,
@@ -3592,10 +3597,15 @@
     "music": "Familiar Roads",
     "stats": {
       "latest": {
-        "view": 27,
+        "view": 37,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.12
+      },
+      "1d": {
+        "view": 37,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -3671,10 +3681,10 @@
     "music": "Daybreak",
     "stats": {
       "latest": {
-        "view": 42,
+        "view": 49,
         "like": 1,
         "comment": 1,
-        "age_days": 0.62
+        "age_days": 0.87
       }
     }
   },
@@ -3747,10 +3757,10 @@
     "music": "Familiar Roads",
     "stats": {
       "latest": {
-        "view": 0,
+        "view": 12,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.37
       }
     }
   },
@@ -3824,6 +3834,77 @@
     },
     "hook_score": 56.8,
     "voice": "bf_emma",
-    "music": "Crossroads"
+    "music": "Crossroads",
+    "stats": {
+      "latest": {
+        "view": 1,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.12
+      }
+    }
+  },
+  {
+    "date": "2026-12-08T14:59",
+    "title": "OpenAI's 177-Page Math Paper",
+    "links": [
+      "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"
+    ],
+    "video_id": "tb_0tn5S3XE",
+    "publish_at": "2026-12-08T18:00:00Z",
+    "slot": "2026-12-08T18:00:00Z",
+    "category": "science",
+    "hook": "A massive 177-page paper by OpenAI claims a major mathematical breakthrough.",
+    "words": 53,
+    "seconds": 24.2,
+    "demand": {
+      "query": "openai poincare conjecture math",
+      "videos": 10,
+      "views": 51741,
+      "top": 28224
+    },
+    "editor_rank": 4,
+    "contest": {
+      "titles": [
+        [
+          23.5,
+          "OpenAI's 177-Page Math Paper"
+        ],
+        [
+          23.5,
+          "OpenAI Takes On 1904 Math"
+        ],
+        [
+          23.5,
+          "OpenAI Claims Math Breakthrough"
+        ],
+        [
+          16.0,
+          "openai poincare conjecture math"
+        ]
+      ],
+      "hooks": [
+        [
+          27.85,
+          "A massive 177-page paper by OpenAI claims a major mathematical breakthrough."
+        ],
+        [
+          27.35,
+          "OpenAI published a 177-page paper claiming a century-old math question is false."
+        ],
+        [
+          26.2,
+          "OpenAI published a massive 177-page paper claiming a major mathematical breakthrough."
+        ],
+        [
+          25.2,
+          "Unverified math claims inside a new 177-page paper just dropped by OpenAI."
+        ]
+      ]
+    },
+    "hook_score": 46.2,
+    "voice": "am_fenrir",
+    "music": "Crossroads",
+    "style": "reel-v1"
   }
 ]
