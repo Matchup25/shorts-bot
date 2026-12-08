@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 11.03
+    "age_days": 11.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 10.03
+    "age_days": 10.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 9,
     "like": 0,
     "comment": 1,
-    "age_days": 9.03
+    "age_days": 9.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 8.16
+    "age_days": 8.28
    },
    "1d": {
     "view": 46,
@@ -219,10 +219,10 @@
   "facts": "In 1868, New Zealand adopted a standard time 11 hours and 30 minutes ahead of GMT. While most global regions use whole hourly offsets from Coordinated Universal Time, others deviate by half or quarter hours. On November 2, 1868, New Zealand adopted a standard time based on longitude 172 degrees 30 minutes east, giving an 11 hour 30 minute offset. By 1929, the majority of countries adopted hourly zones, though countries like India and Myanmar kept a 30 minute offset. Nepal was the last country to adopt a standard offset, shifting slightly to UTC plus 05:45 in 1986. Also, parts of Western Australia and South Australia use UTC plus 08:45, a practice dating back to at least 1935. These regional variations developed because areas kept local offsets instead of strict hourly zones, explaining why some time zones change by 30 or 45 minutes.",
   "stats": {
    "latest": {
-    "view": 40,
+    "view": 41,
     "like": 1,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 7.87
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 7.62
+    "age_days": 7.74
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 7.37
+    "age_days": 7.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 6.99
    },
    "1d": {
     "view": 37,
@@ -433,7 +433,7 @@
     "view": 111,
     "like": 1,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.87
    },
    "1d": {
     "view": 98,
@@ -483,7 +483,7 @@
     "view": 72,
     "like": 1,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.99
    },
    "1d": {
     "view": 70,
@@ -533,7 +533,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 5.87
    },
    "1d": {
     "view": 40,
@@ -583,7 +583,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.99
    },
    "1d": {
     "view": 86,
@@ -633,7 +633,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.87
    },
    "1d": {
     "view": 12,
@@ -682,7 +682,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 3.99
    },
    "1d": {
     "view": 182,
@@ -732,7 +732,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.87
    },
    "1d": {
     "view": 2,
@@ -782,7 +782,7 @@
     "view": 101,
     "like": 1,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.99
    },
    "1d": {
     "view": 98,
@@ -832,7 +832,7 @@
     "view": 48,
     "like": 0,
     "comment": 1,
-    "age_days": 2.75
+    "age_days": 2.87
    },
    "1d": {
     "view": 50,
@@ -879,10 +879,10 @@
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname.",
   "stats": {
    "latest": {
-    "view": 298,
+    "view": 306,
     "like": 3,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.99
    },
    "1d": {
     "view": 298,
@@ -924,10 +924,10 @@
   "facts": "A football team scored one hundred forty-nine own goals as a protest. On October thirty-first, two thousand two, in Madagascar, Stade Olympique de l'Emyrne faced AS Adema. The club intentionally lost as a self-orchestrated protest over unfavourable refereeing decisions. A previous controversial penalty in a match against DSA had cost them the national championship. Players took turns kicking the ball into their own net while the opposition watched bemusedly. So, the federation suspended their coach for three years, leading back to the question.",
   "stats": {
    "latest": {
-    "view": 93,
+    "view": 100,
     "like": 1,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.87
    },
    "1d": {
     "view": 93,
@@ -968,10 +968,10 @@
   "facts": "Twelve black pentagons and twenty white panels created the world's iconic football. In 1970, FIFA introduced the Adidas Telstar for the World Cup in Mexico. Because colour television was rare worldwide, the contrasting pattern aided visibility on screens. Named after the 1962 Telstar satellite, only twenty official balls were provided for Mexico. That contrast created a global standard, cementing the iconic shape of twelve black pentagons.",
   "stats": {
    "latest": {
-    "view": 41,
+    "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.99
    }
   }
  },
@@ -1005,7 +1005,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.87
    }
   }
  },
@@ -1035,5 +1035,32 @@
   "style": "reel-v1",
   "answer": "1902",
   "facts": "Unlike most clubs, Real Madrid is owned entirely by its members. Yet in 2024, it reached six point six billion dollars in value. Here is why. Founded in 1902, the founders wanted a mass sport accessible to everyone. So they set membership fees at just two pesetas a month. That legacy of fan ownership stayed through every single trophy."
+ },
+ {
+  "date": "2026-12-08T23:53",
+  "topic": "Why Do Football Pitches Have Light and Dark Stripes? 🌱⚽",
+  "title": "The Secret Behind Football Pitch Stripes",
+  "video_id": "FSUeeTUJyqw",
+  "publish_at": "2026-12-09T03:00:00Z",
+  "slot": "2026-12-09T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pitch_(sports_field)"
+  ],
+  "hook": "Light reflects differently off bent grass blades on football pitches.",
+  "hook_score": 28.6,
+  "voice": "bf_emma",
+  "seconds": 19.1,
+  "demand": 2018441,
+  "music": "Daybreak",
+  "theme": "stadiums",
+  "category": "explained",
+  "length": "short",
+  "words": 58,
+  "seasonal": false,
+  "question": "Guess: what material is most commonly used for the surface of a pitch? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "Sod",
+  "facts": "Light reflects differently off bent grass blades on football pitches. Yet the grass is entirely uniform. Here is why it looks striped. The surface is composed of sod. Mowers bend the grass blades in opposite directions. Why does that matter? Because light reflects differently off bent blades. And that creates the classic pattern seen on regulation spaces today."
  }
 ]
