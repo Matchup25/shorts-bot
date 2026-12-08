@@ -240,7 +240,8 @@ Facts you may use (nothing else):
 {claims}
 
 1. Write 5 NEW title candidates (max 50 characters, 0-1 emoji, include the search keyword when natural).
-2. Write 3 NEW hook candidates (max 14 words, the most surprising fact or number first).
+2. Write 3 NEW hook candidates (max 14 words, the most surprising fact or number first). The strongest hooks hold
+   a contrast or stakes the viewer feels at once (huge vs tiny, expected vs real, "you" affected), in plain words.
 TRUTH COMES FIRST: keep exactly who did what and how certain it is. Never turn "helped" into "solved", "may" into
 "will", "claims" into "proved", an attempt or a partial result into a success, or a related problem into a famous one
 (e.g. progress on a question linked to the Riemann hypothesis is NOT "solved the Riemann hypothesis").
@@ -297,7 +298,8 @@ Use ONLY facts stated in the sources below. Never invent numbers, quotes, names 
 cautious version. Neutral tone, no opinions on politics. Write in English, simple words, short punchy sentences.
 {fix}{self._playbook()}
 RULES
-- 5 or 6 scenes. Total narration 75-95 words (about 30 seconds): short Shorts are watched to the end.
+- 5 scenes. Total narration 52-65 words (about 20 seconds): on our channel Shorts under 22 seconds are watched
+  to 71% on average and get the most views; 35+ seconds only 37%.
 - Scene 1 is the hook and must make people stop scrolling in under 2 seconds: start with the most surprising
   fact or number of the story itself (the payoff first, not a setup), max 14 words, true to the story. If the
   facts hold a striking contrast (huge vs tiny, expected vs real), put it in the hook.
