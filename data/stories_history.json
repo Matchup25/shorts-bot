@@ -772,5 +772,14 @@
   "link": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
   "headline": "Ancient gladiator training grounds near the Colosseum have opened",
   "media_id": "18133774703511450"
+ },
+ {
+  "slot": "2026-12-08T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-08T23:47+00:00",
+  "title": "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
+  "link": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
+  "headline": "Architect Warned Westminster Needed Urgent Revamp Back In 1828",
+  "media_id": "18106062743401353"
  }
 ]
