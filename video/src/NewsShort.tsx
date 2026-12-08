@@ -7,6 +7,7 @@ import { Headline } from "./components/Headline";
 import { MapScene, PlaceLabel } from "./components/MapScene";
 import { SceneMedia } from "./components/SceneMedia";
 import { Stat } from "./components/Stat";
+import { WordFlash } from "./components/WordFlash";
 import "./fonts";
 import { AccentContext, YELLOW } from "./theme";
 import type { ShortProps } from "./types";
@@ -14,7 +15,19 @@ import type { ShortProps } from "./types";
 const OVERLAP = 10; // frames the next scene overlaps the previous one (its entrance)
 const SHOT = 2.2; // seconds per shot: a new picture (or a punch-in on the same one) about every 2 seconds
 
-export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audio, scenes, words, accent, look }) => {
+export const NewsShort: React.FC<ShortProps> = ({
+  channel,
+  category,
+  label,
+  audio,
+  scenes,
+  words,
+  accent,
+  look,
+  flashes = [],
+  emphasis = [],
+}) => {
+  const keys = React.useMemo(() => new Set(emphasis), [emphasis]);
   const { fps, durationInFrames } = useVideoConfig();
   const starts = scenes.map((s, i) => (i === 0 ? 0 : Math.round(s.start * fps) - 4));
   const orbit = look === "3d";
@@ -88,7 +101,7 @@ export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audi
       })}
 
       <Brand channel={channel} category={category} label={label} />
-      <Captions words={words} />
+      <Captions words={words} mode="keywords" emphasis={keys} hideDuring={flashes} />
 
       {scenes.slice(1).map((scene, i) =>
         scene.transition === "flash" ? (
@@ -97,6 +110,15 @@ export const NewsShort: React.FC<ShortProps> = ({ channel, category, label, audi
           </Sequence>
         ) : null,
       )}
+
+      {flashes.map((f, i) => {
+        const from = Math.round(f.start * fps);
+        return (
+          <Sequence key={`w${i}`} from={from} durationInFrames={Math.max(1, Math.round(f.end * fps) - from)} name={`Word flash ${i + 1}`}>
+            <WordFlash flash={f} emphasis={keys} />
+          </Sequence>
+        );
+      })}
 
       <Grain />
       <Progress />

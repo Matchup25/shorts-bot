@@ -9,6 +9,25 @@ from .util import env, log
 
 CATEGORIES = ["science", "space", "tech", "world", "business", "health", "nature", "weird", "culture", "education", "explained"]
 
+# Storytelling rhythm modelled on a viral faceless reel the channel owner chose as the reference (Dec 2026):
+# hook -> twist on a black screen -> promise -> one fact per short sentence -> re-hook -> payoff that loops.
+STORY_STYLE = """STYLE (the rhythm of the best viral faceless reels; follow it in every scene)
+- Sound like a sharp storyteller talking to ONE friend, not a news anchor: plain spoken English, sentences of
+  5-12 words, one idea per sentence, active verbs, no jargon, no filler, no greeting, no slow intro.
+- Scene 2 OPENS with a short TWIST that flips the hook (max 8 words, starting with "Yet", "But" or "And still"),
+  then a short promise line such as "Here's why." or "Here's what really happened." The twist must be TRUE and
+  supported by the facts; if the facts give no real contrast, use a neutral open loop instead, e.g. "But that's
+  only half the story." Copy the twist sentence word for word into scene 2's "punch".
+- In the middle, once: a question the viewer is thinking, answered at once ("Why does that matter? Because ...").
+  Once: a line that re-opens the loop just before the best fact ("But the real twist comes next.", "And that's
+  not even the strangest part."). Speak to the viewer as "you" where it fits ("Imagine...", "You'd think...").
+- "punch" (2 or 3 scenes, never scene 1, "" for the others): an exact phrase of 2-7 words copied from that
+  scene's narration, its hardest-hitting words (the twist, a number, a verdict). It flashes one word at a time
+  on a plain black or white screen, so it must hit hard on its own.
+- "emphasis": 3-8 single key words copied from the narration (numbers, names, the strongest nouns and verbs);
+  they are coloured in the captions.
+"""
+
 
 class Brain:
     def __init__(self, cfg: dict):
@@ -278,10 +297,12 @@ Use ONLY facts stated in the sources below. Never invent numbers, quotes, names 
 cautious version. Neutral tone, no opinions on politics. Write in English, simple words, short punchy sentences.
 {fix}{self._playbook()}
 RULES
-- 4 or 5 scenes. Total narration 75-95 words (about 30 seconds): short Shorts are watched to the end.
+- 5 or 6 scenes. Total narration 75-95 words (about 30 seconds): short Shorts are watched to the end.
 - Scene 1 is the hook and must make people stop scrolling in under 2 seconds: start with the most surprising
-  fact or number of the story itself (the payoff first, not a setup), max 14 words, true to the story.
-- Every following sentence adds a new fact. No filler, no greeting, no "in today's video".
+  fact or number of the story itself (the payoff first, not a setup), max 14 words, true to the story. If the
+  facts hold a striking contrast (huge vs tiny, expected vs real), put it in the hook.
+- Apart from the twist and the promise line, every sentence adds a new fact. No "in today's video".
+{STORY_STYLE}
 - The last sentence must lead naturally back to the first one, so the Short loops seamlessly when it restarts.
   Do NOT end with "follow", "subscribe" or any call to action.
 - "headline": 2 to 5 words shown big on screen (uppercase-friendly), different from the narration.
@@ -313,8 +334,8 @@ SOURCES
 {source_block}
 
 Return JSON:
-{{"title": "...", "category": "...", "scenes": [{{"narration": "...", "headline": "...", "visual": {{...}}}}],
- "description": "...", "search_keywords": ["..."], "question": "...", "claims": ["..."]}}"""
+{{"title": "...", "category": "...", "scenes": [{{"narration": "...", "headline": "...", "punch": "...", "visual": {{...}}}}],
+ "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "claims": ["..."]}}"""
         script = self.ask(prompt, temperature=0.8)
         return _normalise_script(script)
 
@@ -610,12 +631,13 @@ Use ONLY facts stated in the sources below; never invent numbers, dates or names
 Be strictly neutral: if a territory or name is disputed, say who claims what, without taking sides or judging.
 {fix}{self._playbook()}
 RULES
-- {"6 or 7" if words[1] > 110 else "5 or 6" if words[1] > 80 else "4 or 5"} scenes. Total narration {words[0]}-{words[1]} words (about {round(words[1] / 2.3 / 5) * 5} seconds,
+- {"6 or 7" if words[1] > 110 else "5 or 6"} scenes. Total narration {words[0]}-{words[1]} words (about {round(words[1] / 2.3 / 5) * 5} seconds,
   not more). Simple words, short sentences, fast rhythm: every sentence must add a new fact.
 - Scene 1 is the hook (max 14 words): the surprising fact or a question viewers want answered. Never start
   with a date. No later scene may repeat the hook or another scene. Scene 1's visual is never a map: it is the
   most spectacular, eye-catching real view of the subject (its "subject" and "footage" must find a striking shot).
 - Then explain step by step WHY (cause -> consequence), with concrete dates, numbers or names from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops).
+{STORY_STYLE}
 - "headline" for each scene: 2-4 words in capitals-friendly style (e.g. "A 1945 DECISION", "CUT OFF BY LAND").
   Scene 1's headline is on screen from the very first frame: make it the intriguing question or claim in 2-5
   words (e.g. "ONE TIME ZONE?", "A HOUSE IN 2 COUNTRIES").
@@ -648,8 +670,8 @@ SOURCES
 {source_block}
 
 Return JSON:
-{{"title": "...", "category": "explained", "scenes": [{{"narration": "...", "headline": "...", "visual": {{...}}}}],
- "description": "...", "search_keywords": ["..."], "question": "...", "answer": "...", "claims": ["..."]}}"""
+{{"title": "...", "category": "explained", "scenes": [{{"narration": "...", "headline": "...", "punch": "...", "visual": {{...}}}}],
+ "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "answer": "...", "claims": ["..."]}}"""
         raw = self.ask(prompt, temperature=0.7)
         for sc in raw.get("scenes", []) if isinstance(raw, dict) else []:
             vis = sc.get("visual") if isinstance(sc, dict) else None
@@ -738,7 +760,9 @@ def _normalise_script(script: dict) -> dict:
             visual["kind"] = "media"
         for key in ("footage", "footage2", "ai_prompt", "ai_prompt2", "nasa", "subject"):
             visual[key] = str(visual.get(key) or "").strip()
-        scenes.append({"narration": narration, "headline": str(sc.get("headline", "")).strip()[:40], "visual": visual})
+        punch = str(sc.get("punch") or "").strip().strip('"')
+        scenes.append({"narration": narration, "headline": str(sc.get("headline", "")).strip()[:40], "visual": visual,
+                       "punch": punch if 2 <= len(punch.split()) <= 8 else ""})
     if len(scenes) < 3:
         raise ValueError("script has too few scenes")
     category = str(script.get("category", "world")).lower()
@@ -751,4 +775,5 @@ def _normalise_script(script: dict) -> dict:
         "question": str(script.get("question", "")).strip()[:140],
         "answer": str(script.get("answer") or "").strip()[:120],
         "claims": script.get("claims", []),
+        "emphasis": [str(w).strip() for w in (script.get("emphasis") or []) if str(w).strip()][:8],
     }

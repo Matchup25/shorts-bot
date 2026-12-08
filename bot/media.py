@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from .util import log
 
 UA = {"User-Agent": "ShortsNewsBot/1.0 (https://github.com/Matchup25/shorts-bot)"}
-AI_STYLE = (", cinematic photograph, dramatic natural lighting, rich colours, shallow depth of field, "
+AI_STYLE = (", cinematic photograph, dramatic warm golden lighting, rich saturated colours, shallow depth of field, "
             "vertical 9:16 composition, highly detailed, no text, no letters, no watermark, no logos")
 # explainer channel (RerumFabrica): stylised 3D "How It's Made" look
 EXPLAINER_STYLE = (", stylised 3D animation still like a high-end 'How It's Made' explainer, Pixar-quality render, "

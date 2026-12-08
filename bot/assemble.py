@@ -117,6 +117,32 @@ def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | 
     return len(mix) / SR
 
 
+def _norm(word: str) -> str:
+    return "".join(ch for ch in word.lower() if ch.isalnum())
+
+
+def _flashes(script: dict, words: list) -> list:
+    """Word flashes (style of the reference reel): a scene's "punch" phrase is shown one word at a time, big, on a
+    plain black or white screen while it is spoken. At most one per scene, never in the first 1.5 seconds."""
+    out = []
+    for sc, scene_words in zip(script["scenes"], words):
+        punch = [_norm(w) for w in str(sc.get("punch") or "").split() if _norm(w)]
+        if len(punch) < 2 or len(out) >= 4:
+            continue
+        spoken = [_norm(w["word"]) for w in scene_words]
+        for k in range(len(spoken) - len(punch) + 1):
+            if spoken[k:k + len(punch)] == punch:
+                seq = scene_words[k:k + len(punch)]
+                start, end = seq[0]["start"] - 0.04, seq[-1]["end"] + 0.12
+                if start >= 1.5 and 0.5 <= end - start <= 2.8:
+                    out.append({"start": round(start, 3), "end": round(end, 3),
+                                "bg": "black" if len(out) % 2 == 0 else "white",
+                                "words": [{"text": w["word"], "start": round(w["start"], 3), "end": round(w["end"], 3)}
+                                          for w in seq]})
+                break
+    return out
+
+
 def build_props(script: dict, timings: list, words: list, media: list, channel: str, audio_rel: str,
                 duration: float) -> dict:
     rnd = random.Random(script["title"])
@@ -164,6 +190,13 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
     }
     if script.get("label"):   # e.g. the weekly rubric, "FOOTBALL WEEK"
         props["label"] = script["label"]
+    flashes = _flashes(script, words)
+    if flashes:
+        props["flashes"] = flashes
+        log(f"  word flashes: {len(flashes)} (" + " | ".join(" ".join(w['text'] for w in f['words']) for f in flashes) + ")")
+    emphasis = sorted({_norm(w) for e in script.get("emphasis", []) for w in str(e).split() if len(_norm(w)) > 2})
+    if emphasis:
+        props["emphasis"] = emphasis
     return props
 
 

@@ -27,14 +27,22 @@ const buildChunks = (words: Word[], maxWords: number, maxChars: number): Chunk[]
   }));
 };
 
-/** Big social-style captions: 1-3 words, the spoken word turns yellow and pops. */
+const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+
+/** Big social-style captions: 1-3 words.
+ * "karaoke" (default): the spoken word turns yellow and pops.
+ * "keywords" (style of the reference reel): key words and numbers are always in the accent colour, the others
+ * white; the spoken word pops. Hidden while a word flash fills the screen. */
 export const Captions: React.FC<{
   words: Word[];
   top?: number;
   scale?: number;
   maxWords?: number;
   maxChars?: number;
-}> = ({ words, top = 1130, scale = 1, maxWords = 3, maxChars = 17 }) => {
+  mode?: "karaoke" | "keywords";
+  emphasis?: Set<string>;
+  hideDuring?: { start: number; end: number }[];
+}> = ({ words, top = 1130, scale = 1, maxWords = 3, maxChars = 17, mode = "karaoke", emphasis, hideDuring = [] }) => {
   const frame = useCurrentFrame();
   const YELLOW = useAccent();
   const { fps } = useVideoConfig();
@@ -42,6 +50,7 @@ export const Captions: React.FC<{
   const chunks = useMemo(() => buildChunks(words, maxWords, maxChars), [words, maxWords, maxChars]);
   const chunk = chunks.find((c) => t >= c.start && t < c.end);
   if (!chunk) return null;
+  if (hideDuring.some((h) => t >= h.start && t < h.end)) return null;
 
   const local = (t - chunk.start) * fps;
   const pop = spring({ frame: local, fps, config: { damping: 11, stiffness: 260, mass: 0.6 } });
@@ -78,7 +87,14 @@ export const Captions: React.FC<{
               fontSize: size,
               lineHeight: 1.12,
               textTransform: "uppercase",
-              color: active ? YELLOW : "white",
+              color:
+                mode === "keywords"
+                  ? /\d/.test(w.text) || emphasis?.has(norm(w.text))
+                    ? YELLOW
+                    : "white"
+                  : active
+                    ? YELLOW
+                    : "white",
               WebkitTextStroke: `${Math.round(size / 9)}px black`,
               paintOrder: "stroke fill",
               textShadow: "0 10px 30px rgba(0,0,0,0.7)",
