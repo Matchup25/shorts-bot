@@ -128,7 +128,7 @@ def prepare(count: int, test: bool) -> None:
     outro = (f"That was the week in {n} stories. Subscribe for a new short every day, "
              "and we'll see you next Sunday.")
     narration = [{"narration": intro}] + [sc for seg in show for sc in seg["scenes"]] + [{"narration": outro}]
-    audio, timings, words = voice.narrate(narration, cfg["voice"], cfg["voice_speed"])
+    audio, timings, words = voice.narrate(narration, cfg["voice"], cfg["voice_speed"], gap=0.16, tail=0.7)   # the weekly show keeps its calmer pace
 
     render.reset_run_dir()
     used: set = set()

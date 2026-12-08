@@ -6,7 +6,8 @@ import numpy as np
 from .util import MODELS, log
 
 SR = 24000
-GAP = 0.16  # seconds of silence between scenes
+GAP = 0.1  # seconds of silence between scenes (tight, steady cadence)
+TAIL = 0.35  # silence after the last sentence: short, so the Short loops straight back into the hook
 
 
 def _speech_bounds(samples: np.ndarray, threshold: float = 0.012) -> tuple:
@@ -43,7 +44,7 @@ def _word_times(text: str, start: float, end: float) -> list:
     return out
 
 
-def narrate(scenes: list, voice: str, speed: float) -> tuple:
+def narrate(scenes: list, voice: str, speed: float, gap: float = GAP, tail: float = TAIL) -> tuple:
     """Return (audio samples, scene timings, word timings)."""
     from kokoro_onnx import Kokoro
     kokoro = Kokoro(str(MODELS / "kokoro-v1.0.onnx"), str(MODELS / "voices-v1.0.bin"))
@@ -60,9 +61,9 @@ def narrate(scenes: list, voice: str, speed: float) -> tuple:
         timings.append({"start": cursor, "end": cursor + dur})
         words.append(_word_times(scene["narration"], cursor + 0.03, cursor + dur - 0.05))
         pieces.append(clip)
-        gap = GAP if i < len(scenes) - 1 else 0.7
-        pieces.append(np.zeros(int(SR * gap), dtype=np.float32))
-        cursor += dur + gap
+        pause = gap if i < len(scenes) - 1 else tail
+        pieces.append(np.zeros(int(SR * pause), dtype=np.float32))
+        cursor += dur + pause
         log(f"  scene {i+1}: {dur:.1f}s of speech")
     audio = np.concatenate(pieces)
     peak = float(np.max(np.abs(audio))) or 1.0

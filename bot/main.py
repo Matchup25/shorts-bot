@@ -9,6 +9,8 @@ from . import assemble, instagram, learn, media, news, render, slots, voice, you
 from .brain import Brain
 from .util import OUTPUT, load_config, load_history, log, save_history, DATA
 
+STYLE_TAG = "reel-v1"   # 8 Dec 2026: storytelling rhythm, word flashes, keyword captions (compare views before/after)
+
 
 def summary(md: str) -> None:
     """Write a short report that appears on the GitHub run page."""
@@ -208,6 +210,7 @@ def main() -> None:
                 "hook_score": hook_check["score"],
                 "voice": voice_name,
                 "music": (assemble.LAST_MUSIC or {}).get("title"),
+                "style": STYLE_TAG,
             })
             save_history(history)
             # The same video goes to Instagram as a Reel (a separate step, only if Instagram is set up).

@@ -1,6 +1,6 @@
 import { Audio } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Sequence, staticFile, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Brand, Credit, Flash, Grain, Progress, Shade } from "./components/Chrome";
 import { Captions } from "./components/Captions";
 import { Headline } from "./components/Headline";
@@ -9,11 +9,13 @@ import { SceneMedia } from "./components/SceneMedia";
 import { Stat } from "./components/Stat";
 import { WordFlash } from "./components/WordFlash";
 import "./fonts";
-import { AccentContext, YELLOW } from "./theme";
+import { AccentContext, clamp, YELLOW } from "./theme";
 import type { ShortProps } from "./types";
 
 const OVERLAP = 10; // frames the next scene overlaps the previous one (its entrance)
-const SHOT = 2.2; // seconds per shot: a new picture (or a punch-in on the same one) about every 2 seconds
+const SHOT = 1.8; // seconds per shot: a new picture (or a punch-in on the same one) about every 2 seconds
+const MAX_SHOTS = 4;
+const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 export const NewsShort: React.FC<ShortProps> = ({
   channel,
@@ -27,14 +29,29 @@ export const NewsShort: React.FC<ShortProps> = ({
   flashes = [],
   emphasis = [],
 }) => {
-  const keys = React.useMemo(() => new Set(emphasis), [emphasis]);
   const { fps, durationInFrames } = useVideoConfig();
+  const keys = React.useMemo(() => new Set(emphasis), [emphasis]);
+  // "beat": the picture punches in a little on every key word and number (the reference reel hits these moments
+  // with bass impacts; we keep it silent and do it with the camera)
+  const hits = React.useMemo(
+    () =>
+      words
+        .filter((w) => /\d/.test(w.text) || keys.has(norm(w.text)))
+        .filter((w) => !flashes.some((f) => w.start >= f.start && w.start < f.end))
+        .map((w) => w.start),
+    [words, keys, flashes],
+  );
+  const frame = useCurrentFrame();
+  const t = frame / fps;
+  const lastHit = hits.filter((h) => h <= t).pop();
+  const beat = lastHit === undefined ? 0 : interpolate(t - lastHit, [0, 0.07, 0.45], [0, 1, 0], clamp);
   const starts = scenes.map((s, i) => (i === 0 ? 0 : Math.round(s.start * fps) - 4));
   const orbit = look === "3d";
 
   return (
     <AccentContext.Provider value={accent ?? YELLOW}>
     <AbsoluteFill style={{ backgroundColor: "black" }}>
+      <AbsoluteFill style={{ scale: 1 + 0.045 * beat }}>
       {scenes.map((scene, i) => {
         const from = starts[i];
         const next = i + 1 < scenes.length ? starts[i + 1] : durationInFrames;
@@ -50,7 +67,7 @@ export const NewsShort: React.FC<ShortProps> = ({
           );
         }
         const span = next - from;
-        const shots = Math.min(3, Math.max(1, Math.round(span / (SHOT * fps))));
+        const shots = Math.min(MAX_SHOTS, Math.max(1, Math.round(span / (SHOT * fps))));
         if (shots === 1) {
           return (
             <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`Scene ${i + 1}`}>
@@ -67,7 +84,7 @@ export const NewsShort: React.FC<ShortProps> = ({
               const media = pool[k % pool.length];
               const reused = k >= pool.length;
               return (
-                <Sequence key={`m${i}-${k}`} from={from + a} durationInFrames={Math.max(1, b - a)} name={`Scene ${i + 1}${"abc"[k]}`}>
+                <Sequence key={`m${i}-${k}`} from={from + a} durationInFrames={Math.max(1, b - a)} name={`Scene ${i + 1}${"abcd"[k]}`}>
                   <SceneMedia
                     scene={k === 0 ? scene : { media, transition: "cut" }}
                     index={i}
@@ -83,6 +100,7 @@ export const NewsShort: React.FC<ShortProps> = ({
           </React.Fragment>
         );
       })}
+      </AbsoluteFill>
 
       <Shade />
 
