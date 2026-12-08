@@ -123,23 +123,69 @@ def _norm(word: str) -> str:
 
 def _flashes(script: dict, words: list) -> list:
     """Word flashes (style of the reference reel): a scene's "punch" phrase is shown one word at a time, big, on a
-    plain black or white screen while it is spoken. At most one per scene, never in the first 1.5 seconds."""
-    out = []
-    for sc, scene_words in zip(script["scenes"], words):
-        punch = [_norm(w) for w in str(sc.get("punch") or "").split() if _norm(w)]
-        if len(punch) < 2 or len(out) >= 4:
-            continue
+    plain black or white screen while it is spoken. At most one per scene, never in the first 1.5 seconds.
+    If the writer gave no usable "punch", short hard-hitting sentences (the twist, "Here's why.") are used instead."""
+
+    def make(seq):
+        start, end = seq[0]["start"] - 0.04, seq[-1]["end"] + 0.12
+        if start < 1.5 or not 0.5 <= end - start <= 2.8:
+            return None
+        return {"start": round(start, 3), "end": round(end, 3),
+                "words": [{"text": w["word"], "start": round(w["start"], 3), "end": round(w["end"], 3)} for w in seq]}
+
+    def find(punch, scene_words):
         spoken = [_norm(w["word"]) for w in scene_words]
-        for k in range(len(spoken) - len(punch) + 1):
-            if spoken[k:k + len(punch)] == punch:
-                seq = scene_words[k:k + len(punch)]
-                start, end = seq[0]["start"] - 0.04, seq[-1]["end"] + 0.12
-                if start >= 1.5 and 0.5 <= end - start <= 2.8:
-                    out.append({"start": round(start, 3), "end": round(end, 3),
-                                "bg": "black" if len(out) % 2 == 0 else "white",
-                                "words": [{"text": w["word"], "start": round(w["start"], 3), "end": round(w["end"], 3)}
-                                          for w in seq]})
-                break
+        n = len(punch)
+        for k in range(len(spoken) - n + 1):                 # exact phrase
+            if spoken[k:k + n] == punch:
+                return scene_words[k:k + n]
+        for k in range(len(spoken) - 1):                     # writer changed a word: anchor on the first two
+            if spoken[k:k + 2] == punch[:2]:
+                return scene_words[k:k + min(n, 7)]
+        return None
+
+    def short_sentences(scene_words):
+        out, cur = [], []
+        for w in scene_words:
+            cur.append(w)
+            if w["word"].rstrip('"\'”’)').endswith((".", "!", "?")):
+                out.append(cur)
+                cur = []
+        if cur:
+            out.append(cur)
+        return [x for x in out if 2 <= len(x) <= 7]
+
+    chosen = {}
+    for i, (sc, scene_words) in enumerate(zip(script["scenes"], words)):
+        if i == 0:
+            continue
+        punch = [_norm(w) for w in str(sc.get("punch") or "").split() if _norm(w)]
+        if len(punch) >= 2:
+            seq = find(punch, scene_words)
+            flash = make(seq) if seq else None
+            if flash:
+                chosen[i] = flash
+            else:
+                log(f"  punch not used in scene {i + 1}: {sc.get('punch')!r}")
+    if not chosen:  # fallback: the twist of scene 2 and one more short punchy sentence
+        hot = ("yet", "but", "and", "so", "heres", "thats", "now", "still", "why")
+        cands = []
+        for i, scene_words in enumerate(words):
+            if i == 0:
+                continue
+            for sent in short_sentences(scene_words):
+                first = _norm(sent[0]["word"])
+                score = (2 if first in hot else 0) + (1 if any(ch.isdigit() for w in sent for ch in w["word"]) else 0) \
+                    + (1 if i == 1 else 0)
+                flash = make(sent)
+                if flash and score > 0:
+                    cands.append((score, i, flash))
+        for score, i, flash in sorted(cands, key=lambda c: (-c[0], c[1])):
+            if i not in chosen and len(chosen) < 2:
+                chosen[i] = flash
+    out = [chosen[i] for i in sorted(chosen)][:4]
+    for k, f in enumerate(out):
+        f["bg"] = "black" if k % 2 == 0 else "white"
     return out
 
 
@@ -195,6 +241,13 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
         props["flashes"] = flashes
         log(f"  word flashes: {len(flashes)} (" + " | ".join(" ".join(w['text'] for w in f['words']) for f in flashes) + ")")
     emphasis = sorted({_norm(w) for e in script.get("emphasis", []) for w in str(e).split() if len(_norm(w)) > 2})
+    if not emphasis:  # writer gave none: names in the middle of a sentence (numbers are coloured anyway)
+        for sc in script["scenes"]:
+            toks = sc["narration"].split()
+            for prev, tok in zip(toks, toks[1:]):
+                if tok[:1].isupper() and not prev.endswith((".", "!", "?")) and len(_norm(tok)) > 2:
+                    emphasis.append(_norm(tok))
+        emphasis = sorted(set(emphasis))[:8]
     if emphasis:
         props["emphasis"] = emphasis
     return props
