@@ -754,5 +754,14 @@
   "link": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
   "headline": "The Gaia mission mapped 2.8 billion stars.",
   "media_id": "18201866308401129"
+ },
+ {
+  "slot": "2026-12-08T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-08T17:49+00:00",
+  "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
+  "link": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+  "headline": "Horses can convert a flatulence chemical into energy for stamina",
+  "media_id": "18093502154256197"
  }
 ]
