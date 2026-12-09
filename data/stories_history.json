@@ -790,5 +790,14 @@
   "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
   "headline": "Scientists completed an Arctic climate report after federal funding ended.",
   "media_id": "17878897635638875"
+ },
+ {
+  "slot": "2026-12-09T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-09T11:47+00:00",
+  "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+  "link": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+  "headline": "Microsoft warns AI has developed its own hidden language.",
+  "media_id": "18123552082758328"
  }
 ]
