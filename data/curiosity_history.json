@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 12.03
+    "age_days": 12.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 11.03
+    "age_days": 11.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 10.03
+    "age_days": 10.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 9.16
+    "age_days": 9.28
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 41,
     "like": 1,
     "comment": 1,
-    "age_days": 8.74
+    "age_days": 8.87
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 8.62
+    "age_days": 8.75
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 8.36
+    "age_days": 8.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 7.99
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 112,
     "like": 1,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 7.87
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 72,
     "like": 1,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 6.99
    },
    "1d": {
     "view": 70,
@@ -543,7 +543,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.87
    },
    "1d": {
     "view": 40,
@@ -593,7 +593,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.99
    },
    "1d": {
     "view": 86,
@@ -643,7 +643,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 5.87
    },
    "1d": {
     "view": 12,
@@ -692,7 +692,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.99
    },
    "1d": {
     "view": 182,
@@ -742,7 +742,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.87
    },
    "1d": {
     "view": 2,
@@ -792,7 +792,7 @@
     "view": 101,
     "like": 1,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 3.99
    },
    "1d": {
     "view": 98,
@@ -842,7 +842,7 @@
     "view": 47,
     "like": 0,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.87
    },
    "1d": {
     "view": 50,
@@ -889,10 +889,10 @@
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname.",
   "stats": {
    "latest": {
-    "view": 323,
+    "view": 322,
     "like": 3,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.99
    },
    "1d": {
     "view": 298,
@@ -942,7 +942,7 @@
     "view": 122,
     "like": 1,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.87
    },
    "1d": {
     "view": 93,
@@ -991,7 +991,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.99
    },
    "1d": {
     "view": 42,
@@ -1035,7 +1035,7 @@
     "view": 37,
     "like": 0,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.87
    },
    "1d": {
     "view": 37,
@@ -1077,10 +1077,10 @@
   "facts": "Unlike most clubs, Real Madrid is owned entirely by its members. Yet in 2024, it reached six point six billion dollars in value. Here is why. Founded in 1902, the founders wanted a mass sport accessible to everyone. So they set membership fees at just two pesetas a month. That legacy of fan ownership stayed through every single trophy.",
   "stats": {
    "latest": {
-    "view": 189,
+    "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.99
    }
   }
  },
@@ -1115,7 +1115,7 @@
     "view": 62,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.87
    }
   }
  },
@@ -1145,5 +1145,32 @@
   "style": "reel-v1",
   "answer": "2014",
   "facts": "A World Cup match featured three yellow cards given to one player by mistake. Yet the referee made a rare blunder and forgot to send him off. In the 2006 match between Croatia and Australia, English referee Graham Poll booked Josip Šimunić twice. Why did that happen? Because Poll recorded him as Australia player Craig Moore due to his accent. Poll issued a third yellow card at the very conclusion of the match before finally showing red."
+ },
+ {
+  "date": "2026-12-09T23:57",
+  "topic": "Why Do Goalkeepers Wear Different Colored Jerseys? 🧤",
+  "title": "Why Do Goalies Wear Different Shirts? 🧤",
+  "video_id": "rxxlSnZ-Bvw",
+  "publish_at": "2026-12-10T03:00:00Z",
+  "slot": "2026-12-10T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goalkeeper_(association_football)"
+  ],
+  "hook": "Football's first rules didn't even mention goalkeepers at all.",
+  "hook_score": 46.6,
+  "voice": "af_bella",
+  "seconds": 26.1,
+  "demand": 287084,
+  "music": "Crossroads",
+  "theme": "equipment",
+  "category": "explained",
+  "length": "short",
+  "words": 73,
+  "seasonal": false,
+  "question": "Guess: what number is almost always reserved for a team's first-choice goalkeeper? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "1",
+  "facts": "Football's first rules didn't even mention goalkeepers at all. Yet the first rules made no special provision for goalkeepers. Here's why. In 1871, the FA introduced the position to protect the goal. Why does that matter? Because handling the ball was later restricted to the penalty area. And that is not even the strangest part. They are the only compulsory position. So distinct kits ensure referees instantly spot who can use their hands."
  }
 ]
