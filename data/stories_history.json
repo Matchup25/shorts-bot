@@ -808,5 +808,14 @@
   "link": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
   "headline": "Elephants deployed to hunt escaped zoo tiger in India",
   "media_id": "17921161443263954"
+ },
+ {
+  "slot": "2026-12-09T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-09T20:47+00:00",
+  "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+  "link": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+  "headline": "Italy to build first human lunar home",
+  "media_id": "17969710110200068"
  }
 ]
