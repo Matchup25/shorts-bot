@@ -799,5 +799,14 @@
   "link": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
   "headline": "Microsoft warns AI has developed its own hidden language.",
   "media_id": "18123552082758328"
+ },
+ {
+  "slot": "2026-12-09T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-09T14:48+00:00",
+  "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+  "link": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+  "headline": "Elephants deployed to hunt escaped zoo tiger in India",
+  "media_id": "17921161443263954"
  }
 ]
