@@ -781,5 +781,14 @@
   "link": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
   "headline": "Architect Warned Westminster Needed Urgent Revamp Back In 1828",
   "media_id": "18106062743401353"
+ },
+ {
+  "slot": "2026-12-09T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-09T02:47+00:00",
+  "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+  "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+  "headline": "Scientists completed an Arctic climate report after federal funding ended.",
+  "media_id": "17878897635638875"
  }
 ]
