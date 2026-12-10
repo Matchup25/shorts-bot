@@ -826,5 +826,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
   "headline": "Diana's iconic 'revenge dress' sells for $5.8m at auction",
   "media_id": "17916021744657315"
+ },
+ {
+  "slot": "2026-12-10T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-10T02:47+00:00",
+  "title": "New dwarf planet identified beyond Neptune – with a little help from AI",
+  "link": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+  "headline": "New Dwarf Planet Discovered Beyond Neptune Using AI",
+  "media_id": "18131786473895647"
  }
 ]
