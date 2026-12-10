@@ -853,5 +853,14 @@
   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
   "headline": "ChatGPT spots man having a stroke during tech support",
   "media_id": "18420302338094403"
+ },
+ {
+  "slot": "2026-12-10T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-10T17:47+00:00",
+  "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
+  "link": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
+  "headline": "Australians are buying more CDs and making more films!",
+  "media_id": "18122696093077355"
  }
 ]
