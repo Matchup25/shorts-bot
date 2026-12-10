@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 12.95
+    "age_days": 13.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 11.95
+    "age_days": 12.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 10.95
+    "age_days": 11.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 10.08
+    "age_days": 10.28
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 44,
     "like": 1,
     "comment": 1,
-    "age_days": 9.66
+    "age_days": 9.87
    },
    "1d": {
     "view": 34,
@@ -241,9 +241,9 @@
    }
   },
   "retention": {
-   "views": 40,
-   "avg_pct": 48.1,
-   "avg_sec": 30
+   "views": 41,
+   "avg_pct": 45.6,
+   "avg_sec": 29
   }
  },
  {
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 9.54
+    "age_days": 9.75
    },
    "1d": {
     "view": 55,
@@ -295,7 +295,7 @@
    }
   },
   "retention": {
-   "views": 65,
+   "views": 66,
    "avg_pct": 48.3,
    "avg_sec": 16
   }
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 9.28
+    "age_days": 9.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 8.79
+    "age_days": 8.99
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 8.66
+    "age_days": 8.87
    },
    "1d": {
     "view": 98,
@@ -457,7 +457,7 @@
    }
   },
   "retention": {
-   "views": 111,
+   "views": 112,
    "avg_pct": 31.9,
    "avg_sec": 16
   }
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 7.79
+    "age_days": 7.99
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 7.66
+    "age_days": 7.87
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 6.79
+    "age_days": 6.99
    },
    "1d": {
     "view": 86,
@@ -653,7 +653,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 6.66
+    "age_days": 6.87
    },
    "1d": {
     "view": 12,
@@ -702,7 +702,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 5.79
+    "age_days": 5.99
    },
    "1d": {
     "view": 182,
@@ -752,7 +752,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 5.66
+    "age_days": 5.87
    },
    "1d": {
     "view": 2,
@@ -766,7 +766,7 @@
    }
   },
   "retention": {
-   "views": 2,
+   "views": 3,
    "avg_pct": 57.2,
    "avg_sec": 16
   }
@@ -802,7 +802,7 @@
     "view": 101,
     "like": 1,
     "comment": 1,
-    "age_days": 4.79
+    "age_days": 4.99
    },
    "1d": {
     "view": 98,
@@ -816,7 +816,7 @@
    }
   },
   "retention": {
-   "views": 100,
+   "views": 101,
    "avg_pct": 57.9,
    "avg_sec": 16
   }
@@ -852,7 +852,7 @@
     "view": 47,
     "like": 0,
     "comment": 1,
-    "age_days": 4.66
+    "age_days": 4.87
    },
    "1d": {
     "view": 50,
@@ -902,7 +902,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 3.79
+    "age_days": 3.99
    },
    "1d": {
     "view": 298,
@@ -916,9 +916,9 @@
    }
   },
   "retention": {
-   "views": 191,
-   "avg_pct": 44.2,
-   "avg_sec": 13
+   "views": 323,
+   "avg_pct": 67.7,
+   "avg_sec": 20
   }
  },
  {
@@ -952,7 +952,7 @@
     "view": 122,
     "like": 1,
     "comment": 1,
-    "age_days": 3.66
+    "age_days": 3.87
    },
    "1d": {
     "view": 93,
@@ -966,9 +966,9 @@
    }
   },
   "retention": {
-   "views": 69,
-   "avg_pct": 46.1,
-   "avg_sec": 15
+   "views": 122,
+   "avg_pct": 41.1,
+   "avg_sec": 13
   }
  },
  {
@@ -1001,7 +1001,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 2.79
+    "age_days": 2.99
    },
    "1d": {
     "view": 42,
@@ -1015,9 +1015,9 @@
    }
   },
   "retention": {
-   "views": 26,
-   "avg_pct": 48.3,
-   "avg_sec": 16
+   "views": 41,
+   "avg_pct": 28.1,
+   "avg_sec": 9
   }
  },
  {
@@ -1050,7 +1050,7 @@
     "view": 37,
     "like": 0,
     "comment": 1,
-    "age_days": 2.66
+    "age_days": 2.87
    },
    "1d": {
     "view": 37,
@@ -1064,9 +1064,9 @@
    }
   },
   "retention": {
-   "views": 13,
-   "avg_pct": 40.2,
-   "avg_sec": 11
+   "views": 24,
+   "avg_pct": 45.3,
+   "avg_sec": 13
   }
  },
  {
@@ -1100,13 +1100,18 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 1.79
+    "age_days": 1.99
    },
    "1d": {
     "view": 190,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 80,
+   "avg_pct": 37.8,
+   "avg_sec": 8
   }
  },
  {
@@ -1137,16 +1142,21 @@
   "facts": "Light reflects differently off bent grass blades on football pitches. Yet the grass is entirely uniform. Here is why it looks striped. The surface is composed of sod. Mowers bend the grass blades in opposite directions. Why does that matter? Because light reflects differently off bent blades. And that creates the classic pattern seen on regulation spaces today.",
   "stats": {
    "latest": {
-    "view": 82,
+    "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 1.66
+    "age_days": 1.87
    },
    "1d": {
     "view": 82,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 32,
+   "avg_pct": 46.0,
+   "avg_sec": 9
   }
  },
  {
@@ -1177,10 +1187,10 @@
   "facts": "A World Cup match featured three yellow cards given to one player by mistake. Yet the referee made a rare blunder and forgot to send him off. In the 2006 match between Croatia and Australia, English referee Graham Poll booked Josip Šimunić twice. Why did that happen? Because Poll recorded him as Australia player Craig Moore due to his accent. Poll issued a third yellow card at the very conclusion of the match before finally showing red.",
   "stats": {
    "latest": {
-    "view": 89,
-    "like": 0,
+    "view": 94,
+    "like": 1,
     "comment": 1,
-    "age_days": 0.79
+    "age_days": 0.99
    }
   }
  },
@@ -1212,10 +1222,10 @@
   "facts": "Football's first rules didn't even mention goalkeepers at all. Yet the first rules made no special provision for goalkeepers. Here's why. In 1871, the FA introduced the position to protect the goal. Why does that matter? Because handling the ball was later restricted to the penalty area. And that is not even the strangest part. They are the only compulsory position. So distinct kits ensure referees instantly spot who can use their hands.",
   "stats": {
    "latest": {
-    "view": 53,
+    "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 0.66
+    "age_days": 0.87
    }
   }
  },
@@ -1245,5 +1255,32 @@
   "style": "reel-v1",
   "answer": "1969",
   "facts": "In 1969, a football war broke out after thousands of workers were deported. Yet soccer was not the real cause. Here's why. Over 300,000 landless Salvadorans had migrated to live and work in Honduras. Then Honduras enacted a land law that deported thousands of Salvadoran workers. On July 14, 1969, Salvadoran forces attacked. Why did it stop? Because the OAS negotiated a cease-fire four days later. So a soccer match sparked a conflict rooted in land and migration."
+ },
+ {
+  "date": "2026-12-10T23:57",
+  "topic": "Why Are Football Players Booked for Taking Off Their Shirts? 🟨",
+  "title": "Why Taking Shirt Off Gets a Yellow Card 🟨",
+  "video_id": "2eWevIdlog4",
+  "publish_at": "2026-12-11T03:00:00Z",
+  "slot": "2026-12-11T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Unsportsmanlike_conduct"
+  ],
+  "hook": "Removing your shirt gets a yellow card for the exact same reason as diving.",
+  "hook_score": 33.7,
+  "voice": "af_heart",
+  "seconds": 21.9,
+  "demand": 836619,
+  "music": "Defiance",
+  "theme": "rules",
+  "category": "explained",
+  "length": "short",
+  "words": 61,
+  "seasonal": false,
+  "question": "Guess: how many yellow cards in one match lead to a red card? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "2",
+  "facts": "Removing your shirt gets a yellow card for the exact same reason as diving. But that's classed as misconduct. Here's why. Under Law 12, referees issue yellow cards for unsporting behaviour. Why does that matter? Because excessive goal celebrations are treated as unsporting. But the real twist comes next. Taking off a jersey shares this penalty with simulating actions like diving."
  }
 ]
