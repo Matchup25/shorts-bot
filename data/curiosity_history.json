@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 14.03
+    "age_days": 14.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 13.03
+    "age_days": 13.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 12.03
+    "age_days": 12.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 11.16
+    "age_days": 11.28
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 44,
     "like": 1,
     "comment": 1,
-    "age_days": 10.74
+    "age_days": 10.87
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 10.62
+    "age_days": 10.75
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 10.36
+    "age_days": 10.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 9.99
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 9.74
+    "age_days": 9.87
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 8.99
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 8.74
+    "age_days": 8.87
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 7.99
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 7.87
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 6.99
    },
    "1d": {
     "view": 182,
@@ -762,7 +762,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.87
    },
    "1d": {
     "view": 2,
@@ -812,7 +812,7 @@
     "view": 101,
     "like": 1,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.99
    },
    "1d": {
     "view": 98,
@@ -862,7 +862,7 @@
     "view": 47,
     "like": 0,
     "comment": 1,
-    "age_days": 5.75
+    "age_days": 5.87
    },
    "1d": {
     "view": 50,
@@ -912,7 +912,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.99
    },
    "1d": {
     "view": 298,
@@ -962,7 +962,7 @@
     "view": 122,
     "like": 1,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.87
    },
    "1d": {
     "view": 93,
@@ -1011,7 +1011,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 3.99
    },
    "1d": {
     "view": 42,
@@ -1060,7 +1060,7 @@
     "view": 37,
     "like": 0,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.87
    },
    "1d": {
     "view": 37,
@@ -1110,7 +1110,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.99
    },
    "1d": {
     "view": 190,
@@ -1160,7 +1160,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.87
    },
    "1d": {
     "view": 82,
@@ -1207,10 +1207,10 @@
   "facts": "A World Cup match featured three yellow cards given to one player by mistake. Yet the referee made a rare blunder and forgot to send him off. In the 2006 match between Croatia and Australia, English referee Graham Poll booked Josip Šimunić twice. Why did that happen? Because Poll recorded him as Australia player Craig Moore due to his accent. Poll issued a third yellow card at the very conclusion of the match before finally showing red.",
   "stats": {
    "latest": {
-    "view": 140,
-    "like": 1,
+    "view": 150,
+    "like": 2,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.99
    },
    "1d": {
     "view": 140,
@@ -1255,7 +1255,7 @@
     "view": 94,
     "like": 1,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.87
    },
    "1d": {
     "view": 94,
@@ -1297,10 +1297,10 @@
   "facts": "In 1969, a football war broke out after thousands of workers were deported. Yet soccer was not the real cause. Here's why. Over 300,000 landless Salvadorans had migrated to live and work in Honduras. Then Honduras enacted a land law that deported thousands of Salvadoran workers. On July 14, 1969, Salvadoran forces attacked. Why did it stop? Because the OAS negotiated a cease-fire four days later. So a soccer match sparked a conflict rooted in land and migration.",
   "stats": {
    "latest": {
-    "view": 26,
+    "view": 40,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.99
    }
   }
  },
@@ -1332,10 +1332,10 @@
   "facts": "Removing your shirt gets a yellow card for the exact same reason as diving. But that's classed as misconduct. Here's why. Under Law 12, referees issue yellow cards for unsporting behaviour. Why does that matter? Because excessive goal celebrations are treated as unsporting. But the real twist comes next. Taking off a jersey shares this penalty with simulating actions like diving.",
   "stats": {
    "latest": {
-    "view": 436,
+    "view": 497,
     "like": 1,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.87
    }
   }
  },
@@ -1365,5 +1365,33 @@
   "style": "reel-v1",
   "answer": "1863",
   "facts": "Why do football matches consist of two equal halves? Yet the sport grew from centuries of varied school games. Here is why. In 1863, the Football Association issued the first complete rules. Why standardise it? Because clubs needed uniform regulations for matches. And that is not even the strangest part. Traditionally, the game has been played over two 45-minute halves. With 250 million active players, this structure defines why football matches consist of two equal halves."
+ },
+ {
+  "date": "2026-12-11T23:54",
+  "topic": "Why Do Professional Football Players Wear 'Sports Bras' During Matches?",
+  "title": "Why Women Played Cuju Without Hands",
+  "video_id": "sZLtIsjrX-o",
+  "publish_at": "2026-12-12T03:00:00Z",
+  "slot": "2026-12-12T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/X_League_(women%27s_football)",
+   "https://en.wikipedia.org/wiki/Women%27s_sports"
+  ],
+  "hook": "Women's Cuju players were not allowed to use their hands or feet.",
+  "hook_score": 54.6,
+  "voice": "bf_emma",
+  "seconds": 25.2,
+  "demand": 1852365,
+  "music": "Syntheticity",
+  "theme": "equipment",
+  "category": "explained",
+  "length": "short",
+  "words": 78,
+  "seasonal": false,
+  "question": "Guess: in which century was Cuju first recorded? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "3rd century BC",
+  "facts": "Women's Cuju players were not allowed to use their hands or feet. Yet this ancient football predecessor had strict rules. Here's what really happened. First recorded in the 3rd century BC, women used heads and chests. Why did they play that way? Because they were not allowed to use hands or feet. And that's not even the strangest part. The women played with smaller teams. Smaller fields made women's Cuju popular during festivals, just like professional Cuju teams."
  }
 ]
