@@ -889,5 +889,14 @@
   "link": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
   "headline": "A cat-sized crocodile ancestor once hunted in North America",
   "media_id": "18096494882299851"
+ },
+ {
+  "slot": "2026-12-11T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-11T14:47+00:00",
+  "title": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
+  "link": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
+  "headline": "Drones and elephants were deployed to track an escaped tiger",
+  "media_id": "18644873332024370"
  }
 ]
