@@ -916,5 +916,14 @@
   "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
   "headline": "Sports teams are using fiction romance to attract new fans",
   "media_id": "18433008961153913"
+ },
+ {
+  "slot": "2026-12-12T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-12T02:48+00:00",
+  "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+  "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+  "headline": "Internet-famous monkey Punch dies at age one",
+  "media_id": "18102951788659358"
  }
 ]
