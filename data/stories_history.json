@@ -925,5 +925,14 @@
   "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
   "headline": "Internet-famous monkey Punch dies at age one",
   "media_id": "18102951788659358"
+ },
+ {
+  "slot": "2026-12-12T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-12T14:47+00:00",
+  "title": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair",
+  "link": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
+  "headline": "The World's Smallest Christmas Tree Is 1/50,000th a Hair's Width",
+  "media_id": "17985365292132347"
  }
 ]
