@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 15.03
+    "age_days": 15.11
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 14.03
+    "age_days": 14.11
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 13.03
+    "age_days": 13.11
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 12.16
+    "age_days": 12.24
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 44,
     "like": 1,
     "comment": 1,
-    "age_days": 11.74
+    "age_days": 11.82
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 11.62
+    "age_days": 11.7
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 11.36
+    "age_days": 11.44
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 10.95
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 10.74
+    "age_days": 10.82
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 9.95
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 9.74
+    "age_days": 9.82
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 8.95
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 8.74
+    "age_days": 8.82
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 7.95
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 7.82
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 106,
     "like": 1,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 6.95
    },
    "1d": {
     "view": 98,
@@ -872,7 +872,7 @@
     "view": 47,
     "like": 0,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.82
    },
    "1d": {
     "view": 50,
@@ -922,7 +922,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.95
    },
    "1d": {
     "view": 298,
@@ -972,7 +972,7 @@
     "view": 122,
     "like": 1,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 5.82
    },
    "1d": {
     "view": 93,
@@ -1021,7 +1021,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.95
    },
    "1d": {
     "view": 42,
@@ -1070,7 +1070,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.82
    },
    "1d": {
     "view": 37,
@@ -1120,7 +1120,7 @@
     "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 3.95
    },
    "1d": {
     "view": 190,
@@ -1170,7 +1170,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.82
    },
    "1d": {
     "view": 82,
@@ -1220,7 +1220,7 @@
     "view": 156,
     "like": 2,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.95
    },
    "1d": {
     "view": 140,
@@ -1270,7 +1270,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.82
    },
    "1d": {
     "view": 94,
@@ -1320,7 +1320,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.95
    },
    "1d": {
     "view": 49,
@@ -1365,7 +1365,7 @@
     "view": 812,
     "like": 1,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.82
    },
    "1d": {
     "view": 812,
@@ -1407,10 +1407,10 @@
   "facts": "Why do football matches consist of two equal halves? Yet the sport grew from centuries of varied school games. Here is why. In 1863, the Football Association issued the first complete rules. Why standardise it? Because clubs needed uniform regulations for matches. And that is not even the strangest part. Traditionally, the game has been played over two 45-minute halves. With 250 million active players, this structure defines why football matches consist of two equal halves.",
   "stats": {
    "latest": {
-    "view": 192,
+    "view": 198,
     "like": 3,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.95
    }
   }
  },
@@ -1446,7 +1446,7 @@
     "view": 28,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.82
    }
   }
  },
@@ -1477,5 +1477,32 @@
   "style": "reel-v1",
   "answer": "Brazil",
   "facts": "Football child mascots started in Brazil in 1976 to stop violence. Yet this tradition started in Brazil in 1976. Here is why. Ronan Ramos Oliveira suggested children join players to bring innocence and attract families. Why does that matter? Because it also deters hooliganism and violence. And that is not even the strangest part. Some clubs even walk with dogs! Now you know why football players walk out with children."
+ },
+ {
+  "date": "2026-12-12T22:52",
+  "topic": "Why Did Football Ban Passing Back to the Goalkeeper?",
+  "title": "Why Goalkeepers Can't Touch Back-Passes",
+  "video_id": "AT2m608KCQM",
+  "publish_at": "2026-12-13T03:00:00Z",
+  "slot": "2026-12-13T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Back-pass_rule"
+  ],
+  "hook": "Before 1992, goalkeepers could legally pick up back-passes to waste time.",
+  "hook_score": 61.8,
+  "voice": "af_bella",
+  "seconds": 28.7,
+  "demand": 32426613,
+  "music": "Familiar Roads",
+  "theme": "rules",
+  "category": "explained",
+  "length": "short",
+  "words": 68,
+  "seasonal": false,
+  "question": "In what year was the back-pass rule extended to throw-ins? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "1997",
+  "facts": "Before 1992, goalkeepers could legally pick up back-passes to waste time. But the 1990 World Cup changed everything. Here's what really happened. Fans hated the dull, slow matches. Why did that matter? Because FIFA wanted faster action. And that's not even the strangest part. In 1992, FIFA officially banned goalkeepers handling kicked back-passes. Breaking the rule awards an indirect free kick, forcing goalkeepers to play with their feet."
  }
 ]
