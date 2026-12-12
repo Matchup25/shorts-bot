@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 14.16
+    "age_days": 15.03
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 13.16
+    "age_days": 14.03
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 12.16
+    "age_days": 13.03
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 11.28
+    "age_days": 12.16
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 44,
     "like": 1,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 11.74
    },
    "1d": {
     "view": 34,
@@ -241,9 +241,9 @@
    }
   },
   "retention": {
-   "views": 43,
-   "avg_pct": 43.2,
-   "avg_sec": 27
+   "views": 44,
+   "avg_pct": 41.3,
+   "avg_sec": 26
   }
  },
  {
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 10.75
+    "age_days": 11.62
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 10.49
+    "age_days": 11.36
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 9.99
+    "age_days": 10.87
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 10.74
    },
    "1d": {
     "view": 98,
@@ -457,7 +457,7 @@
    }
   },
   "retention": {
-   "views": 112,
+   "views": 113,
    "avg_pct": 31.9,
    "avg_sec": 16
   }
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 8.99
+    "age_days": 9.87
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 9.74
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 7.99
+    "age_days": 8.87
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 8.74
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 6.99
+    "age_days": 7.87
    },
    "1d": {
     "view": 182,
@@ -721,6 +721,11 @@
    },
    "2d": {
     "view": 250,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
+    "view": 248,
     "like": 1,
     "comment": 1
    }
@@ -762,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 7.74
    },
    "1d": {
     "view": 2,
@@ -771,6 +776,11 @@
    },
    "2d": {
     "view": 2,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
+    "view": 3,
     "like": 0,
     "comment": 1
    }
@@ -809,10 +819,10 @@
   "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
   "stats": {
    "latest": {
-    "view": 101,
+    "view": 106,
     "like": 1,
     "comment": 1,
-    "age_days": 5.99
+    "age_days": 6.87
    },
    "1d": {
     "view": 98,
@@ -862,7 +872,7 @@
     "view": 47,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 6.74
    },
    "1d": {
     "view": 50,
@@ -912,7 +922,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 4.99
+    "age_days": 5.87
    },
    "1d": {
     "view": 298,
@@ -927,7 +937,7 @@
   },
   "retention": {
    "views": 324,
-   "avg_pct": 67.7,
+   "avg_pct": 68.0,
    "avg_sec": 20
   }
  },
@@ -962,7 +972,7 @@
     "view": 122,
     "like": 1,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 5.74
    },
    "1d": {
     "view": 93,
@@ -1011,7 +1021,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 3.99
+    "age_days": 4.87
    },
    "1d": {
     "view": 42,
@@ -1057,10 +1067,10 @@
   "facts": "Traffic lights inspired the invention of yellow and red cards in football. During the 1966 World Cup quarter-final at Wembley Stadium between England and Argentina, confusion arose after bookings. English referee Ken Aston realized language barriers caused chaos when players and spectators could not understand penalties. Inspired by traffic lights, he invented a universal colour-coding scheme to make decisions instantly clear to everyone.",
   "stats": {
    "latest": {
-    "view": 37,
+    "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 4.74
    },
    "1d": {
     "view": 37,
@@ -1107,10 +1117,10 @@
   "facts": "Unlike most clubs, Real Madrid is owned entirely by its members. Yet in 2024, it reached six point six billion dollars in value. Here is why. Founded in 1902, the founders wanted a mass sport accessible to everyone. So they set membership fees at just two pesetas a month. That legacy of fan ownership stayed through every single trophy.",
   "stats": {
    "latest": {
-    "view": 190,
+    "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 2.99
+    "age_days": 3.87
    },
    "1d": {
     "view": 190,
@@ -1160,7 +1170,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 3.74
    },
    "1d": {
     "view": 82,
@@ -1174,9 +1184,9 @@
    }
   },
   "retention": {
-   "views": 66,
-   "avg_pct": 50.3,
-   "avg_sec": 10
+   "views": 86,
+   "avg_pct": 58.5,
+   "avg_sec": 11
   }
  },
  {
@@ -1207,21 +1217,26 @@
   "facts": "A World Cup match featured three yellow cards given to one player by mistake. Yet the referee made a rare blunder and forgot to send him off. In the 2006 match between Croatia and Australia, English referee Graham Poll booked Josip Šimunić twice. Why did that happen? Because Poll recorded him as Australia player Craig Moore due to his accent. Poll issued a third yellow card at the very conclusion of the match before finally showing red.",
   "stats": {
    "latest": {
-    "view": 150,
+    "view": 156,
     "like": 2,
     "comment": 1,
-    "age_days": 1.99
+    "age_days": 2.87
    },
    "1d": {
     "view": 140,
     "like": 1,
     "comment": 1
+   },
+   "2d": {
+    "view": 156,
+    "like": 2,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 45,
-   "avg_pct": 54.9,
-   "avg_sec": 14
+   "views": 117,
+   "avg_pct": 49.5,
+   "avg_sec": 12
   }
  },
  {
@@ -1252,21 +1267,26 @@
   "facts": "Football's first rules didn't even mention goalkeepers at all. Yet the first rules made no special provision for goalkeepers. Here's why. In 1871, the FA introduced the position to protect the goal. Why does that matter? Because handling the ball was later restricted to the penalty area. And that is not even the strangest part. They are the only compulsory position. So distinct kits ensure referees instantly spot who can use their hands.",
   "stats": {
    "latest": {
-    "view": 94,
+    "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 2.74
    },
    "1d": {
     "view": 94,
     "like": 1,
     "comment": 1
+   },
+   "2d": {
+    "view": 98,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 25,
-   "avg_pct": 80.7,
-   "avg_sec": 21
+   "views": 77,
+   "avg_pct": 66.1,
+   "avg_sec": 17
   }
  },
  {
@@ -1297,11 +1317,21 @@
   "facts": "In 1969, a football war broke out after thousands of workers were deported. Yet soccer was not the real cause. Here's why. Over 300,000 landless Salvadorans had migrated to live and work in Honduras. Then Honduras enacted a land law that deported thousands of Salvadoran workers. On July 14, 1969, Salvadoran forces attacked. Why did it stop? Because the OAS negotiated a cease-fire four days later. So a soccer match sparked a conflict rooted in land and migration.",
   "stats": {
    "latest": {
-    "view": 40,
+    "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 0.99
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 49,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 12,
+   "avg_pct": 49.0,
+   "avg_sec": 18
   }
  },
  {
@@ -1332,11 +1362,21 @@
   "facts": "Removing your shirt gets a yellow card for the exact same reason as diving. But that's classed as misconduct. Here's why. Under Law 12, referees issue yellow cards for unsporting behaviour. Why does that matter? Because excessive goal celebrations are treated as unsporting. But the real twist comes next. Taking off a jersey shares this penalty with simulating actions like diving.",
   "stats": {
    "latest": {
-    "view": 497,
+    "view": 812,
     "like": 1,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 1.74
+   },
+   "1d": {
+    "view": 812,
+    "like": 1,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 42,
+   "avg_pct": 84.7,
+   "avg_sec": 18
   }
  },
  {
@@ -1364,7 +1404,15 @@
   "rubric": "football",
   "style": "reel-v1",
   "answer": "1863",
-  "facts": "Why do football matches consist of two equal halves? Yet the sport grew from centuries of varied school games. Here is why. In 1863, the Football Association issued the first complete rules. Why standardise it? Because clubs needed uniform regulations for matches. And that is not even the strangest part. Traditionally, the game has been played over two 45-minute halves. With 250 million active players, this structure defines why football matches consist of two equal halves."
+  "facts": "Why do football matches consist of two equal halves? Yet the sport grew from centuries of varied school games. Here is why. In 1863, the Football Association issued the first complete rules. Why standardise it? Because clubs needed uniform regulations for matches. And that is not even the strangest part. Traditionally, the game has been played over two 45-minute halves. With 250 million active players, this structure defines why football matches consist of two equal halves.",
+  "stats": {
+   "latest": {
+    "view": 192,
+    "like": 3,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
  },
  {
   "date": "2026-12-11T23:54",
@@ -1392,6 +1440,42 @@
   "rubric": "football",
   "style": "reel-v1",
   "answer": "3rd century BC",
-  "facts": "Women's Cuju players were not allowed to use their hands or feet. Yet this ancient football predecessor had strict rules. Here's what really happened. First recorded in the 3rd century BC, women used heads and chests. Why did they play that way? Because they were not allowed to use hands or feet. And that's not even the strangest part. The women played with smaller teams. Smaller fields made women's Cuju popular during festivals, just like professional Cuju teams."
+  "facts": "Women's Cuju players were not allowed to use their hands or feet. Yet this ancient football predecessor had strict rules. Here's what really happened. First recorded in the 3rd century BC, women used heads and chests. Why did they play that way? Because they were not allowed to use hands or feet. And that's not even the strangest part. The women played with smaller teams. Smaller fields made women's Cuju popular during festivals, just like professional Cuju teams.",
+  "stats": {
+   "latest": {
+    "view": 28,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.74
+   }
+  }
+ },
+ {
+  "date": "2026-12-12T20:56",
+  "topic": "Why Do Football Players Walk Out With Child Mascots?",
+  "title": "Who Started Football Child Mascots?",
+  "video_id": "DmOwQhTiaik",
+  "publish_at": "2026-12-13T00:00:00Z",
+  "slot": "2026-12-13T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Player_escort",
+   "https://en.wikipedia.org/wiki/Association_football_culture"
+  ],
+  "hook": "Football child mascots started in Brazil in 1976 to stop violence.",
+  "hook_score": 54.0,
+  "voice": "am_fenrir",
+  "seconds": 27.0,
+  "demand": 10678253,
+  "music": "Defiance",
+  "theme": "clubs and national teams",
+  "category": "explained",
+  "length": "short",
+  "words": 70,
+  "seasonal": false,
+  "question": "Guess: in which country did the player escort tradition start? 👇",
+  "rubric": "football",
+  "style": "reel-v1",
+  "answer": "Brazil",
+  "facts": "Football child mascots started in Brazil in 1976 to stop violence. Yet this tradition started in Brazil in 1976. Here is why. Ronan Ramos Oliveira suggested children join players to bring innocence and attract families. Why does that matter? Because it also deters hooliganism and violence. And that is not even the strangest part. Some clubs even walk with dogs! Now you know why football players walk out with children."
  }
 ]
