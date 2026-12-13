@@ -961,5 +961,14 @@
   "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
   "headline": "Catalan leader returns after nine years",
   "media_id": "18164351803507814"
+ },
+ {
+  "slot": "2026-12-13T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-13T13:54+00:00",
+  "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+  "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+  "headline": "A 116-year-old woman is the world's oldest person",
+  "media_id": "17998738767098171"
  }
 ]
