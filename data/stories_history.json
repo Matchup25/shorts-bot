@@ -952,5 +952,14 @@
   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
   "headline": "Electric rickshaws win major environmental award.",
   "media_id": "18029038664929053"
+ },
+ {
+  "slot": "2026-12-13T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-13T02:47+00:00",
+  "title": "Catalan separatist leader returns to Spain after nine years in exile",
+  "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+  "headline": "Catalan leader returns after nine years",
+  "media_id": "18164351803507814"
  }
 ]
