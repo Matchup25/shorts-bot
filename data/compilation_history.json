@@ -46,7 +46,7 @@
     "view": 2,
     "like": 0,
     "comment": 0,
-    "age_days": 7.28
+    "age_days": 7.41
    },
    "1d": {
     "view": 0,
@@ -114,10 +114,10 @@
   "question": "Which one surprised you most? Tell us its number",
   "stats": {
    "latest": {
-    "view": 0,
+    "view": 1,
     "like": 0,
     "comment": 0,
-    "age_days": 0.28
+    "age_days": 0.41
    }
   }
  }
