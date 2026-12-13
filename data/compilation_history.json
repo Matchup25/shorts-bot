@@ -43,10 +43,10 @@
   "question": "Which one surprised you most? Tell us its number",
   "stats": {
    "latest": {
-    "view": 1,
+    "view": 2,
     "like": 0,
     "comment": 0,
-    "age_days": 6.36
+    "age_days": 7.28
    },
    "1d": {
     "view": 0,
@@ -55,6 +55,11 @@
    },
    "2d": {
     "view": 1,
+    "like": 0,
+    "comment": 0
+   },
+   "7d": {
+    "view": 2,
     "like": 0,
     "comment": 0
    }
@@ -106,6 +111,14 @@
    "5:34 Who Started Football Child Mascots?",
    "6:01 Why Goalkeepers Can't Touch Back-Passes"
   ],
-  "question": "Which one surprised you most? Tell us its number"
+  "question": "Which one surprised you most? Tell us its number",
+  "stats": {
+   "latest": {
+    "view": 0,
+    "like": 0,
+    "comment": 0,
+    "age_days": 0.28
+   }
+  }
  }
 ]

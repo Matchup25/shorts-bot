@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 15.11
+    "age_days": 16.03
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 14.11
+    "age_days": 15.03
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 13.11
+    "age_days": 14.03
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 12.24
+    "age_days": 13.16
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 44,
     "like": 1,
     "comment": 1,
-    "age_days": 11.82
+    "age_days": 12.74
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 11.7
+    "age_days": 12.62
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 11.44
+    "age_days": 12.36
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 10.95
+    "age_days": 11.87
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 10.82
+    "age_days": 11.74
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 9.95
+    "age_days": 10.87
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 9.82
+    "age_days": 10.74
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 8.95
+    "age_days": 9.87
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 8.82
+    "age_days": 9.74
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 7.95
+    "age_days": 8.87
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 7.82
+    "age_days": 8.74
    },
    "1d": {
     "view": 2,
@@ -819,10 +819,10 @@
   "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
   "stats": {
    "latest": {
-    "view": 106,
+    "view": 107,
     "like": 1,
     "comment": 1,
-    "age_days": 6.95
+    "age_days": 7.87
    },
    "1d": {
     "view": 98,
@@ -833,11 +833,16 @@
     "view": 101,
     "like": 1,
     "comment": 1
+   },
+   "7d": {
+    "view": 107,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 101,
-   "avg_pct": 57.9,
+   "views": 106,
+   "avg_pct": 59.5,
    "avg_sec": 16
   }
  },
@@ -869,10 +874,10 @@
   "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins.",
   "stats": {
    "latest": {
-    "view": 47,
+    "view": 48,
     "like": 0,
     "comment": 1,
-    "age_days": 6.82
+    "age_days": 7.74
    },
    "1d": {
     "view": 50,
@@ -880,6 +885,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 48,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
     "view": 48,
     "like": 0,
     "comment": 1
@@ -922,7 +932,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 5.95
+    "age_days": 6.87
    },
    "1d": {
     "view": 298,
@@ -936,7 +946,7 @@
    }
   },
   "retention": {
-   "views": 324,
+   "views": 323,
    "avg_pct": 68.0,
    "avg_sec": 20
   }
@@ -969,10 +979,10 @@
   "facts": "A football team scored one hundred forty-nine own goals as a protest. On October thirty-first, two thousand two, in Madagascar, Stade Olympique de l'Emyrne faced AS Adema. The club intentionally lost as a self-orchestrated protest over unfavourable refereeing decisions. A previous controversial penalty in a match against DSA had cost them the national championship. Players took turns kicking the ball into their own net while the opposition watched bemusedly. So, the federation suspended their coach for three years, leading back to the question.",
   "stats": {
    "latest": {
-    "view": 122,
+    "view": 123,
     "like": 1,
     "comment": 1,
-    "age_days": 5.82
+    "age_days": 6.74
    },
    "1d": {
     "view": 93,
@@ -1021,7 +1031,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 4.95
+    "age_days": 5.87
    },
    "1d": {
     "view": 42,
@@ -1035,7 +1045,7 @@
    }
   },
   "retention": {
-   "views": 41,
+   "views": 42,
    "avg_pct": 28.1,
    "avg_sec": 9
   }
@@ -1067,10 +1077,10 @@
   "facts": "Traffic lights inspired the invention of yellow and red cards in football. During the 1966 World Cup quarter-final at Wembley Stadium between England and Argentina, confusion arose after bookings. English referee Ken Aston realized language barriers caused chaos when players and spectators could not understand penalties. Inspired by traffic lights, he invented a universal colour-coding scheme to make decisions instantly clear to everyone.",
   "stats": {
    "latest": {
-    "view": 38,
+    "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 4.82
+    "age_days": 5.74
    },
    "1d": {
     "view": 37,
@@ -1120,7 +1130,7 @@
     "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 3.95
+    "age_days": 4.87
    },
    "1d": {
     "view": 190,
@@ -1134,7 +1144,7 @@
    }
   },
   "retention": {
-   "views": 194,
+   "views": 189,
    "avg_pct": 37.8,
    "avg_sec": 8
   }
@@ -1170,7 +1180,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 3.82
+    "age_days": 4.74
    },
    "1d": {
     "view": 82,
@@ -1184,7 +1194,7 @@
    }
   },
   "retention": {
-   "views": 86,
+   "views": 83,
    "avg_pct": 58.5,
    "avg_sec": 11
   }
@@ -1220,7 +1230,7 @@
     "view": 156,
     "like": 2,
     "comment": 1,
-    "age_days": 2.95
+    "age_days": 3.87
    },
    "1d": {
     "view": 140,
@@ -1234,9 +1244,9 @@
    }
   },
   "retention": {
-   "views": 117,
-   "avg_pct": 49.5,
-   "avg_sec": 12
+   "views": 158,
+   "avg_pct": 56.8,
+   "avg_sec": 14
   }
  },
  {
@@ -1270,7 +1280,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 2.82
+    "age_days": 3.74
    },
    "1d": {
     "view": 94,
@@ -1284,9 +1294,9 @@
    }
   },
   "retention": {
-   "views": 77,
-   "avg_pct": 66.1,
-   "avg_sec": 17
+   "views": 99,
+   "avg_pct": 59.4,
+   "avg_sec": 16
   }
  },
  {
@@ -1320,18 +1330,23 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 1.95
+    "age_days": 2.87
    },
    "1d": {
+    "view": 49,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
     "view": 49,
     "like": 0,
     "comment": 1
    }
   },
   "retention": {
-   "views": 12,
-   "avg_pct": 49.0,
-   "avg_sec": 18
+   "views": 50,
+   "avg_pct": 53.5,
+   "avg_sec": 19
   }
  },
  {
@@ -1362,21 +1377,26 @@
   "facts": "Removing your shirt gets a yellow card for the exact same reason as diving. But that's classed as misconduct. Here's why. Under Law 12, referees issue yellow cards for unsporting behaviour. Why does that matter? Because excessive goal celebrations are treated as unsporting. But the real twist comes next. Taking off a jersey shares this penalty with simulating actions like diving.",
   "stats": {
    "latest": {
-    "view": 812,
+    "view": 817,
     "like": 1,
     "comment": 1,
-    "age_days": 1.82
+    "age_days": 2.74
    },
    "1d": {
     "view": 812,
     "like": 1,
     "comment": 1
+   },
+   "2d": {
+    "view": 817,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 42,
-   "avg_pct": 84.7,
-   "avg_sec": 18
+   "views": 693,
+   "avg_pct": 90.9,
+   "avg_sec": 19
   }
  },
  {
@@ -1407,11 +1427,21 @@
   "facts": "Why do football matches consist of two equal halves? Yet the sport grew from centuries of varied school games. Here is why. In 1863, the Football Association issued the first complete rules. Why standardise it? Because clubs needed uniform regulations for matches. And that is not even the strangest part. Traditionally, the game has been played over two 45-minute halves. With 250 million active players, this structure defines why football matches consist of two equal halves.",
   "stats": {
    "latest": {
-    "view": 198,
-    "like": 3,
+    "view": 250,
+    "like": 5,
     "comment": 1,
-    "age_days": 0.95
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 250,
+    "like": 5,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 64,
+   "avg_pct": 63.1,
+   "avg_sec": 20
   }
  },
  {
@@ -1443,11 +1473,21 @@
   "facts": "Women's Cuju players were not allowed to use their hands or feet. Yet this ancient football predecessor had strict rules. Here's what really happened. First recorded in the 3rd century BC, women used heads and chests. Why did they play that way? Because they were not allowed to use hands or feet. And that's not even the strangest part. The women played with smaller teams. Smaller fields made women's Cuju popular during festivals, just like professional Cuju teams.",
   "stats": {
    "latest": {
-    "view": 28,
+    "view": 31,
     "like": 0,
     "comment": 1,
-    "age_days": 0.82
+    "age_days": 1.74
+   },
+   "1d": {
+    "view": 31,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 20,
+   "avg_pct": 67.3,
+   "avg_sec": 17
   }
  },
  {
@@ -1476,7 +1516,15 @@
   "rubric": "football",
   "style": "reel-v1",
   "answer": "Brazil",
-  "facts": "Football child mascots started in Brazil in 1976 to stop violence. Yet this tradition started in Brazil in 1976. Here is why. Ronan Ramos Oliveira suggested children join players to bring innocence and attract families. Why does that matter? Because it also deters hooliganism and violence. And that is not even the strangest part. Some clubs even walk with dogs! Now you know why football players walk out with children."
+  "facts": "Football child mascots started in Brazil in 1976 to stop violence. Yet this tradition started in Brazil in 1976. Here is why. Ronan Ramos Oliveira suggested children join players to bring innocence and attract families. Why does that matter? Because it also deters hooliganism and violence. And that is not even the strangest part. Some clubs even walk with dogs! Now you know why football players walk out with children.",
+  "stats": {
+   "latest": {
+    "view": 43,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
  },
  {
   "date": "2026-12-12T22:52",
@@ -1503,6 +1551,41 @@
   "rubric": "football",
   "style": "reel-v1",
   "answer": "1997",
-  "facts": "Before 1992, goalkeepers could legally pick up back-passes to waste time. But the 1990 World Cup changed everything. Here's what really happened. Fans hated the dull, slow matches. Why did that matter? Because FIFA wanted faster action. And that's not even the strangest part. In 1992, FIFA officially banned goalkeepers handling kicked back-passes. Breaking the rule awards an indirect free kick, forcing goalkeepers to play with their feet."
+  "facts": "Before 1992, goalkeepers could legally pick up back-passes to waste time. But the 1990 World Cup changed everything. Here's what really happened. Fans hated the dull, slow matches. Why did that matter? Because FIFA wanted faster action. And that's not even the strangest part. In 1992, FIFA officially banned goalkeepers handling kicked back-passes. Breaking the rule awards an indirect free kick, forcing goalkeepers to play with their feet.",
+  "stats": {
+   "latest": {
+    "view": 91,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.74
+   }
+  }
+ },
+ {
+  "date": "2026-12-13T20:57",
+  "topic": "Why Do Mosquitoes Always Buzz Right in Your Ears? 🦟",
+  "title": "Why Only Female Mosquitoes Bite You 🦟",
+  "video_id": "isUXPqBWBAk",
+  "publish_at": "2026-12-14T00:00:00Z",
+  "slot": "2026-12-14T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mosquito"
+  ],
+  "hook": "Every mosquito bite you get comes from a female.",
+  "hook_score": 37.8,
+  "voice": "bm_george",
+  "seconds": 23.2,
+  "demand": 1670751,
+  "music": "Daybreak",
+  "theme": "insects",
+  "category": "explained",
+  "length": "short",
+  "words": 61,
+  "seasonal": false,
+  "question": "Guess: how many species of mosquitoes exist worldwide? 👇",
+  "rubric": "biology",
+  "style": "reel-v1",
+  "answer": "3,600",
+  "facts": "Every mosquito bite you get comes from a female. Yet male mosquitoes never drink blood. Here's why. Males only drink plant nectar, vibrating their wings up to six hundred times per second. Why do females target humans? Because they need blood protein to lay eggs. And that's not even the strangest part. Females sniff carbon dioxide from your breath to hunt."
  }
 ]
