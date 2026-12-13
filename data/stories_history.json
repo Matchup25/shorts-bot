@@ -970,5 +970,14 @@
   "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
   "headline": "A 116-year-old woman is the world's oldest person",
   "media_id": "17998738767098171"
+ },
+ {
+  "slot": "2026-12-13T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-13T14:48+00:00",
+  "title": "‘Finally, a real parmi’: the 12-year adventure that took Australian around the world without flying",
+  "link": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
+  "headline": "Australian man completes globe circumnavigation entirely without flying.",
+  "media_id": "18395699131230956"
  }
 ]
