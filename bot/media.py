@@ -742,6 +742,45 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
         except Exception as exc:
             log(f"  picture check failed ({str(exc)[:100]}), keeping the first candidates")
             picks = [list(range(len(o))) for o in options]
+        # second chance: where nothing fits, search again with the words the picture check suggested
+        searches = dict(getattr(getattr(vet, "__self__", None), "last_searches", None) or {})
+        retry = {i: q for i, q in searches.items() if i in pending and i < len(picks) and not picks[i]}
+        if retry:
+            extra_opts = [[] for _ in script["scenes"]]
+            for i, q in sorted(retry.items()):
+                base = os.path.join(run_dir, f"{prefix}{i + 1}")
+                found = []
+                for name, step in (("Pixabay video", lambda: pixabay_video(q, base + ".mp4", used, place_words)),
+                                   ("Pexels video", lambda: pexels_video(q, base + ".mp4", used)),
+                                   ("Pixabay photo", lambda: pixabay_photo(q, base + ".jpg", used, place_words)),
+                                   ("Pexels photo", lambda: pexels_photo(q, base + ".jpg", used))):
+                    try:
+                        m = step()
+                    except Exception:
+                        m = None
+                    if not m:
+                        continue
+                    ext = ".mp4" if m["type"] == "video" else ".jpg"
+                    cand = f"{base}.r{len(found)}{ext}"
+                    os.replace(base + ext, cand)
+                    t = _thumb(cand, m)
+                    if t:
+                        found.append(((name, m, cand, ext), t))
+                    if len(found) >= 3:
+                        break
+                log(f"  scene {i + 1}: searching again for '{q}': {len(found)} new candidates")
+                if found:
+                    pending[i] = pending[i] + [c for c, _ in found]
+                    thumbs[i] = [(c, t) for c, t in found]   # only the new ones are judged in the second check
+                    extra_opts[i] = [(c[0], t) for c, t in found]
+            if any(extra_opts):
+                try:
+                    again = vet(script["scenes"], extra_opts)
+                except Exception:
+                    again = [[] for _ in extra_opts]
+                for i, opts in enumerate(extra_opts):
+                    if opts and i < len(again):
+                        picks[i] = again[i]
         map_used = [sc["visual"].get("kind") == "map" for sc in script["scenes"]]
         for i, cands in sorted(pending.items()):
             sc = script["scenes"][i]

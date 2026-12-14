@@ -708,6 +708,7 @@ Return JSON:
         scene i (empty for scenes without candidates). Returns, per scene, the indexes of the fitting candidates,
         best first ([] when none fits). One request for the whole video; on any problem the original order is kept."""
         from google.genai import types
+        self.last_searches = {}   # scene index -> a better stock search, for scenes where nothing fits
         keep_all = [list(range(len(o))) for o in options]
         parts, lines = [], []
         for i, (sc, opts) in enumerate(zip(scenes, options)):
@@ -726,8 +727,11 @@ Return JSON:
                   "the wrong place or country, wrong era, wrong animal or object, unrelated generic people, visible "
                   "logos or watermarks, text-heavy images, and ugly or blurry frames. Order the kept pictures from "
                   "best to worst; for scene 1 the most striking, eye-catching one comes first. Return an empty list "
-                  "for a scene when none fits.\n\n" + "\n".join(lines) + "\n\nReturn JSON: {\"choices\": "
-                  "[{\"scene\": <number>, \"keep\": [<picture numbers, best first>], \"why\": \"<5 words>\"}]}")
+                  "for a scene when none fits, and then give in \"search\" 2-4 simple English words a stock video "
+                  "site would tag, for a clip that WOULD fit (concrete and filmable, e.g. \"veins on wrist closeup\", "
+                  "\"blood cells microscope\").\n\n" + "\n".join(lines) + "\n\nReturn JSON: {\"choices\": "
+                  "[{\"scene\": <number>, \"keep\": [<picture numbers, best first>], \"why\": \"<5 words>\", "
+                  "\"search\": \"<only when keep is empty>\"}]}")
         try:
             data = self._ask_gemini([prompt] + parts, temperature=0.1, patience=150)
             choices = {int(c.get("scene", 0)): c for c in data.get("choices", []) if isinstance(c, dict)}
@@ -749,6 +753,8 @@ Return JSON:
                         if 0 <= k < len(opts) and k not in idx:
                             idx.append(k)
                     out.append(idx)
+                    if not idx and str(c.get("search") or "").strip():
+                        self.last_searches[i] = str(c["search"]).strip()[:60]
             log("  picture check: " + "; ".join(
                 f"scene {i + 1}: " + (f"kept {[k + 1 for k in out[i]]}" if out[i] else "none fits")
                 + f" ({(choices.get(i + 1) or {}).get('why', '')})" for i in range(len(options)) if options[i]))

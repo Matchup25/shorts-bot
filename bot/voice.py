@@ -32,6 +32,8 @@ MOOD_DIRECTION = {
     "playful": "light, playful and amused, with a smile in the voice",
 }
 DEFAULT_GEMINI_VOICES = ["Charon", "Kore", "Enceladus", "Sulafat", "Algenib", "Despina"]
+# tried when the model list shows none (Dec 14 2026: the list did not show the voice models to our key)
+KNOWN_TTS_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts"]
 LAST_VOICE: dict = {}   # what the last narrate_best() used: {"engine": "gemini"|"kokoro", "voice": ..., "model": ...}
 _TTS_STATE = {"daily_out": False}
 
@@ -102,10 +104,11 @@ def _tts_models(client, cfg: dict) -> list:
     """Gemini text-to-speech models: the ones in config first, then any other TTS model the key can use
     (newest flash first; pro last, as it usually has no free allowance)."""
     wanted = [m for m in ((cfg.get("tts") or {}).get("gemini_models") or []) if m]
-    found = []
+    found, listed = [], 0
     try:
         for m in client.models.list():
-            name = m.name.replace("models/", "")
+            listed += 1
+            name = (getattr(m, "name", "") or "").replace("models/", "")
             if "tts" in name.lower():
                 found.append(name)
     except Exception as exc:
@@ -114,7 +117,9 @@ def _tts_models(client, cfg: dict) -> list:
     def rank(name):
         nums = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", name)[:1]] or [0.0]
         return ("pro" in name, -nums[0], "preview" in name)
-    return list(dict.fromkeys(wanted + sorted(found, key=rank)))[:4]
+    models = list(dict.fromkeys(wanted + sorted(found, key=rank) + KNOWN_TTS_MODELS))[:5]
+    log(f"    Gemini voice models: {len(found)} found among {listed} listed; trying {models}")
+    return models
 
 
 def _scene_weights(text: str) -> float:
@@ -220,6 +225,7 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
                     log(f"    {model}: daily allowance used up")
                     break
                 if "404" in msg or "NOT_FOUND" in msg or "not supported" in msg.lower():
+                    log(f"    {model}: not available to our key")
                     break
                 log(f"    {model} not available ({msg[:90]})")
                 if attempt == 0 and ("429" in msg or "503" in msg or "UNAVAILABLE" in msg):
@@ -278,6 +284,7 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
                                "speedup": round(max(1.0, factor), 2)})
             log(f"  Gemini voice {voice} ({model}, {mood}, speed x{max(1.0, factor):.2f})")
             return audio, timings, words
+    log("    no Gemini voice model worked this time")
     _TTS_STATE["daily_out"] = True   # don't spend more time on it in this run
     return None
 
