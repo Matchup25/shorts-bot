@@ -50,7 +50,9 @@ video_style: documentary
 # Kokoro voices above are used automatically, so no video is lost.
 tts:
   engine: gemini            # gemini, or kokoro to always use the Kokoro voices
-  gemini_models: []         # empty: the newest Gemini TTS model the key can use is found automatically
+  # tried first; then any other Gemini TTS model the key can use. Dec 14 2026: gemini-2.5-flash-preview-tts read the
+  # script well; the 3.x TTS models read our instructions aloud too, so the bot rejected their audio.
+  gemini_models: [gemini-2.5-flash-preview-tts]
   # Gemini voices, in turn: Charon (informative, male), Kore (firm, female), Enceladus (breathy, male),
   # Sulafat (warm, female), Algenib (gravelly, male), Despina (smooth, female)
   gemini_voices: [Charon, Kore, Enceladus, Sulafat, Algenib, Despina]
