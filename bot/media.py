@@ -552,6 +552,9 @@ def _media_score(path: str, media: dict) -> float:
         return 0.0
 
 
+STOCK_VIDEO = {"Pixabay video", "Pexels video", "Coverr video"}
+
+
 def _thumb(path: str, media: dict) -> bytes | None:
     """A small JPEG still of a candidate, for the AI picture check."""
     try:
@@ -660,18 +663,34 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
             steps.append(("3D image", lambda: ai_image(prompt, base + ".jpg", EXPLAINER_STYLE)))
         elif editorial:  # weekly show: a symbolic illustration beats a loosely related stock clip
             steps.append(("AI image", lambda: ai_image(prompt, base + ".jpg", style)))
-        steps += [
+        from . import sources   # more free, lawful archives (Dec 14 2026), see bot/sources.py
+        stock = [
             ("Pixabay video", lambda: pixabay_video(footage, base + ".mp4", used, place_words)),
             ("Pexels video", lambda: pexels_video(footage, base + ".mp4", used)),
+            ("Coverr video", lambda: sources.coverr_video(footage, base + ".mp4", used)),
         ]
         if extra:  # the exact subject from free archives, before any AI picture
             subject = vis.get("subject") or footage
-            steps += [
-                ("Wikimedia clip", lambda: commons_media(subject, base + ".mp4", used, video=True)),
-                ("iNaturalist photo", lambda: inaturalist_photo(subject, base + ".jpg", used)),
-                ("Wikimedia photo", lambda: commons_media(subject, base + ".jpg", used)),
-                ("Openverse photo", lambda: openverse_photo(subject, base + ".jpg", used)),
-            ]
+            cat = script["category"]
+            history = cat in {"explained", "culture"}
+            archives = [("Wikimedia clip", lambda: commons_media(subject, base + ".mp4", used, video=True)),
+                        ("DVIDS video", lambda: sources.dvids(subject, base + ".mp4", used, video=True))]
+            if space or vis.get("nasa"):
+                archives.append(("NASA video", lambda: sources.nasa_video(nasa_q or subject, base + ".mp4", used)))
+            if history:
+                archives += [("Internet Archive film", lambda: sources.archive_film(subject, base + ".mp4", used)),
+                             ("Europeana video", lambda: sources.europeana(subject, base + ".mp4", used, video=True))]
+            archives += [("iNaturalist photo", lambda: inaturalist_photo(subject, base + ".jpg", used)),
+                         ("Wikimedia photo", lambda: commons_media(subject, base + ".jpg", used))]
+            if history or cat in {"science", "nature"}:
+                archives += [("Europeana photo", lambda: sources.europeana(subject, base + ".jpg", used)),
+                             ("Smithsonian photo", lambda: sources.smithsonian_photo(subject, base + ".jpg", used))]
+            archives += [("DVIDS photo", lambda: sources.dvids(subject, base + ".jpg", used, video=False)),
+                         ("Openverse photo", lambda: openverse_photo(subject, base + ".jpg", used))]
+            # World Explained: the exact subject first; news: footage of the moment first
+            steps += (archives + stock) if cat == "explained" else (stock + archives)
+        else:
+            steps += stock
         steps += [
             ("AI image", lambda: None if editorial else ai_image(prompt, base + ".jpg", style)),
             ("Pixabay photo", lambda: pixabay_photo(footage, base + ".jpg", used, place_words)),
@@ -682,9 +701,12 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
         if vet is not None and not look3d:
             # documentary mode: collect up to three real candidates, the AI picks after all scenes are collected
             cands = []
+            stock_found = 0
             for name, step in steps:
                 if "AI" in name or "3D" in name:
                     continue
+                if name in STOCK_VIDEO and stock_found >= 2:
+                    continue   # at most two generic stock clips: leave room for the exact subject
                 try:
                     m = step()
                 except Exception as exc:
@@ -696,7 +718,8 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
                 cand = f"{base}.c{len(cands)}{ext}"
                 os.replace(base + ext, cand)
                 cands.append((name, m, cand, ext))
-                if len(cands) >= (4 if extra else 3):   # with the free archives: one more real candidate
+                stock_found += name in STOCK_VIDEO
+                if len(cands) >= (5 if extra else 3):   # with the free archives: more real candidates
                     break
             log(f"  scene {i + 1}: {len(cands)} candidates ({', '.join(c[0] for c in cands) or 'none'})")
             pending[i] = cands
@@ -750,10 +773,13 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
             for i, q in sorted(retry.items()):
                 base = os.path.join(run_dir, f"{prefix}{i + 1}")
                 found = []
+                from . import sources
                 again_steps = [("Pixabay video", lambda: pixabay_video(q, base + ".mp4", used, place_words)),
-                               ("Pexels video", lambda: pexels_video(q, base + ".mp4", used))]
+                               ("Pexels video", lambda: pexels_video(q, base + ".mp4", used)),
+                               ("Coverr video", lambda: sources.coverr_video(q, base + ".mp4", used))]
                 if extra:
-                    again_steps.append(("Wikimedia clip", lambda: commons_media(q, base + ".mp4", used, video=True)))
+                    again_steps += [("Wikimedia clip", lambda: commons_media(q, base + ".mp4", used, video=True)),
+                                    ("DVIDS video", lambda: sources.dvids(q, base + ".mp4", used, video=True))]
                 again_steps += [("Pixabay photo", lambda: pixabay_photo(q, base + ".jpg", used, place_words)),
                                 ("Pexels photo", lambda: pexels_photo(q, base + ".jpg", used))]
                 for name, step in again_steps:

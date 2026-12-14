@@ -136,6 +136,11 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
           DRY_RUN: ${{ inputs.test_mode }}
           PRIVACY_OVERRIDE: ${{ inputs.privacy }}
+          # more free, lawful footage archives (bot/sources.py); each is skipped while its key is missing
+          DVIDS_API_KEY: ${{ secrets.DVIDS_API_KEY }}
+          COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
+          EUROPEANA_API_KEY: ${{ secrets.EUROPEANA_API_KEY }}
+          SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
           BOT_TRIGGER: ${{ inputs.auto }}
           FORCE_STORY: ${{ inputs.story }}
           LLM_FORCE: ${{ inputs.llm }}

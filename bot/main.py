@@ -182,7 +182,8 @@ def main() -> None:
         shown = [x for m in media_list if m for x in [m, m.get("alt"), m.get("alt2")] if x]
 
         def _source(credit: str) -> str:
-            for name in ("Pixabay", "Pexels", "NASA", "Wikimedia Commons", "iNaturalist"):
+            for name in ("Pixabay", "Pexels", "NASA", "Wikimedia Commons", "iNaturalist", "DVIDS", "Coverr",
+                         "Internet Archive", "Europeana", "Smithsonian"):
                 if name in credit:
                     return name
             if credit.startswith("AI"):

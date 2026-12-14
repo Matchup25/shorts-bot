@@ -283,7 +283,8 @@ def main() -> None:
         credits = list(dict.fromkeys(f"• {x['credit']}: {x['link']}" for x in shown if x.get("link")))
 
         def _source(credit: str) -> str:
-            for name in ("Pixabay", "Pexels", "NASA", "Wikimedia Commons", "iNaturalist"):
+            for name in ("Pixabay", "Pexels", "NASA", "Wikimedia Commons", "iNaturalist", "DVIDS", "Coverr",
+                         "Internet Archive", "Europeana", "Smithsonian"):
                 if name in credit:
                     return name
             if credit.startswith("AI-"):
