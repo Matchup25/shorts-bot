@@ -12,7 +12,7 @@
         "view": 48,
         "like": 2,
         "comment": 0,
-        "age_days": 21.0
+        "age_days": 21.53
       },
       "1d": {
         "view": 79,
@@ -31,9 +31,9 @@
       }
     },
     "retention": {
-      "views": 47,
-      "avg_pct": 33.7,
-      "avg_sec": 16
+      "views": 48,
+      "avg_pct": 32.7,
+      "avg_sec": 15
     }
   },
   {
@@ -49,7 +49,7 @@
         "view": 131,
         "like": 1,
         "comment": 0,
-        "age_days": 20.83
+        "age_days": 21.37
       },
       "1d": {
         "view": 104,
@@ -87,7 +87,7 @@
         "view": 39,
         "like": 0,
         "comment": 0,
-        "age_days": 20.33
+        "age_days": 20.87
       },
       "1d": {
         "view": 23,
@@ -179,7 +179,7 @@
         "view": 40,
         "like": 0,
         "comment": 0,
-        "age_days": 20.08
+        "age_days": 20.62
       },
       "1d": {
         "view": 6,
@@ -269,7 +269,7 @@
         "view": 121,
         "like": 1,
         "comment": 1,
-        "age_days": 19.83
+        "age_days": 20.37
       },
       "1d": {
         "view": 87,
@@ -355,7 +355,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 19.33
+        "age_days": 19.87
       },
       "1d": {
         "view": 56,
@@ -445,7 +445,7 @@
         "view": 192,
         "like": 1,
         "comment": 1,
-        "age_days": 19.08
+        "age_days": 19.62
       },
       "1d": {
         "view": 139,
@@ -536,7 +536,7 @@
         "view": 403,
         "like": 4,
         "comment": 1,
-        "age_days": 18.83
+        "age_days": 19.37
       },
       "1d": {
         "view": 170,
@@ -627,7 +627,7 @@
         "view": 142,
         "like": 1,
         "comment": 1,
-        "age_days": 18.33
+        "age_days": 18.87
       },
       "1d": {
         "view": 97,
@@ -722,7 +722,7 @@
         "view": 138,
         "like": 0,
         "comment": 1,
-        "age_days": 18.08
+        "age_days": 18.62
       },
       "1d": {
         "view": 115,
@@ -809,7 +809,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 17.83
+        "age_days": 18.37
       },
       "1d": {
         "view": 39,
@@ -901,7 +901,7 @@
         "view": 953,
         "like": 8,
         "comment": 2,
-        "age_days": 17.33
+        "age_days": 17.87
       },
       "1d": {
         "view": 921,
@@ -993,7 +993,7 @@
         "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 17.08
+        "age_days": 17.62
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 16.83
+        "age_days": 17.37
       },
       "1d": {
         "view": 83,
@@ -1170,7 +1170,7 @@
         "view": 326,
         "like": 0,
         "comment": 5,
-        "age_days": 16.33
+        "age_days": 16.87
       },
       "1d": {
         "view": 228,
@@ -1268,7 +1268,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 16.08
+        "age_days": 16.62
       },
       "1d": {
         "view": 1,
@@ -1362,7 +1362,7 @@
         "view": 72,
         "like": 1,
         "comment": 1,
-        "age_days": 15.83
+        "age_days": 16.37
       },
       "1d": {
         "view": 48,
@@ -1453,7 +1453,7 @@
         "view": 748,
         "like": 1,
         "comment": 1,
-        "age_days": 15.33
+        "age_days": 15.87
       },
       "1d": {
         "view": 637,
@@ -1551,7 +1551,7 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 15.08
+        "age_days": 15.62
       },
       "1d": {
         "view": 35,
@@ -1640,7 +1640,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 14.83
+        "age_days": 15.37
       },
       "1d": {
         "view": 68,
@@ -1730,7 +1730,7 @@
         "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 14.33
+        "age_days": 14.87
       },
       "1d": {
         "view": 81,
@@ -1824,7 +1824,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 14.08
+        "age_days": 14.62
       },
       "2d": {
         "view": 49,
@@ -1913,7 +1913,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 13.83
+        "age_days": 14.37
       },
       "2d": {
         "view": 96,
@@ -1982,7 +1982,7 @@
         "view": 81,
         "like": 0,
         "comment": 1,
-        "age_days": 13.33
+        "age_days": 13.87
       },
       "2d": {
         "view": 62,
@@ -2075,7 +2075,7 @@
         "view": 242,
         "like": 2,
         "comment": 3,
-        "age_days": 13.08
+        "age_days": 13.62
       },
       "1d": {
         "view": 207,
@@ -2174,7 +2174,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 11.2
+        "age_days": 11.74
       },
       "1d": {
         "view": 32,
@@ -2264,7 +2264,7 @@
         "view": 51,
         "like": 1,
         "comment": 1,
-        "age_days": 10.96
+        "age_days": 11.49
       },
       "1d": {
         "view": 47,
@@ -2354,7 +2354,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 10.84
+        "age_days": 11.37
       },
       "1d": {
         "view": 116,
@@ -2449,7 +2449,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 10.33
+        "age_days": 10.87
       },
       "1d": {
         "view": 33,
@@ -2545,7 +2545,7 @@
         "view": 24,
         "like": 1,
         "comment": 1,
-        "age_days": 10.08
+        "age_days": 10.62
       },
       "1d": {
         "view": 16,
@@ -2643,7 +2643,7 @@
         "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 9.83
+        "age_days": 10.37
       },
       "1d": {
         "view": 12,
@@ -2737,7 +2737,7 @@
         "view": 174,
         "like": 1,
         "comment": 1,
-        "age_days": 9.33
+        "age_days": 9.87
       },
       "1d": {
         "view": 85,
@@ -2836,7 +2836,7 @@
         "view": 56,
         "like": 0,
         "comment": 1,
-        "age_days": 9.08
+        "age_days": 9.62
       },
       "1d": {
         "view": 44,
@@ -2923,10 +2923,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 108,
+        "view": 110,
         "like": 0,
         "comment": 1,
-        "age_days": 8.83
+        "age_days": 9.37
       },
       "1d": {
         "view": 66,
@@ -3020,7 +3020,7 @@
         "view": 219,
         "like": 0,
         "comment": 1,
-        "age_days": 8.34
+        "age_days": 8.87
       },
       "1d": {
         "view": 192,
@@ -3119,7 +3119,7 @@
         "view": 114,
         "like": 0,
         "comment": 1,
-        "age_days": 8.08
+        "age_days": 8.62
       },
       "1d": {
         "view": 93,
@@ -3217,7 +3217,7 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 7.83
+        "age_days": 8.37
       },
       "1d": {
         "view": 14,
@@ -3236,9 +3236,9 @@
       }
     },
     "retention": {
-      "views": 32,
-      "avg_pct": 113.9,
-      "avg_sec": 33
+      "views": 34,
+      "avg_pct": 103.0,
+      "avg_sec": 29
     }
   },
   {
@@ -3315,7 +3315,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 7.33
+        "age_days": 7.87
       },
       "1d": {
         "view": 43,
@@ -3414,7 +3414,7 @@
         "view": 943,
         "like": 26,
         "comment": 7,
-        "age_days": 7.08
+        "age_days": 7.62
       },
       "1d": {
         "view": 543,
@@ -3509,7 +3509,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 6.83
+        "age_days": 7.37
       },
       "1d": {
         "view": 17,
@@ -3517,6 +3517,11 @@
         "comment": 1
       },
       "2d": {
+        "view": 17,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
         "view": 17,
         "like": 0,
         "comment": 1
@@ -3599,10 +3604,10 @@
     "music": "Defiance",
     "stats": {
       "latest": {
-        "view": 104,
+        "view": 106,
         "like": 0,
         "comment": 1,
-        "age_days": 6.33
+        "age_days": 6.87
       },
       "1d": {
         "view": 67,
@@ -3616,7 +3621,7 @@
       }
     },
     "retention": {
-      "views": 98,
+      "views": 99,
       "avg_pct": 56.9,
       "avg_sec": 13
     }
@@ -3695,7 +3700,7 @@
         "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 6.08
+        "age_days": 6.62
       },
       "1d": {
         "view": 37,
@@ -3789,7 +3794,7 @@
         "view": 72,
         "like": 1,
         "comment": 1,
-        "age_days": 5.83
+        "age_days": 6.37
       },
       "1d": {
         "view": 68,
@@ -3880,7 +3885,7 @@
         "view": 21,
         "like": 0,
         "comment": 1,
-        "age_days": 5.33
+        "age_days": 5.87
       },
       "1d": {
         "view": 13,
@@ -3975,7 +3980,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 5.08
+        "age_days": 5.62
       },
       "1d": {
         "view": 13,
@@ -4061,7 +4066,7 @@
         "view": 64,
         "like": 0,
         "comment": 1,
-        "age_days": 4.83
+        "age_days": 5.37
       },
       "1d": {
         "view": 57,
@@ -4151,7 +4156,7 @@
         "view": 29,
         "like": 0,
         "comment": 1,
-        "age_days": 4.33
+        "age_days": 4.87
       },
       "1d": {
         "view": 30,
@@ -4165,7 +4170,7 @@
       }
     },
     "retention": {
-      "views": 30,
+      "views": 29,
       "avg_pct": 0,
       "avg_sec": 0
     }
@@ -4242,10 +4247,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 76,
+        "view": 80,
         "like": 0,
         "comment": 1,
-        "age_days": 4.08
+        "age_days": 4.62
       },
       "1d": {
         "view": 52,
@@ -4259,7 +4264,7 @@
       }
     },
     "retention": {
-      "views": 71,
+      "views": 74,
       "avg_pct": 48.3,
       "avg_sec": 12
     }
@@ -4332,10 +4337,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 164,
+        "view": 165,
         "like": 0,
         "comment": 1,
-        "age_days": 3.83
+        "age_days": 4.37
       },
       "1d": {
         "view": 139,
@@ -4349,9 +4354,9 @@
       }
     },
     "retention": {
-      "views": 152,
-      "avg_pct": 96.3,
-      "avg_sec": 20
+      "views": 162,
+      "avg_pct": 94.6,
+      "avg_sec": 19
     }
   },
   {
@@ -4422,10 +4427,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 434,
+        "view": 437,
         "like": 2,
         "comment": 1,
-        "age_days": 3.33
+        "age_days": 3.87
       },
       "1d": {
         "view": 321,
@@ -4439,8 +4444,8 @@
       }
     },
     "retention": {
-      "views": 331,
-      "avg_pct": 74.8,
+      "views": 423,
+      "avg_pct": 74.4,
       "avg_sec": 13
     }
   },
@@ -4519,7 +4524,7 @@
         "view": 143,
         "like": 0,
         "comment": 1,
-        "age_days": 3.08
+        "age_days": 3.62
       },
       "1d": {
         "view": 103,
@@ -4533,9 +4538,9 @@
       }
     },
     "retention": {
-      "views": 88,
-      "avg_pct": 66,
-      "avg_sec": 13
+      "views": 139,
+      "avg_pct": 143.1,
+      "avg_sec": 28
     }
   },
   {
@@ -4609,7 +4614,7 @@
         "view": 62,
         "like": 0,
         "comment": 1,
-        "age_days": 2.83
+        "age_days": 3.37
       },
       "1d": {
         "view": 61,
@@ -4623,8 +4628,8 @@
       }
     },
     "retention": {
-      "views": 61,
-      "avg_pct": 84,
+      "views": 65,
+      "avg_pct": 82.5,
       "avg_sec": 18
     }
   },
@@ -4699,7 +4704,7 @@
         "view": 28,
         "like": 0,
         "comment": 1,
-        "age_days": 2.33
+        "age_days": 2.87
       },
       "1d": {
         "view": 24,
@@ -4713,9 +4718,9 @@
       }
     },
     "retention": {
-      "views": 4,
-      "avg_pct": 169.5,
-      "avg_sec": 32
+      "views": 26,
+      "avg_pct": 84.4,
+      "avg_sec": 16
     }
   },
   {
@@ -4793,7 +4798,7 @@
         "view": 46,
         "like": 0,
         "comment": 1,
-        "age_days": 2.08
+        "age_days": 2.62
       },
       "1d": {
         "view": 35,
@@ -4805,6 +4810,11 @@
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 30,
+      "avg_pct": 62.4,
+      "avg_sec": 15
     }
   },
   {
@@ -4860,16 +4870,26 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 12,
+        "view": 18,
         "like": 0,
         "comment": 1,
-        "age_days": 1.83
+        "age_days": 2.37
       },
       "1d": {
         "view": 12,
         "like": 0,
         "comment": 1
+      },
+      "2d": {
+        "view": 18,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 8,
+      "avg_pct": 0,
+      "avg_sec": 0
     }
   },
   {
@@ -4932,16 +4952,21 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 42,
+        "view": 45,
         "like": 0,
         "comment": 1,
-        "age_days": 1.33
+        "age_days": 1.87
       },
       "1d": {
         "view": 41,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 11,
+      "avg_pct": 29.1,
+      "avg_sec": 6
     }
   },
   {
@@ -5009,10 +5034,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 46,
+        "view": 49,
         "like": 0,
         "comment": 0,
-        "age_days": 1.08
+        "age_days": 1.62
       },
       "1d": {
         "view": 46,
@@ -5085,10 +5110,15 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 64,
-        "like": 0,
+        "view": 134,
+        "like": 2,
         "comment": 1,
-        "age_days": 0.83
+        "age_days": 1.37
+      },
+      "1d": {
+        "view": 134,
+        "like": 2,
+        "comment": 1
       }
     }
   },
@@ -5164,10 +5194,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 124,
+        "view": 248,
         "like": 0,
         "comment": 1,
-        "age_days": 0.33
+        "age_days": 0.87
       }
     }
   },
@@ -5243,10 +5273,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 3,
+        "view": 21,
         "like": 0,
         "comment": 1,
-        "age_days": 0.08
+        "age_days": 0.62
       }
     }
   },
@@ -5319,6 +5349,81 @@
     "hook_score": 50.6,
     "voice": "af_heart",
     "music": "Defiance",
+    "style": "reel-v1",
+    "stats": {
+      "latest": {
+        "view": 69,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.37
+      }
+    }
+  },
+  {
+    "date": "2026-12-14T02:56",
+    "title": "Why Japan Banned Its Popular Princess 🇯🇵",
+    "links": [
+      "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress"
+    ],
+    "video_id": "rsB9xvO_N4w",
+    "publish_at": "2026-12-14T06:00:00Z",
+    "slot": "2026-12-14T06:00:00Z",
+    "category": "world",
+    "hook": "A new law in Japan bans Princess Aiko from becoming empress.",
+    "words": 62,
+    "seconds": 24.6,
+    "demand": {
+      "query": "Japan princess succession law",
+      "videos": 10,
+      "views": 39518,
+      "top": 37547
+    },
+    "editor_rank": 3,
+    "contest": {
+      "titles": [
+        [
+          26.0,
+          "New Japan princess succession law sparks outrage"
+        ],
+        [
+          26.0,
+          "Japan princess succession law: Why she's banned"
+        ],
+        [
+          26.0,
+          "Japan princess succession law blocked 🇯🇵"
+        ],
+        [
+          24.5,
+          "Why Japan's princess succession law bans her"
+        ],
+        [
+          24.5,
+          "Japan princess succession law sparks protests"
+        ]
+      ],
+      "hooks": [
+        [
+          27.3,
+          "Japan allows adopting distant male relatives instead of letting Princess Aiko rule."
+        ],
+        [
+          26.95,
+          "120,000 signatures couldn't stop a new law banning Japan's princess from ruling."
+        ],
+        [
+          25.91,
+          "Over 120,000 people protested a new law banning Princess Aiko from becoming empress."
+        ],
+        [
+          23.19,
+          "A new law in Japan bans Princess Aiko from becoming empress."
+        ]
+      ]
+    },
+    "hook_score": 42.2,
+    "voice": "am_michael",
+    "music": "Familiar Roads",
     "style": "reel-v1"
   }
 ]
