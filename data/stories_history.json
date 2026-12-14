@@ -1015,5 +1015,14 @@
   "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
   "headline": "AI agents are inventing their own secret languages",
   "media_id": "18085029359735340"
+ },
+ {
+  "slot": "2026-12-14T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-14T11:48+00:00",
+  "title": "Anthropic boss says 'we don't know how' AI models work",
+  "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+  "headline": "AI developers don't know how their own models work",
+  "media_id": "18121720853149505"
  }
 ]
