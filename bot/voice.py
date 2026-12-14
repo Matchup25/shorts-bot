@@ -1,5 +1,15 @@
-"""Agent 5a – the narrator: free, open-source Kokoro voice (runs on the GitHub server)."""
+"""Agent 5a – the narrator.
+
+Since Dec 14 2026 the Shorts use a natural, human-sounding voice from Google Gemini (text-to-speech, free daily
+allowance on the GEMINI_API_KEY the bot already has), read in a tone that fits the story ("mood": mysterious,
+tense, full of wonder...). ONE request per video: the whole script is read in one go, then cut into scenes at the
+pauses between paragraphs. If Gemini is not available (daily allowance used up, busy, any error, or a result that
+does not look right) the free open-source Kokoro voice is used, as before, so a video is never lost.
+"""
+import os
 import re
+import subprocess
+import time
 
 import numpy as np
 
@@ -8,6 +18,22 @@ from .util import MODELS, log
 SR = 24000
 GAP = 0.1  # seconds of silence between scenes (tight, steady cadence)
 TAIL = 0.35  # silence after the last sentence: short, so the Short loops straight back into the hook
+
+# How the narrator should sound for each mood the writer picks (see brain.MOODS).
+MOOD_DIRECTION = {
+    "mystery": "hushed, intriguing and a little mysterious, like a documentary narrator revealing a secret",
+    "tension": "tense and urgent but controlled, like the narrator of a thriller trailer",
+    "dramatic": "serious and gripping, putting real weight on the key facts",
+    "epic": "grand and powerful, building excitement towards the payoff",
+    "wonder": "amazed and curious, full of wonder at how strange the world is",
+    "uplifting": "warm, bright and genuinely positive",
+    "tech": "crisp, modern and confident",
+    "somber": "calm, respectful and serious",
+    "playful": "light, playful and amused, with a smile in the voice",
+}
+DEFAULT_GEMINI_VOICES = ["Charon", "Kore", "Enceladus", "Sulafat", "Algenib", "Despina"]
+LAST_VOICE: dict = {}   # what the last narrate_best() used: {"engine": "gemini"|"kokoro", "voice": ..., "model": ...}
+_TTS_STATE = {"daily_out": False}
 
 
 def _speech_bounds(samples: np.ndarray, threshold: float = 0.012) -> tuple:
@@ -69,3 +95,216 @@ def narrate(scenes: list, voice: str, speed: float, gap: float = GAP, tail: floa
     peak = float(np.max(np.abs(audio))) or 1.0
     audio = (audio / peak * 0.89).astype(np.float32)
     return audio, timings, words
+
+
+# ---------------------------------------------------------------------------------------------- Gemini voice
+def _tts_models(client, cfg: dict) -> list:
+    """Gemini text-to-speech models: the ones in config first, then any other TTS model the key can use
+    (newest flash first; pro last, as it usually has no free allowance)."""
+    wanted = [m for m in ((cfg.get("tts") or {}).get("gemini_models") or []) if m]
+    found = []
+    try:
+        for m in client.models.list():
+            name = m.name.replace("models/", "")
+            if "tts" in name.lower():
+                found.append(name)
+    except Exception as exc:
+        log(f"    could not list the Gemini voice models: {str(exc)[:100]}")
+
+    def rank(name):
+        nums = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", name)[:1]] or [0.0]
+        return ("pro" in name, -nums[0], "preview" in name)
+    return list(dict.fromkeys(wanted + sorted(found, key=rank)))[:4]
+
+
+def _scene_weights(text: str) -> float:
+    """Rough speaking time of a text (same weights as _word_times)."""
+    total = 0.0
+    for w in text.split():
+        core = re.sub(r"[^\w]", "", w)
+        total += max(len(core), 2) + 1.2 + (2.5 if re.search(r"[,;:]$", w) else 4.0 if re.search(r"[.!?]$", w) else 0)
+    return total
+
+
+def _silences(samples: np.ndarray, min_len: float = 0.12) -> tuple:
+    """Pauses inside the speech: list of (start, end) in seconds, plus where speech starts and ends."""
+    env = np.abs(samples)
+    win = int(SR * 0.02)
+    smooth = np.convolve(env, np.ones(win) / win, mode="same")
+    loud = smooth > max(0.012, 0.03 * float(np.max(smooth) or 1.0))
+    idx = np.where(loud)[0]
+    if not len(idx):
+        return [], 0.0, len(samples) / SR
+    first, last = idx[0], idx[-1]
+    out, run = [], None
+    for i in range(first, last):
+        if not loud[i]:
+            run = i if run is None else run
+        elif run is not None:
+            if (i - run) / SR >= min_len:
+                out.append((run / SR, i / SR))
+            run = None
+    return out, first / SR, last / SR
+
+
+def _split_points(samples: np.ndarray, scenes: list) -> list | None:
+    """Where one scene ends and the next begins: the longest pause near where each boundary is expected."""
+    pauses, s0, s1 = _silences(samples)
+    weights = [_scene_weights(sc["narration"]) for sc in scenes]
+    total = sum(weights) or 1.0
+    mean_len = (s1 - s0) / len(scenes)
+    cuts, done, prev = [], 0.0, s0
+    for w in weights[:-1]:
+        done += w
+        expected = s0 + (s1 - s0) * done / total
+        window = [p for p in pauses if p[0] > prev + 0.3 and abs((p[0] + p[1]) / 2 - expected) < 0.45 * mean_len]
+        if not window:
+            return None
+        best = max(window, key=lambda p: (p[1] - p[0]) - 0.15 * abs((p[0] + p[1]) / 2 - expected))
+        cut = (best[0] + best[1]) / 2
+        cuts.append(cut)
+        prev = cut
+    return cuts
+
+
+def _speed_up(samples: np.ndarray, factor: float) -> np.ndarray:
+    """Faster speech with the same pitch (ffmpeg atempo)."""
+    if factor <= 1.01:
+        return samples
+    res = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                          "-filter:a", f"atempo={factor:.3f}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                         input=samples.astype(np.float32).tobytes(), capture_output=True, check=True)
+    return np.frombuffer(res.stdout, np.float32).copy()
+
+
+def _gemini_audio(client, model: str, voice: str, prompt: str) -> np.ndarray:
+    from google.genai import types
+    resp = client.models.generate_content(
+        model=model, contents=prompt,
+        config=types.GenerateContentConfig(
+            response_modalities=["AUDIO"],
+            speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
+                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice)))))
+    part = next(p for p in resp.candidates[0].content.parts if getattr(p, "inline_data", None))
+    data, mime = part.inline_data.data, (part.inline_data.mime_type or "")
+    rate = int((re.search(r"rate=(\d+)", mime) or [None, SR])[1])
+    pcm = np.frombuffer(data, dtype="<i2").astype(np.float32) / 32768.0
+    if rate != SR:
+        n = int(len(pcm) * SR / rate)
+        pcm = np.interp(np.linspace(0, len(pcm) - 1, n), np.arange(len(pcm)), pcm).astype(np.float32)
+    return pcm
+
+
+def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = GAP, tail: float = TAIL):
+    """The Gemini voice, or None when it cannot be used right now (the caller then uses Kokoro)."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    tcfg = cfg.get("tts") or {}
+    if not key or tcfg.get("engine", "gemini") != "gemini" or _TTS_STATE["daily_out"]:
+        return None
+    from google import genai
+    client = genai.Client(api_key=key)
+    direction = MOOD_DIRECTION.get(mood) or MOOD_DIRECTION["mystery"]
+    script = "\n\n".join(sc["narration"].replace("—", ", ").replace("–", ", ") for sc in scenes)
+    prompt = (f"Read the following script aloud as a captivating storyteller narrating a short documentary video. "
+              f"Tone: {direction}. Sound completely natural and human, never like someone reading a text: vary "
+              "your pitch and pace, lean on the key words and numbers, keep a brisk and engaging pace. Pause for "
+              "a full second between paragraphs (only there). Say exactly these words and nothing else:\n\n" + script)
+    n_words = sum(len(sc["narration"].split()) for sc in scenes)
+    for model in _tts_models(client, cfg):
+        for attempt in range(2):
+            try:
+                pcm = _gemini_audio(client, model, voice, prompt)
+            except Exception as exc:
+                msg = str(exc)
+                if "PerDay" in msg or "per day" in msg.lower() or "limit: 0" in msg:
+                    log(f"    {model}: daily allowance used up")
+                    break
+                if "404" in msg or "NOT_FOUND" in msg or "not supported" in msg.lower():
+                    break
+                log(f"    {model} not available ({msg[:90]})")
+                if attempt == 0 and ("429" in msg or "503" in msg or "UNAVAILABLE" in msg):
+                    time.sleep(25)
+                    continue
+                break
+            peak = float(np.max(np.abs(pcm))) if len(pcm) else 0.0
+            if peak < 0.01:
+                log(f"    {model}: empty audio")
+                break
+            pcm = pcm / peak * 0.9
+            _, s0, s1 = _silences(pcm)
+            speech = s1 - s0
+            rate = n_words / max(speech, 0.1)
+            if not 1.6 <= rate <= 4.2:   # far too long or too short: not the script as written
+                log(f"    {model}: the reading does not match the script ({rate:.1f} words/s), not used")
+                break
+            target = float(tcfg.get("words_per_second", 2.75))
+            factor = min(float(tcfg.get("max_speedup", 1.15)), target / rate)
+            try:
+                pcm = _speed_up(pcm, factor)
+            except Exception as exc:
+                log(f"    speed-up skipped: {exc}")
+            cuts = _split_points(pcm, scenes)
+            if cuts is None:
+                log(f"    {model}: could not find the pauses between scenes, not used")
+                break
+            bounds = [0.0] + cuts + [len(pcm) / SR]
+            # every scene must take about as long as its words need: otherwise a cut is in the wrong place
+            per = [(bounds[k + 1] - bounds[k]) / max(_scene_weights(sc["narration"]), 1.0) for k, sc in enumerate(scenes)]
+            mid = sorted(per)[len(per) // 2]
+            if any(not 0.55 * mid <= x <= 1.8 * mid for x in per):
+                log(f"    {model}: the scenes do not line up with the pauses, not used")
+                break
+            pieces, timings, words = [np.zeros(int(SR * 0.08), dtype=np.float32)], [], []
+            cursor = 0.08
+            for i, scene in enumerate(scenes):
+                seg = pcm[int(bounds[i] * SR):int(bounds[i + 1] * SR)]
+                a, b = _speech_bounds(seg)
+                clip = seg[a:b].astype(np.float32)
+                dur = len(clip) / SR
+                if dur < 0.4:
+                    log(f"    {model}: scene {i + 1} came out empty, not used")
+                    return None
+                timings.append({"start": cursor, "end": cursor + dur})
+                words.append(_word_times(scene["narration"], cursor + 0.03, cursor + dur - 0.05))
+                pieces.append(clip)
+                pause = gap if i < len(scenes) - 1 else tail
+                pieces.append(np.zeros(int(SR * pause), dtype=np.float32))
+                cursor += dur + pause
+                log(f"  scene {i + 1}: {dur:.1f}s of speech")
+            audio = np.concatenate(pieces)
+            audio = (audio / (float(np.max(np.abs(audio))) or 1.0) * 0.89).astype(np.float32)
+            LAST_VOICE.clear()
+            LAST_VOICE.update({"engine": "gemini", "voice": voice, "model": model, "mood": mood,
+                               "speedup": round(max(1.0, factor), 2)})
+            log(f"  Gemini voice {voice} ({model}, {mood}, speed x{max(1.0, factor):.2f})")
+            return audio, timings, words
+    _TTS_STATE["daily_out"] = True   # don't spend more time on it in this run
+    return None
+
+
+def pick_gemini_voice(cfg: dict, n: int) -> str:
+    voices = (cfg.get("tts") or {}).get("gemini_voices") or DEFAULT_GEMINI_VOICES
+    forced = os.environ.get("GEMINI_VOICE_OVERRIDE", "").strip()
+    return forced or voices[n % len(voices)]
+
+
+def narrate_best(scenes: list, kokoro_voice: str, speed: float, cfg: dict, mood: str = "", n: int = 0) -> tuple:
+    """Gemini's human-sounding voice when available, otherwise Kokoro (never fails because of Gemini)."""
+    try:
+        res = narrate_gemini(scenes, pick_gemini_voice(cfg, n), mood or "mystery", cfg)
+        if res:
+            return res
+    except Exception as exc:
+        log(f"  Gemini voice not used ({str(exc)[:120]})")
+    log(f"  voice: Kokoro {kokoro_voice} (fallback)")
+    res = narrate(scenes, kokoro_voice, speed)
+    LAST_VOICE.clear()
+    LAST_VOICE.update({"engine": "kokoro", "voice": kokoro_voice})
+    return res
+
+
+def voice_label() -> str:
+    """For data/history.json: 'gemini:Charon' or the Kokoro voice name."""
+    if LAST_VOICE.get("engine") == "gemini":
+        return f"gemini:{LAST_VOICE['voice']}"
+    return LAST_VOICE.get("voice", "")

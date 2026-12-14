@@ -32,6 +32,11 @@ EXPLAINER_STYLE = (", stylised 3D animation still like a high-end 'How It's Made
                    "object, clean cutaway or close-up view, crisp soft studio lighting, subtle depth of field, "
                    "vertical 9:16 composition, absolutely no text, no letters, no numbers, no labels, no watermark, "
                    "no logos")
+# World Explained (Dec 14 2026): one consistent, moody cinematic look for every AI picture
+CINEMATIC_STYLE = (", cinematic film still, moody atmospheric lighting, volumetric light, deep shadows, rich teal "
+                   "and amber colour grade, subtle film grain, shallow depth of field, the subject large in the centre "
+                   "of a vertical composition, highly detailed, photorealistic, no text, no letters, no watermark, "
+                   "no logos")
 # for real news events: clearly an illustration, never a fake "photo" of what happened
 AI_STYLE_EDITORIAL = (", symbolic editorial illustration, painterly digital art, not photorealistic, "
                       "no recognisable people, no text, no letters, no watermark, no logos")
@@ -547,15 +552,42 @@ def _media_score(path: str, media: dict) -> float:
         return 0.0
 
 
+def _thumb(path: str, media: dict) -> bytes | None:
+    """A small JPEG still of a candidate, for the AI picture check."""
+    try:
+        if media.get("type") == "video":
+            frame = path + ".t.jpg"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.2", "-i", path, "-frames:v", "1", frame],
+                           check=False, timeout=60)
+            img = Image.open(frame).convert("RGB")
+            os.remove(frame)
+        else:
+            img = Image.open(path).convert("RGB")
+        img.thumbnail((360, 640))
+        buf = io.BytesIO()
+        img.save(buf, "JPEG", quality=78)
+        return buf.getvalue()
+    except Exception:
+        return None
+
+
 def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None = None,
            editorial: bool = False, place: dict | None = None, allow_plain: bool = True,
            second: bool = False, look3d: bool = False, extra: bool = False,
-           motion3d: bool = False, best_first: bool = False) -> list:
+           motion3d: bool = False, best_first: bool = False,
+           vet=None, ai_first: bool = False, ai_style: str | None = None, map_fallback: dict | None = None) -> list:
     """Return one media description per scene; files are saved in run_dir.
     With second=True each scene also gets up to two more, different stock clips ("alt", "alt2") when found,
     so the animation can cut to a new shot about every 2 seconds.
     motion3d=True turns photos into moving "3D photo" clips (bot/depth3d.py).
-    best_first=True: for the opening scene up to three candidates are found and the most eye-catching wins."""
+    best_first=True: for the opening scene up to three candidates are found and the most eye-catching wins.
+
+    Documentary mode (Dec 14 2026):
+    vet=brain.pick_visuals: up to three candidates per scene are found, an AI looks at a still of each and keeps
+      only those that really show what the narration says (the second one that fits becomes the second shot).
+      When none fits: a map of map_fallback (the story's place), else a clearly-illustrative AI picture, else the
+      first candidate. The script's scene is changed to a map scene in the first case.
+    ai_first=True: an AI picture in ai_style (cinematic) is made first for every scene (World Explained)."""
     used = used if used is not None else set()
     style = AI_STYLE_EDITORIAL if editorial else AI_STYLE
     place_words = None
@@ -563,7 +595,49 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
         label = f"{place.get('label', '')} {place.get('country', '')}".lower().replace(",", " ")
         place_words = {w for w in label.split() if len(w) > 2}
     out = []
+    pending = {}   # documentary mode: scene index -> candidates waiting for the AI picture check
     space = script["category"] in {"space", "science"}
+
+    def finish(i: int, media: dict | None, vis: dict, base: str, alts_done: bool = False):
+        """Turn photos into moving shots, find more shots, set the file paths (or None: globe card)."""
+        footage = vis.get("footage") or vis.get("query") or ""
+        if media and motion3d and media.get("type") == "image" and media.get("credit"):
+            from . import depth3d
+            w, h = (1920, 1080) if ORIENTATION["value"] == "landscape" else (1080, 1920)
+            clip = depth3d.make_clip(base + ".jpg", base + ".mp4", seconds=8, size=(w, h), seed=i)
+            if clip:
+                media = {**media, **clip, "photo3d": True}
+                log(f"  scene {i + 1}: photo turned into a moving 3D shot")
+        if not media and not allow_plain:
+            log(f"  scene {i + 1}: nothing suitable, the globe card is used instead")
+            return None
+        if not media:
+            log(f"  scene {i + 1}: plain background")
+            media = plain_background(base + ".jpg", i)
+        ext = ".mp4" if media["type"] == "video" else ".jpg"
+        media["src"] = f"run/{prefix}{i + 1}{ext}"
+        if alts_done:
+            return media
+        if second and look3d and media.get("type") == "image" and vis.get("ai_prompt2"):
+            alt = ai_image(vis["ai_prompt2"], base + "b.jpg", EXPLAINER_STYLE)
+            if alt:
+                alt["src"] = f"run/{prefix}{i + 1}b.jpg"
+                media["alt"] = alt
+                log(f"  scene {i + 1}: second 3D view made")
+        elif second and any(k in media.get("credit", "") for k in ("Pixabay", "Pexels")):  # stock clip: more shots
+            alt_q = vis.get("footage2") or footage
+            for key, suffix in (("alt", "b"), ("alt2", "c")):
+                path = base + suffix + ".mp4"
+                alt = (pixabay_video(alt_q, path, used, place_words) or pexels_video(alt_q, path, used)
+                       or (pixabay_video(footage, path, used, place_words) if alt_q != footage else None)
+                       or (pexels_video(footage, path, used) if alt_q != footage else None))
+                if not alt:
+                    break
+                alt["src"] = f"run/{prefix}{i + 1}{suffix}.mp4"
+                media[key] = alt
+                log(f"  scene {i + 1}: {'second' if key == 'alt' else 'third'} shot found")
+        return media
+
     for i, sc in enumerate(script["scenes"]):
         vis = sc["visual"]
         footage = vis.get("footage") or vis.get("query") or ""
@@ -573,6 +647,12 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
             out.append(None)
             continue
         base = os.path.join(run_dir, f"{prefix}{i + 1}")
+        if ai_first and prompt:   # World Explained: one cinematic AI picture per scene, real archives as a fallback
+            media = ai_image(prompt, base + ".jpg", ai_style or CINEMATIC_STYLE)
+            if media:
+                log(f"  scene {i + 1}: AI picture (cinematic)")
+                out.append(finish(i, media, vis, base, alts_done=True))
+                continue
         steps = []
         if space and nasa_q:
             steps.append(("NASA", lambda: nasa_image(nasa_q, base + ".jpg", used)))
@@ -599,6 +679,29 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
         ]
         if space:  # NASA pictures only make sense for space and science stories
             steps.append(("NASA", lambda: nasa_image(nasa_q or footage, base + ".jpg", used, min_score=0.6)))
+        if vet is not None and not look3d:
+            # documentary mode: collect up to three real candidates, the AI picks after all scenes are collected
+            cands = []
+            for name, step in steps:
+                if "AI" in name or "3D" in name:
+                    continue
+                try:
+                    m = step()
+                except Exception as exc:
+                    log(f"    {name} failed: {str(exc)[:80]}")
+                    m = None
+                if not m:
+                    continue
+                ext = ".mp4" if m["type"] == "video" else ".jpg"
+                cand = f"{base}.c{len(cands)}{ext}"
+                os.replace(base + ext, cand)
+                cands.append((name, m, cand, ext))
+                if len(cands) >= 3:
+                    break
+            log(f"  scene {i + 1}: {len(cands)} candidates ({', '.join(c[0] for c in cands) or 'none'})")
+            pending[i] = cands
+            out.append(None)
+            continue
         media = None
         if best_first and i == 0:
             # the first second decides if people keep watching: try several sources, keep the best looking
@@ -628,39 +731,55 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
                 if media:
                     log(f"  scene {i + 1}: {name}")
                     break
-        if media and motion3d and media.get("type") == "image" and media.get("credit"):
-            from . import depth3d
-            w, h = (1920, 1080) if ORIENTATION["value"] == "landscape" else (1080, 1920)
-            clip = depth3d.make_clip(base + ".jpg", base + ".mp4", seconds=8, size=(w, h), seed=i)
-            if clip:
-                media = {**media, **clip, "photo3d": True}
-                log(f"  scene {i + 1}: photo turned into a moving 3D shot")
-        if not media and not allow_plain:
-            log(f"  scene {i + 1}: nothing suitable, the globe card is used instead")
-            out.append(None)
-            continue
-        if not media:
-            log(f"  scene {i + 1}: plain background")
-            media = plain_background(base + ".jpg", i)
-        ext = ".mp4" if media["type"] == "video" else ".jpg"
-        media["src"] = f"run/{prefix}{i + 1}{ext}"
-        if second and look3d and media.get("type") == "image" and vis.get("ai_prompt2"):
-            alt = ai_image(vis["ai_prompt2"], base + "b.jpg", EXPLAINER_STYLE)
-            if alt:
-                alt["src"] = f"run/{prefix}{i + 1}b.jpg"
-                media["alt"] = alt
-                log(f"  scene {i + 1}: second 3D view made")
-        elif second and any(k in media.get("credit", "") for k in ("Pixabay", "Pexels")):  # stock clip: more shots
-            alt_q = vis.get("footage2") or footage
-            for key, suffix in (("alt", "b"), ("alt2", "c")):
-                path = base + suffix + ".mp4"
-                alt = (pixabay_video(alt_q, path, used, place_words) or pexels_video(alt_q, path, used)
-                       or (pixabay_video(footage, path, used, place_words) if alt_q != footage else None)
-                       or (pexels_video(footage, path, used) if alt_q != footage else None))
-                if not alt:
-                    break
-                alt["src"] = f"run/{prefix}{i + 1}{suffix}.mp4"
-                media[key] = alt
-                log(f"  scene {i + 1}: {'second' if key == 'alt' else 'third'} shot found")
-        out.append(media)
+        out.append(finish(i, media, vis, base))
+
+    if pending:
+        thumbs = {i: [(c, _thumb(c[2], c[1])) for c in cands] for i, cands in pending.items()}
+        thumbs = {i: [(c, t) for c, t in lst if t] for i, lst in thumbs.items()}
+        options = [[(c[0], t) for c, t in thumbs.get(i, [])] for i in range(len(script["scenes"]))]
+        try:
+            picks = vet(script["scenes"], options)
+        except Exception as exc:
+            log(f"  picture check failed ({str(exc)[:100]}), keeping the first candidates")
+            picks = [list(range(len(o))) for o in options]
+        map_used = [sc["visual"].get("kind") == "map" for sc in script["scenes"]]
+        for i, cands in sorted(pending.items()):
+            sc = script["scenes"][i]
+            vis = sc["visual"]
+            base = os.path.join(run_dir, f"{prefix}{i + 1}")
+            ok = [thumbs[i][k][0] for k in (picks[i] if i < len(picks) else []) if k < len(thumbs[i])]
+            media = None
+            if ok:
+                name, media, cand, ext = ok[0]
+                os.replace(cand, base + ext)
+                log(f"  scene {i + 1}: {name} (checked: it shows the narration)")
+                if len(ok) > 1 and second:
+                    name2, alt, cand2, ext2 = ok[1]
+                    os.replace(cand2, base + "b" + ext2)
+                    alt["src"] = f"run/{prefix}{i + 1}b{ext2}"
+                    media["alt"] = alt
+                    log(f"  scene {i + 1}: second shot: {name2}")
+            else:
+                near_map = any(map_used[j] for j in (i - 1, i + 1) if 0 <= j < len(map_used))
+                if (map_fallback and i > 0 and vis.get("kind") == "media" and not near_map
+                        and not any(map_used)):
+                    sc["visual"] = {**vis, "kind": "map", "place": dict(map_fallback)}
+                    map_used[i] = True
+                    log(f"  scene {i + 1}: no picture fits, an animated map of {map_fallback.get('label')} instead")
+                else:
+                    prompt = vis.get("ai_prompt") or ""
+                    media = ai_image(prompt, base + ".jpg", AI_STYLE_EDITORIAL) if prompt else None
+                    if media:
+                        log(f"  scene {i + 1}: no real picture fits, an illustration instead")
+                    elif cands:
+                        name, media, cand, ext = cands[0]
+                        os.replace(cand, base + ext)
+                        log(f"  scene {i + 1}: no picture fits, keeping {name}")
+            for c in cands:
+                if os.path.exists(c[2]):
+                    os.remove(c[2])
+            if sc["visual"].get("kind") == "map":
+                out[i] = None
+            else:
+                out[i] = finish(i, media, vis, base, alts_done=True)
     return out

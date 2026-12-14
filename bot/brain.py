@@ -8,6 +8,12 @@ from . import polish
 from .util import env, log
 
 CATEGORIES = ["science", "space", "tech", "world", "business", "health", "nature", "weird", "culture", "education", "explained"]
+# The feeling of a story: sets the narrator's tone (bot/voice.py) and the background music (bot/assemble.py).
+MOODS = ["mystery", "tension", "dramatic", "epic", "wonder", "uplifting", "tech", "somber", "playful"]
+MOOD_RULE = f"""- "mood": the feeling of the story, one of {MOODS}. It sets the narrator's tone and the music. Prefer
+  "mystery" or "tension" when the story has an open question, a secret, a surprise or danger; "somber" for deaths,
+  disasters and victims (never "playful" or "epic" there); "wonder" for discoveries and nature; "tech" for
+  technology; "uplifting" only for clearly good news."""
 
 # Storytelling rhythm modelled on a viral faceless reel the channel owner chose as the reference (Dec 2026):
 # hook -> twist on a black screen -> promise -> one fact per short sentence -> re-hook -> payoff that loops.
@@ -317,7 +323,12 @@ RULES
     or for 1-2 scenes with a striking number from the sources:
     {{"kind": "stat", "value": "<number only, e.g. 113>", "unit": "<short unit, e.g. days per orbit>",
      "footage": "...", "ai_prompt": "...", "nasa": "..."}}
-  Make every scene look different (different places, scales, colours).
+    or, when WHERE it happened matters (never scene 1), at most 1 scene with an animated map of the place:
+    {{"kind": "map", "place": {{"label": "<short place label, e.g. Kerala, India>", "country": "<English country name>",
+     "lat": <latitude>, "lon": <longitude>}}}}
+  Make every scene look different (different places, scales, colours). The footage of a scene must show what its
+  narration is about (the object, the place, the action), like a documentary: the viewer should never wonder why
+  that picture is there. Prefer one clear subject over a generic mood shot.
   Footage must never show the WRONG place: if the story is about a specific country or city, either name it in the
   search ("seoul city night") or choose neutral close-ups (hands on phone, exam paper, microphone, documents).
   Use simple, literal, filmable words that a stock video site would tag, not abstract ideas.
@@ -330,13 +341,17 @@ RULES
 - "question": one short open question for the comments that invites viewers to share their view or experience
   about this story (max 15 words). Neutral: never take a side on politics, never mock anyone, no yes/no about
   guilt or tragedy. Example: "Would you trust an AI to check your exam answers?"
+{MOOD_RULE}
+- "place": where the story happens, {{"label": "<short label>", "country": "<English country name>", "lat": <latitude>,
+  "lon": <longitude>}}, or null when there is no single place (e.g. a global tech story).
 - "claims": list every factual claim used in the narration and title.
 
 SOURCES
 {source_block}
 
 Return JSON:
-{{"title": "...", "category": "...", "scenes": [{{"narration": "...", "headline": "...", "punch": "...", "visual": {{...}}}}],
+{{"title": "...", "category": "...", "mood": "...", "place": {{...}} or null,
+ "scenes": [{{"narration": "...", "headline": "...", "punch": "...", "visual": {{...}}}}],
  "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "claims": ["..."]}}"""
         script = self.ask(prompt, temperature=0.8)
         return _normalise_script(script)
@@ -649,7 +664,9 @@ RULES
               'Wembley Stadium', 'Harald Bluetooth runestone' (never a living person)>",
    "footage": "<2-3 common words a stock video site has, e.g. 'baltic sea coast', 'old treaty document', 'border crossing'>",
    "footage2": "<a DIFFERENT 2-3 word stock search for a second shot>",
-   "ai_prompt": "<one sentence for a realistic illustrative image, no text, no real people's faces, no flags with errors>",
+   "ai_prompt": "<one vivid sentence for a cinematic film still that shows exactly this scene's subject (the object,
+              place or moment the narration talks about), historically accurate details, atmospheric light; no
+              text, no real people's faces, no flags with errors>",
    "nasa": ""}}
   or for 1 scene with a striking number from the sources:
    {{"kind": "stat", "value": "<number only>", "unit": "<short unit>", "footage": "...", "ai_prompt": "...", "nasa": ""}}
@@ -666,13 +683,15 @@ RULES
   year, a Latin name or a technical term nobody can guess, and never a yes/no "Would you...?" question.
 - "answer": the correct answer to the question in a few words, stated in the sources (we reply to viewers' guesses
   with it), or "" if the question has no single right answer.
+{MOOD_RULE}
 - "claims": every factual claim used in the narration and title.
 
 SOURCES
 {source_block}
 
 Return JSON:
-{{"title": "...", "category": "explained", "scenes": [{{"narration": "...", "headline": "...", "punch": "...", "visual": {{...}}}}],
+{{"title": "...", "category": "explained", "mood": "...",
+ "scenes": [{{"narration": "...", "headline": "...", "punch": "...", "visual": {{...}}}}],
  "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "answer": "...", "claims": ["..."]}}"""
         raw = self.ask(prompt, temperature=0.7)
         for sc in raw.get("scenes", []) if isinstance(raw, dict) else []:
@@ -682,6 +701,61 @@ Return JSON:
         script = _normalise_script(raw)
         script["category"] = "explained"
         return script
+
+    def pick_visuals(self, scenes: list, options: list) -> list:
+        """Documentary check (Dec 14 2026): an AI looks at a frame of every candidate picture and keeps, for each
+        scene, the ones that really show what the narration says. options[i] is a list of (label, jpeg bytes) for
+        scene i (empty for scenes without candidates). Returns, per scene, the indexes of the fitting candidates,
+        best first ([] when none fits). One request for the whole video; on any problem the original order is kept."""
+        from google.genai import types
+        keep_all = [list(range(len(o))) for o in options]
+        parts, lines = [], []
+        for i, (sc, opts) in enumerate(zip(scenes, options)):
+            if not opts:
+                continue
+            lines.append(f'SCENE {i + 1}: "{sc["narration"]}" (on screen: {sc.get("headline", "")})')
+            for k, (label, jpeg) in enumerate(opts):
+                parts.append(types.Part.from_text(text=f"Scene {i + 1}, picture {k + 1} ({label}):"))
+                parts.append(types.Part.from_bytes(data=jpeg, mime_type="image/jpeg"))
+        if not parts:
+            return keep_all
+        prompt = ("You are the picture editor of a documentary-style YouTube Short. For each scene below you get "
+                  "the narration and a few candidate pictures (stills of stock clips or photos). Keep only the "
+                  "pictures that clearly SHOW what the narration of that scene talks about (the object, place, animal, "
+                  "action or event), so the viewer immediately understands why they are on screen. Reject pictures of "
+                  "the wrong place or country, wrong era, wrong animal or object, unrelated generic people, visible "
+                  "logos or watermarks, text-heavy images, and ugly or blurry frames. Order the kept pictures from "
+                  "best to worst; for scene 1 the most striking, eye-catching one comes first. Return an empty list "
+                  "for a scene when none fits.\n\n" + "\n".join(lines) + "\n\nReturn JSON: {\"choices\": "
+                  "[{\"scene\": <number>, \"keep\": [<picture numbers, best first>], \"why\": \"<5 words>\"}]}")
+        try:
+            data = self._ask_gemini([prompt] + parts, temperature=0.1, patience=150)
+            choices = {int(c.get("scene", 0)): c for c in data.get("choices", []) if isinstance(c, dict)}
+            out = []
+            for i, opts in enumerate(options):
+                c = choices.get(i + 1)
+                if not opts:
+                    out.append([])
+                elif c is None:
+                    out.append(list(range(len(opts))))
+                else:
+                    keep = c.get("keep") if isinstance(c.get("keep"), list) else []
+                    idx = []
+                    for k in keep:
+                        try:
+                            k = int(k) - 1
+                        except (TypeError, ValueError):
+                            continue
+                        if 0 <= k < len(opts) and k not in idx:
+                            idx.append(k)
+                    out.append(idx)
+            log("  picture check: " + "; ".join(
+                f"scene {i + 1}: " + (f"kept {[k + 1 for k in out[i]]}" if out[i] else "none fits")
+                + f" ({(choices.get(i + 1) or {}).get('why', '')})" for i in range(len(options)) if options[i]))
+            return out
+        except Exception as exc:
+            log(f"  picture check skipped ({str(exc)[:120]})")
+            return keep_all
 
     def choose_hashtags(self, script: dict, candidates: list, trends: list, n: int = 12) -> list:
         prompt = f"""Pick hashtags for this YouTube Short. Title: "{script['title']}". Topic: {script['description']}
@@ -768,7 +842,33 @@ def _normalise_script(script: dict) -> dict:
     if len(scenes) < 3:
         raise ValueError("script has too few scenes")
     category = str(script.get("category", "world")).lower()
+    mood = str(script.get("mood") or "").strip().lower()
+    place = script.get("place") if isinstance(script.get("place"), dict) else None
+    if place:
+        try:
+            place = {"label": str(place.get("label") or place.get("country") or "").strip()[:40],
+                     "country": str(place.get("country") or "").strip(),
+                     "lat": float(place.get("lat")), "lon": float(place.get("lon"))}
+            if not (place["country"] and -90 <= place["lat"] <= 90 and -180 <= place["lon"] <= 180):
+                place = None
+        except (TypeError, ValueError):
+            place = None
+    for i, sc in enumerate(scenes):   # a map scene without a usable place (or as the opening) shows footage
+        vis = sc["visual"]
+        if vis.get("kind") == "map":
+            pl = vis.get("place")
+            ok = isinstance(pl, dict) and bool(pl.get("country"))
+            if ok:
+                try:
+                    pl["lat"], pl["lon"] = float(pl.get("lat")), float(pl.get("lon"))
+                except (TypeError, ValueError):
+                    ok = False
+            if i == 0 or not ok:
+                vis["kind"] = "media"
+                vis["footage"] = vis.get("footage") or sc["headline"].lower()
     return {
+        "mood": mood if mood in MOODS else "",
+        "place": place,
         "title": str(script.get("title", "")).strip()[:95] or scenes[0]["headline"],
         "category": category if category in CATEGORIES else "world",
         "scenes": scenes,

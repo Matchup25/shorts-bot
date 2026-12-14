@@ -251,14 +251,30 @@ def main() -> None:
         tags = tags[:12]
 
         run_dir = render.reset_run_dir()
-        # real footage first (Dec 2: the videos with AI pictures got far fewer views); AI pictures only as a fallback
-        media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
-                                  extra=True, motion3d=True, best_first=True)
+        doc = cfg.get("video_style", "documentary") == "documentary"
+        mood = (script.get("mood") or "mystery") if doc else ""
+        if doc:
+            # Dec 14 2026 (channel owner's choice): one cinematic AI picture per scene, in the same moody look;
+            # when it cannot be made, real archive pictures checked by an AI against the narration.
+            # (Dec 2: videos with AI pictures got fewer views; compare "style" doc-v1 against reel-v1.)
+            media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
+                                      extra=True, motion3d=True, vet=brain.pick_visuals,
+                                      ai_first=bool(cur.get("ai_pictures", True)))
+        else:
+            # real footage first (Dec 2: the videos with AI pictures got far fewer views); AI pictures as a fallback
+            media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
+                                      extra=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history + [{}] * 3)   # shifted, so it rarely matches the 19:00 news voice
-        log(f"  voice: {voice_name}")
-        audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav")
-        props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration)
+        if doc:
+            audio, timings, words = voice.narrate_best(script["scenes"], voice_name, cfg["voice_speed"], cfg,
+                                                       mood, n=len(history) + 3)
+            voice_name = voice.voice_label() or voice_name
+        else:
+            log(f"  voice: {voice_name}")
+            audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood)
+        props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
+                                     doc=doc)
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
         render.render(props, out)
 
@@ -317,7 +333,7 @@ def main() -> None:
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
-                        "rubric": (rubric or {}).get("key"), "style": "reel-v1",
+                        "rubric": (rubric or {}).get("key"), "style": "doc-v1" if doc else "reel-v1", "mood": mood or None,
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))

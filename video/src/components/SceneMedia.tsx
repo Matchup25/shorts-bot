@@ -13,6 +13,7 @@ import { clamp } from "../theme";
 import type { Media, Scene } from "../types";
 
 const ENTER = 9; // frames of the entrance transition
+const FADE = 12; // frames of a documentary dissolve
 
 /**
  * Full-screen footage or photo with a slow cinematic push-in,
@@ -26,6 +27,7 @@ export const SceneMedia: React.FC<{
   zoom?: number; // extra zoom: a "punch-in" when the second shot reuses the same picture
   trimBefore?: number; // frames to skip at the start of a video (continue where the first shot was)
   orbit?: boolean; // 3D look: stills turn slowly as if the camera were orbiting around the object
+  doc?: boolean; // documentary grade: natural colours, slower camera
 }> = ({
   scene,
   index,
@@ -34,6 +36,7 @@ export const SceneMedia: React.FC<{
   zoom = 1,
   trimBefore,
   orbit = false,
+  doc = false,
 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames, width, height } = useVideoConfig();
@@ -50,7 +53,12 @@ export const SceneMedia: React.FC<{
   let enterX = 0;
   let enterBlur = 0;
   let enterSkew = 0;
-  if (scene.transition === "cut") {
+  let fadeIn = 1;
+  if (scene.transition === "fade") {
+    // documentary dissolve: the new shot fades in over the previous one with a gentle settle
+    fadeIn = isFirst ? 1 : interpolate(frame, [0, FADE], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+    enterScale = isFirst ? 1 : interpolate(frame, [0, FADE + 6], [1.05, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  } else if (scene.transition === "cut") {
     // hard cut with a small punch, like an editor's jump cut
     enterScale = interpolate(frame, [0, 6], [1.12, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   } else if (scene.transition === "zoom") {
@@ -70,8 +78,15 @@ export const SceneMedia: React.FC<{
           translate: `${enterX}px 0px`,
           scale: enterScale,
           transform: `skewX(${enterSkew}deg)`,
-          filter: `blur(${enterBlur}px) sepia(0.1) contrast(1.12) saturate(1.28) brightness(${darken})`,
-          opacity: isFirst || scene.transition === "cut" ? 1 : interpolate(frame, [0, 4], [0.6, 1], clamp),
+          filter: doc
+            ? `blur(${enterBlur}px) sepia(0.06) contrast(1.08) saturate(1.1) brightness(${darken})`
+            : `blur(${enterBlur}px) sepia(0.1) contrast(1.12) saturate(1.28) brightness(${darken})`,
+          opacity:
+            scene.transition === "fade"
+              ? fadeIn
+              : isFirst || scene.transition === "cut"
+                ? 1
+                : interpolate(frame, [0, 4], [0.6, 1], clamp),
         }}
       >
         <AbsoluteFill
@@ -83,7 +98,14 @@ export const SceneMedia: React.FC<{
                     easing: Easing.inOut(Easing.sin),
                   })}deg) rotateX(${interpolate(frame, [0, durationInFrames], [3, -2], clamp)}deg)`
                 : undefined,
-            scale: zoom * interpolate(frame, [0, durationInFrames], orbit && media.type === "image" ? [1.14, 1.3] : [1.06, 1.2], clamp),
+            scale:
+              zoom *
+              interpolate(
+                frame,
+                [0, durationInFrames],
+                orbit && media.type === "image" ? [1.14, 1.3] : doc ? [1.04, 1.14] : [1.06, 1.2],
+                { ...clamp, easing: doc ? Easing.inOut(Easing.sin) : undefined },
+              ),
             translate: `${interpolate(frame, [0, durationInFrames], [0, drift * 24], clamp)}px ${interpolate(
               frame,
               [0, durationInFrames],

@@ -22,7 +22,7 @@ export type Scene = {
   media2?: Media; // second shot for the second half of the scene (faster rhythm)
   media3?: Media; // third shot: a new picture about every 2 seconds
   stat?: { value: string; unit: string };
-  transition: "zoom" | "whip-left" | "whip-right" | "flash" | "cut";
+  transition: "zoom" | "whip-left" | "whip-right" | "flash" | "cut" | "fade";
 };
 
 export type Flash = {
@@ -44,4 +44,6 @@ export type ShortProps = {
   words: Word[];
   flashes?: Flash[]; // word flashes on black/white (style of the reference reel)
   emphasis?: string[]; // key words (lowercase, letters/digits only) coloured in the captions
+  pace?: "doc"; // documentary style (Dec 2026): about 3 s per shot, cuts on the music's beat, soft dissolves
+  beats?: number[]; // beats of the background music (seconds), for cutting on the beat
 };

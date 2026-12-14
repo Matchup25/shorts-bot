@@ -15,6 +15,26 @@ import type { ShortProps } from "./types";
 const OVERLAP = 10; // frames the next scene overlaps the previous one (its entrance)
 const SHOT = 1.8; // seconds per shot: a new picture (or a punch-in on the same one) about every 2 seconds
 const MAX_SHOTS = 4;
+// Documentary style (Dec 2026): a shot lasts about 3 s, only real different pictures (no punch-in jump cuts),
+// cuts land on the music's beat, and shots dissolve into each other.
+const DOC_SHOT = 3.0;
+const DOC_MAX_SHOTS = 3;
+const DOC_DISSOLVE = 10; // frames two shots of the same scene overlap
+
+/** Move a cut to the nearest beat of the music (within 0.3 s), never making a shot shorter than 1 s. */
+const onBeat = (frame: number, beats: number[], fps: number, lo: number, hi: number) => {
+  let best = frame;
+  let dist = 0.3 * fps + 1;
+  for (const b of beats) {
+    const f = Math.round(b * fps);
+    const d = Math.abs(f - frame);
+    if (d < dist && f >= lo && f <= hi) {
+      best = f;
+      dist = d;
+    }
+  }
+  return best;
+};
 const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 export const NewsShort: React.FC<ShortProps> = ({
@@ -28,7 +48,10 @@ export const NewsShort: React.FC<ShortProps> = ({
   look,
   flashes = [],
   emphasis = [],
+  pace,
+  beats = [],
 }) => {
+  const doc = pace === "doc";
   const { fps, durationInFrames } = useVideoConfig();
   const keys = React.useMemo(() => new Set(emphasis), [emphasis]);
   // "beat": the picture punches in a little on every key word and number (the reference reel hits these moments
@@ -67,30 +90,42 @@ export const NewsShort: React.FC<ShortProps> = ({
           );
         }
         const span = next - from;
-        const shots = Math.min(MAX_SHOTS, Math.max(1, Math.round(span / (SHOT * fps))));
+        const pool = [scene.media, scene.media2, scene.media3].filter((m): m is NonNullable<typeof m> => Boolean(m));
+        const shots = doc
+          ? Math.min(DOC_MAX_SHOTS, pool.length, Math.max(1, Math.round(span / (DOC_SHOT * fps))))
+          : Math.min(MAX_SHOTS, Math.max(1, Math.round(span / (SHOT * fps))));
         if (shots === 1) {
           return (
             <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`Scene ${i + 1}`}>
-              <SceneMedia scene={scene} index={i} darken={darken} orbit={orbit} />
+              <SceneMedia scene={scene} index={i} darken={darken} orbit={orbit} doc={doc} />
             </Sequence>
           );
         }
-        const pool = [scene.media, scene.media2, scene.media3].filter((m): m is NonNullable<typeof m> => Boolean(m));
+        // cut points: evenly spread, moved onto the music's beat in the documentary style
+        const cuts = Array.from({ length: shots + 1 }, (_, k) => Math.round((k * span) / shots));
+        if (doc && beats.length) {
+          for (let k = 1; k < shots; k++) {
+            const lo = from + cuts[k - 1] + fps;
+            const hi = from + Math.round(((k + 1) * span) / shots) - fps;
+            cuts[k] = onBeat(from + cuts[k], beats, fps, lo, hi) - from;
+          }
+        }
         return (
           <React.Fragment key={`m${i}`}>
             {Array.from({ length: shots }, (_, k) => {
-              const a = Math.round((k * span) / shots);
-              const b = k === shots - 1 ? len : Math.round(((k + 1) * span) / shots) + 2;
+              const a = cuts[k];
+              const b = k === shots - 1 ? len : cuts[k + 1] + (doc ? DOC_DISSOLVE : 2);
               const media = pool[k % pool.length];
               const reused = k >= pool.length;
               return (
                 <Sequence key={`m${i}-${k}`} from={from + a} durationInFrames={Math.max(1, b - a)} name={`Scene ${i + 1}${"abcd"[k]}`}>
                   <SceneMedia
-                    scene={k === 0 ? scene : { media, transition: "cut" }}
+                    scene={k === 0 ? scene : { media, transition: doc ? "fade" : "cut" }}
                     index={i}
                     part={k}
                     darken={darken}
                     orbit={orbit}
+                    doc={doc}
                     zoom={reused ? (k % 2 === 1 ? 1.3 : 1.16) : 1}
                     trimBefore={reused && media.type === "video" ? a : undefined}
                   />

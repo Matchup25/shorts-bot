@@ -13,6 +13,11 @@ from .voice import SR as VOICE_SR
 
 SR = 48000
 TRANSITIONS = ["zoom", "whip-left", "zoom", "whip-right", "flash"]
+# documentary style (Dec 14 2026): soft dissolves and gentle zooms instead of whip pans and white flashes
+TRANSITIONS_DOC = ["fade", "zoom", "fade", "fade", "zoom"]
+MUSIC_UNDER_VOICE = 0.10   # music level while the narrator speaks (was 0.07)
+MUSIC_IN_GAPS = 0.20       # ...and in the pauses (was 0.14)
+DARK_MOODS = {"mystery", "tension", "dramatic", "epic"}
 
 
 def _resample(x: np.ndarray, src: int, dst: int) -> np.ndarray:
@@ -49,31 +54,63 @@ WHOOSH_LEVEL = 0.0   # transition sound between pictures: off (it sounded like p
 LAST_MUSIC: dict = {}   # track used in the last mix, for the credit line in the description
 
 
-def _music(length: int) -> np.ndarray | None:
+LAST_BEATS: list = []    # beats of the music in the last mix (seconds from the start of the video)
+
+
+def _catalog() -> dict:
+    """assets/music/tracks.json: moods, beats and loudness of every track."""
+    try:
+        return json.loads((ASSETS / "music" / "tracks.json").read_text()).get("tracks", {})
+    except Exception:
+        return {}
+
+
+def _music(length: int, mood: str = "") -> np.ndarray | None:
     """Background music from assets/music/ (licence and credits: assets/music/CREDITS.md).
-    Each video starts the track at a random point, so the same piece sounds different every time."""
+    A track whose mood fits the story (assets/music/tracks.json), started on a beat at a point where the music is
+    lively for the whole video (no quiet intro), so the same piece sounds different every time."""
     LAST_MUSIC.clear()
+    LAST_BEATS.clear()
     files = sorted(glob.glob(str(ASSETS / "music" / "*.mp3")))
     if not files:
         return None
-    path = random.choice(files)
+    cat = _catalog()
+    moods = {Path(f).name: (cat.get(Path(f).name) or {}).get("moods") or [] for f in files}
+    primary = [f for f in files if mood and moods[Path(f).name][:1] == [mood]]
+    fitting = [f for f in files if mood and mood in moods[Path(f).name]]
+    path = random.choice(primary or fitting or files)
+    info = cat.get(Path(path).name) or {}
     try:
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                              capture_output=True, check=True).stdout
         m = np.frombuffer(raw, np.float32)
         if len(m) < SR * 5:
             return None
-        latest = max(0, len(m) - length - SR * 5)   # leave room so a short video does not hit the track's ending
-        start = random.randint(int(SR * 5), latest) if latest > SR * 5 else 0
+        secs, total = length / SR, len(m) / SR
+        beats = [float(b) for b in info.get("beats") or []]
+        loud = info.get("loudness") or []
+        start_s = None
+        cands = [b for b in beats if 5 <= b <= total - secs - 2]
+        if cands and loud:
+            level = float(np.median(loud))
+            lively = [b for b in cands if np.mean(loud[int(b):int(b + secs) + 1] or [0]) >= level]
+            start_s = random.choice(lively or cands)
+        if start_s is not None:
+            start = int(start_s * SR)
+            LAST_BEATS.extend(round(b - start_s, 3) for b in beats if start_s <= b < start_s + secs)
+        else:
+            latest = max(0, len(m) - length - SR * 5)   # leave room so a short video does not hit the track's end
+            start = random.randint(int(SR * 5), latest) if latest > SR * 5 else 0
         m = np.concatenate([m[start:], m[:start]])
         reps = int(np.ceil(length / len(m)))
         m = np.tile(m, reps)[:length].copy()
-        fade_in, fade_out = int(SR * 0.8), int(SR * 1.5)
+        fade_in, fade_out = int(SR * 0.35), int(SR * 1.5)
         m[:fade_in] *= np.linspace(0, 1, fade_in)
         m[-fade_out:] *= np.linspace(1, 0, fade_out)
-        name = Path(path).stem.split("__")[-1].replace("-", " ").title()
-        LAST_MUSIC.update({"title": name, "artist": "Tanner Helland"})
-        log(f"  music: {name} (from {start / SR:.0f}s)")
+        name = info.get("title") or Path(path).stem.split("__")[-1].replace("-", " ").title()
+        LAST_MUSIC.update({"title": name, "artist": info.get("artist", "Tanner Helland"),
+                           "link": info.get("link", "github.com/tannerhelland/free-music")})
+        log(f"  music: {name} (mood {mood or 'any'}, from {start / SR:.0f}s, {len(LAST_BEATS)} beats)")
         return m / (np.max(np.abs(m)) + 1e-6)
     except Exception as exc:
         log(f"  music skipped: {exc}")
@@ -87,15 +124,19 @@ def music_credit(short: bool = False) -> str:
     if short:
         return f"🎵 \"{LAST_MUSIC['title']}\" by {LAST_MUSIC['artist']} (CC BY 4.0)"
     return (f"Music: \"{LAST_MUSIC['title']}\" by {LAST_MUSIC['artist']}, CC BY 4.0 "
-            "(creativecommons.org/licenses/by/4.0), excerpt at low volume. github.com/tannerhelland/free-music")
+            f"(creativecommons.org/licenses/by/4.0), excerpt. {LAST_MUSIC.get('link', 'github.com/tannerhelland/free-music')}")
 
 
-def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | None = None) -> float:
+def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | None = None, mood: str = "") -> float:
     v = _resample(voice, VOICE_SR, SR)
     mix = v * 0.95
     sfx = np.zeros_like(mix)
     boom = _boom()
     sfx[: len(boom)] += boom[: len(sfx)] * 0.35
+    if mood in DARK_MOODS and len(timings) > 1:   # a soft low hit on the twist (start of scene 2)
+        at = int(max(0.0, timings[1]["start"] - 0.05) * SR)
+        end = min(len(sfx), at + len(boom))
+        sfx[at:end] += boom[: end - at] * 0.22
     points = whoosh_at if whoosh_at is not None else [tm["start"] for tm in timings[1:]]
     for i, at in enumerate(points if WHOOSH_LEVEL else [], start=1):
         w = _whoosh(i)
@@ -103,12 +144,14 @@ def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | 
         end = min(len(sfx), start + len(w))
         sfx[start:end] += w[: end - start] * WHOOSH_LEVEL
     mix = mix + sfx
-    music = _music(len(mix))
+    music = _music(len(mix), mood)
     if music is not None:
         env = np.abs(v)
         win = int(SR * 0.3)
         env = np.convolve(env, np.ones(win) / win, mode="same")
-        duck = np.where(env > 0.02, 0.07, 0.14).astype(np.float32)
+        # stories with a mood (documentary style) get more present music; the weekly show keeps the old levels
+        under, gaps = (MUSIC_UNDER_VOICE, MUSIC_IN_GAPS) if mood else (0.07, 0.14)
+        duck = np.where(env > 0.02, under, gaps).astype(np.float32)
         duck = np.convolve(duck, np.ones(win) / win, mode="same")
         mix = mix + music * duck
     peak = float(np.max(np.abs(mix))) or 1.0
@@ -190,9 +233,11 @@ def _flashes(script: dict, words: list) -> list:
 
 
 def build_props(script: dict, timings: list, words: list, media: list, channel: str, audio_rel: str,
-                duration: float) -> dict:
+                duration: float, doc: bool = False) -> dict:
+    """doc=True: documentary style (Dec 14 2026): slower cuts on the music's beat, soft dissolves."""
     rnd = random.Random(script["title"])
-    offset = rnd.randint(0, len(TRANSITIONS) - 1)
+    transitions = TRANSITIONS_DOC if doc else TRANSITIONS
+    offset = rnd.randint(0, len(transitions) - 1)
     scenes = []
     for i, (sc, tm, md) in enumerate(zip(script["scenes"], timings, media)):
         vis = sc["visual"]
@@ -205,7 +250,7 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
                 "place": {"label": str(pl.get("label") or pl.get("country") or "World"),
                           "country": str(pl.get("country") or ""),
                           "lat": float(pl.get("lat") or 0), "lon": float(pl.get("lon") or 0)},
-                "transition": TRANSITIONS[(i + offset) % len(TRANSITIONS)],
+                "transition": transitions[(i + offset) % len(transitions)],
             })
             continue
         md = md or {"type": "image", "src": ""}
@@ -215,7 +260,7 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
             "headline": sc["headline"],
             "kind": "stat" if vis.get("kind") == "stat" and vis.get("value") else "media",
             "media": {k: v for k, v in md.items() if k not in ("alt", "alt2")},
-            "transition": TRANSITIONS[(i + offset) % len(TRANSITIONS)],
+            "transition": transitions[(i + offset) % len(transitions)],
         }
         if md.get("alt"):
             scene["media2"] = md["alt"]
@@ -236,7 +281,13 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
     }
     if script.get("label"):   # e.g. the weekly rubric, "FOOTBALL WEEK"
         props["label"] = script["label"]
+    if doc:
+        props["pace"] = "doc"
+        if LAST_BEATS:
+            props["beats"] = [b for b in LAST_BEATS if b < duration]
     flashes = _flashes(script, words)
+    if doc:
+        flashes = flashes[:2]   # at most two word cards: the pictures tell the story
     if flashes:
         props["flashes"] = flashes
         log(f"  word flashes: {len(flashes)} (" + " | ".join(" ".join(w['text'] for w in f['words']) for f in flashes) + ")")

@@ -39,6 +39,24 @@ voice: af_heart
 voices: [af_heart, am_michael, bf_emma, am_fenrir, af_bella, bm_george]
 voice_speed: 1.08
 
+# Dec 14 2026: look and sound of the Shorts and World Explained videos.
+#   documentary: every picture is checked by an AI against what the narrator says (animated map when none fits),
+#                about 3 s per shot with soft dissolves cut on the music's beat, music chosen by the story's mood,
+#                natural Gemini voice (below), cinematic AI pictures for World Explained.
+#   reel: the earlier style (a new stock clip about every 2 s, Kokoro voice, random music). One word to go back.
+video_style: documentary
+# Natural, human-sounding narrator (documentary style only): Google Gemini text-to-speech, free daily allowance
+# on the same GEMINI_API_KEY (about 10 a day in Nov 2026; the channel needs 5). If it is used up or fails, the
+# Kokoro voices above are used automatically, so no video is lost.
+tts:
+  engine: gemini            # gemini, or kokoro to always use the Kokoro voices
+  gemini_models: []         # empty: the newest Gemini TTS model the key can use is found automatically
+  # Gemini voices, in turn: Charon (informative, male), Kore (firm, female), Enceladus (breathy, male),
+  # Sulafat (warm, female), Algenib (gravelly, male), Despina (smooth, female)
+  gemini_voices: [Charon, Kore, Enceladus, Sulafat, Algenib, Despina]
+  words_per_second: 2.75    # a slower reading is sped up a little (same pitch) to keep the Shorts snappy
+  max_speedup: 1.15
+
 # Tell YouTube that the video contains AI-generated sound/visuals (recommended: true)
 ai_disclosure: true
 
@@ -115,6 +133,9 @@ curiosity:
   # All curiosities are now ~25-30 s.
   lengths:
     short: {words: [60, 72], min: 55, max: 82}       # ~25-30 s
+  # Dec 14 2026 (channel owner's choice): cinematic AI pictures for every scene (video_style: documentary).
+  # false = real archive photos and stock clips first, as before.
+  ai_pictures: true
   playlist: "World Explained"
   seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion
   # Weekly rubrics (Monday to Sunday). "plan" gives the order from the first Monday; afterwards the rubrics marked

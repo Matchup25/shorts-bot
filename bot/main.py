@@ -10,6 +10,7 @@ from .brain import Brain
 from .util import OUTPUT, load_config, load_history, log, save_history, DATA
 
 STYLE_TAG = "reel-v1"   # 8 Dec 2026: storytelling rhythm, word flashes, keyword captions (compare views before/after)
+DOC_TAG = "doc-v1"      # 14 Dec 2026: documentary style (checked pictures, maps, beat cuts), Gemini voice, mood music
 
 
 def summary(md: str) -> None:
@@ -152,13 +153,26 @@ def main() -> None:
 
         log("5/6 Pictures, voice and animation…")
         run_dir = render.reset_run_dir()
-        media_list = media.gather(script, run_dir, second=True, motion3d=True, best_first=True)
+        doc = cfg.get("video_style", "documentary") == "documentary"
+        mood = script.get("mood", "") if doc else ""
+        if doc:   # documentary: every picture checked by an AI against the narration; a map when none fits
+            log(f"  mood: {mood or '?'}; place: {(script.get('place') or {}).get('label', '-')}")
+            media_list = media.gather(script, run_dir, second=True, motion3d=True, vet=brain.pick_visuals,
+                                      map_fallback=script.get("place"))
+        else:
+            media_list = media.gather(script, run_dir, second=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history)
-        log(f"  voice: {voice_name}")
-        audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav")
+        if doc:
+            audio, timings, words = voice.narrate_best(script["scenes"], voice_name, cfg["voice_speed"], cfg,
+                                                       mood, n=len(history))
+            voice_name = voice.voice_label() or voice_name
+        else:
+            log(f"  voice: {voice_name}")
+            audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood)
         source_names = list(dict.fromkeys(s["source"] for s in sources))
-        props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration)
+        props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
+                                     doc=doc)
         stamp = dt.datetime.utcnow().strftime("%Y%m%d_%H%M")
         out = str(OUTPUT / f"short_{stamp}_{made + 1}.mp4")
         render.render(props, out)
@@ -167,7 +181,7 @@ def main() -> None:
                           "Pexels" if "Pexels" in m.get("credit", "") else
                           "NASA" if "NASA" in m.get("credit", "") else
                           "AI-generated images (FLUX)" if "AI" in m.get("credit", "") else ""
-                          for m in media_list} - {""})
+                          for m in media_list if m} - {""})
         description = (
             f"{script['description']}\n\n"
             + (f"💬 {script['question']}\n\n" if script.get("question") else "")
@@ -210,7 +224,8 @@ def main() -> None:
                 "hook_score": hook_check["score"],
                 "voice": voice_name,
                 "music": (assemble.LAST_MUSIC or {}).get("title"),
-                "style": STYLE_TAG,
+                "mood": mood or None,
+                "style": DOC_TAG if doc else STYLE_TAG,
             })
             save_history(history)
             # The same video goes to Instagram as a Reel (a separate step, only if Instagram is set up).
