@@ -1033,5 +1033,14 @@
   "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
   "headline": "Somali Airlines returns to the skies after 35 years.",
   "media_id": "18201325327402070"
+ },
+ {
+  "slot": "2026-12-14T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-14T17:59+00:00",
+  "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+  "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+  "headline": "Sensors sound like sci-fi but measure soil moisture.",
+  "media_id": "18120283553033076"
  }
 ]
