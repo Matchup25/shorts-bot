@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 16.16
+    "age_days": 17.03
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 15.16
+    "age_days": 16.03
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 14.16
+    "age_days": 15.03
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 13.28
+    "age_days": 14.16
    },
    "1d": {
     "view": 46,
@@ -219,10 +219,10 @@
   "facts": "In 1868, New Zealand adopted a standard time 11 hours and 30 minutes ahead of GMT. While most global regions use whole hourly offsets from Coordinated Universal Time, others deviate by half or quarter hours. On November 2, 1868, New Zealand adopted a standard time based on longitude 172 degrees 30 minutes east, giving an 11 hour 30 minute offset. By 1929, the majority of countries adopted hourly zones, though countries like India and Myanmar kept a 30 minute offset. Nepal was the last country to adopt a standard offset, shifting slightly to UTC plus 05:45 in 1986. Also, parts of Western Australia and South Australia use UTC plus 08:45, a practice dating back to at least 1935. These regional variations developed because areas kept local offsets instead of strict hourly zones, explaining why some time zones change by 30 or 45 minutes.",
   "stats": {
    "latest": {
-    "view": 44,
+    "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 12.87
+    "age_days": 13.74
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 12.75
+    "age_days": 13.62
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 12.49
+    "age_days": 13.36
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 11.99
+    "age_days": 12.87
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 11.87
+    "age_days": 12.74
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 10.99
+    "age_days": 11.87
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 11.74
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 9.99
+    "age_days": 10.87
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 10.74
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 8.99
+    "age_days": 9.87
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 9.74
    },
    "1d": {
     "view": 2,
@@ -819,10 +819,10 @@
   "facts": "Why do leap years happen every four years to fix our calendar? An astronomical year lasts slightly less than 365 and a quarter days. Julius Caesar reformed the calendar on January 1, 45 BC, adding a day every four years. The Gregorian calendar modified this by skipping three leap years every four hundred years. This prevents seasonal drift, ensuring leap years happen every four years.",
   "stats": {
    "latest": {
-    "view": 107,
+    "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 7.99
+    "age_days": 8.87
    },
    "1d": {
     "view": 98,
@@ -841,7 +841,7 @@
    }
   },
   "retention": {
-   "views": 106,
+   "views": 107,
    "avg_pct": 59.5,
    "avg_sec": 16
   }
@@ -874,10 +874,10 @@
   "facts": "Why does the dollar symbol use an S with a line? The most widely accepted theory traces it back to Spanish pesos. Merchants abbreviated pesos as ps, gradually writing the s over the p. In 1778, Irish trader Oliver Pollock used this symbol in business letters. Later, the Coinage Act of 1792 created the US dollar based on those Spanish coins.",
   "stats": {
    "latest": {
-    "view": 48,
+    "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 8.74
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 6.99
+    "age_days": 7.87
    },
    "1d": {
     "view": 298,
@@ -940,6 +940,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 323,
+    "like": 3,
+    "comment": 1
+   },
+   "7d": {
     "view": 323,
     "like": 3,
     "comment": 1
@@ -982,7 +987,7 @@
     "view": 123,
     "like": 1,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 7.74
    },
    "1d": {
     "view": 93,
@@ -991,6 +996,11 @@
    },
    "2d": {
     "view": 122,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
+    "view": 123,
     "like": 1,
     "comment": 1
    }
@@ -1031,7 +1041,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 5.99
+    "age_days": 6.87
    },
    "1d": {
     "view": 42,
@@ -1080,7 +1090,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 6.74
    },
    "1d": {
     "view": 37,
@@ -1094,7 +1104,7 @@
    }
   },
   "retention": {
-   "views": 37,
+   "views": 39,
    "avg_pct": 40.4,
    "avg_sec": 11
   }
@@ -1130,7 +1140,7 @@
     "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 4.99
+    "age_days": 5.87
    },
    "1d": {
     "view": 190,
@@ -1180,7 +1190,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 5.74
    },
    "1d": {
     "view": 82,
@@ -1230,7 +1240,7 @@
     "view": 156,
     "like": 2,
     "comment": 1,
-    "age_days": 3.99
+    "age_days": 4.87
    },
    "1d": {
     "view": 140,
@@ -1280,7 +1290,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 4.74
    },
    "1d": {
     "view": 94,
@@ -1330,7 +1340,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 2.99
+    "age_days": 3.87
    },
    "1d": {
     "view": 49,
@@ -1380,7 +1390,7 @@
     "view": 817,
     "like": 1,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 3.74
    },
    "1d": {
     "view": 812,
@@ -1394,9 +1404,9 @@
    }
   },
   "retention": {
-   "views": 693,
-   "avg_pct": 90.9,
-   "avg_sec": 19
+   "views": 823,
+   "avg_pct": 84.9,
+   "avg_sec": 18
   }
  },
  {
@@ -1427,21 +1437,26 @@
   "facts": "Why do football matches consist of two equal halves? Yet the sport grew from centuries of varied school games. Here is why. In 1863, the Football Association issued the first complete rules. Why standardise it? Because clubs needed uniform regulations for matches. And that is not even the strangest part. Traditionally, the game has been played over two 45-minute halves. With 250 million active players, this structure defines why football matches consist of two equal halves.",
   "stats": {
    "latest": {
-    "view": 252,
+    "view": 254,
     "like": 5,
     "comment": 1,
-    "age_days": 1.99
+    "age_days": 2.87
    },
    "1d": {
     "view": 250,
     "like": 5,
     "comment": 1
+   },
+   "2d": {
+    "view": 254,
+    "like": 5,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 64,
-   "avg_pct": 63.1,
-   "avg_sec": 20
+   "views": 230,
+   "avg_pct": 50.1,
+   "avg_sec": 16
   }
  },
  {
@@ -1476,18 +1491,23 @@
     "view": 31,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 2.74
    },
    "1d": {
+    "view": 31,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
     "view": 31,
     "like": 0,
     "comment": 1
    }
   },
   "retention": {
-   "views": 20,
-   "avg_pct": 67.3,
-   "avg_sec": 17
+   "views": 29,
+   "avg_pct": 48.7,
+   "avg_sec": 12
   }
  },
  {
@@ -1522,8 +1542,18 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 0.99
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 43,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 39,
+   "avg_pct": 23.7,
+   "avg_sec": 6
   }
  },
  {
@@ -1554,11 +1584,21 @@
   "facts": "Before 1992, goalkeepers could legally pick up back-passes to waste time. But the 1990 World Cup changed everything. Here's what really happened. Fans hated the dull, slow matches. Why did that matter? Because FIFA wanted faster action. And that's not even the strangest part. In 1992, FIFA officially banned goalkeepers handling kicked back-passes. Breaking the rule awards an indirect free kick, forcing goalkeepers to play with their feet.",
   "stats": {
    "latest": {
-    "view": 91,
+    "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 1.74
+   },
+   "1d": {
+    "view": 93,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 91,
+   "avg_pct": 38.1,
+   "avg_sec": 11
   }
  },
  {
@@ -1586,7 +1626,15 @@
   "rubric": "biology",
   "style": "reel-v1",
   "answer": "3,600",
-  "facts": "Every mosquito bite you get comes from a female. Yet male mosquitoes never drink blood. Here's why. Males only drink plant nectar, vibrating their wings up to six hundred times per second. Why do females target humans? Because they need blood protein to lay eggs. And that's not even the strangest part. Females sniff carbon dioxide from your breath to hunt."
+  "facts": "Every mosquito bite you get comes from a female. Yet male mosquitoes never drink blood. Here's why. Males only drink plant nectar, vibrating their wings up to six hundred times per second. Why do females target humans? Because they need blood protein to lay eggs. And that's not even the strangest part. Females sniff carbon dioxide from your breath to hunt.",
+  "stats": {
+   "latest": {
+    "view": 134,
+    "like": 1,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
  },
  {
   "date": "2026-12-13T23:53",
@@ -1613,6 +1661,42 @@
   "rubric": "biology",
   "style": "reel-v1",
   "answer": "A flamboyance or a stand",
-  "facts": "Flamingos actually hatch grey, not pink. Yet adults range from light pink to bright red. Here's why. They get their colour from beta-carotene obtained from food. Liver enzymes break down these carotenoids into pigments. A pale flamingo is usually malnourished, bringing back our grey chicks."
+  "facts": "Flamingos actually hatch grey, not pink. Yet adults range from light pink to bright red. Here's why. They get their colour from beta-carotene obtained from food. Liver enzymes break down these carotenoids into pigments. A pale flamingo is usually malnourished, bringing back our grey chicks.",
+  "stats": {
+   "latest": {
+    "view": 51,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.74
+   }
+  }
+ },
+ {
+  "date": "2026-12-14T21:19",
+  "topic": "Why Are Chili Peppers Spicy? 🌶️",
+  "title": "The Secret Behind Why Peppers Are Spicy",
+  "video_id": "ii0wcewU5X0",
+  "publish_at": "2026-12-15T00:00:00Z",
+  "slot": "2026-12-15T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Capsaicin"
+  ],
+  "hook": "Peppers evolved heat specifically to stop mammals from crushing their seeds.",
+  "hook_score": 39.4,
+  "voice": "gemini:Kore",
+  "seconds": 25.6,
+  "demand": 57219632,
+  "music": "The Forest Awakes",
+  "theme": "plants",
+  "category": "explained",
+  "length": "short",
+  "words": 64,
+  "seasonal": false,
+  "question": "What cold drink may help relieve a chili's burning sensation? 👇",
+  "rubric": "biology",
+  "style": "doc-v1",
+  "mood": "wonder",
+  "answer": "Cold milk",
+  "facts": "Peppers evolved heat specifically to stop mammals from crushing their seeds. Yet mammals were the target. Here's why. Mammals have molars that crush chili seeds, destroying them completely. Why does that matter? Because birds cannot feel capsaicin at all. And that's not even the strangest part. Capsaicin also stops dangerous fungal infections. This dual defense protects seeds from rot and teeth, leaving you burning."
  }
 ]
