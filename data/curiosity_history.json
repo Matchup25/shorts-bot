@@ -21,7 +21,7 @@
     "view": 347,
     "like": 6,
     "comment": 1,
-    "age_days": 17.03
+    "age_days": 17.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 16.03
+    "age_days": 16.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 15.03
+    "age_days": 15.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 14.16
+    "age_days": 14.28
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 13.74
+    "age_days": 13.87
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 13.62
+    "age_days": 13.75
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 13.36
+    "age_days": 13.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 12.87
+    "age_days": 12.99
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 12.74
+    "age_days": 12.87
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 11.87
+    "age_days": 11.99
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 11.74
+    "age_days": 11.87
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 10.99
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 10.74
+    "age_days": 10.87
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 9.99
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 9.74
+    "age_days": 9.87
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 8.99
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 8.74
+    "age_days": 8.87
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 7.99
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 123,
     "like": 1,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 7.87
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 42,
     "like": 0,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 6.99
    },
    "1d": {
     "view": 42,
@@ -1090,7 +1090,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.87
    },
    "1d": {
     "view": 37,
@@ -1140,7 +1140,7 @@
     "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.99
    },
    "1d": {
     "view": 190,
@@ -1190,7 +1190,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 5.87
    },
    "1d": {
     "view": 82,
@@ -1240,7 +1240,7 @@
     "view": 156,
     "like": 2,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.99
    },
    "1d": {
     "view": 140,
@@ -1290,7 +1290,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.87
    },
    "1d": {
     "view": 94,
@@ -1340,7 +1340,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 3.99
    },
    "1d": {
     "view": 49,
@@ -1390,7 +1390,7 @@
     "view": 817,
     "like": 1,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.87
    },
    "1d": {
     "view": 812,
@@ -1440,7 +1440,7 @@
     "view": 254,
     "like": 5,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.99
    },
    "1d": {
     "view": 250,
@@ -1491,7 +1491,7 @@
     "view": 31,
     "like": 0,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.87
    },
    "1d": {
     "view": 31,
@@ -1542,7 +1542,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.99
    },
    "1d": {
     "view": 43,
@@ -1587,7 +1587,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.87
    },
    "1d": {
     "view": 93,
@@ -1629,10 +1629,10 @@
   "facts": "Every mosquito bite you get comes from a female. Yet male mosquitoes never drink blood. Here's why. Males only drink plant nectar, vibrating their wings up to six hundred times per second. Why do females target humans? Because they need blood protein to lay eggs. And that's not even the strangest part. Females sniff carbon dioxide from your breath to hunt.",
   "stats": {
    "latest": {
-    "view": 134,
+    "view": 186,
     "like": 1,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.99
    }
   }
  },
@@ -1667,7 +1667,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.87
    }
   }
  },
@@ -1698,5 +1698,33 @@
   "mood": "wonder",
   "answer": "Cold milk",
   "facts": "Peppers evolved heat specifically to stop mammals from crushing their seeds. Yet mammals were the target. Here's why. Mammals have molars that crush chili seeds, destroying them completely. Why does that matter? Because birds cannot feel capsaicin at all. And that's not even the strangest part. Capsaicin also stops dangerous fungal infections. This dual defense protects seeds from rot and teeth, leaving you burning."
+ },
+ {
+  "date": "2026-12-14T23:55",
+  "topic": "Why Does Garlic Breath Last for Days? 🧄",
+  "title": "Why Does Garlic Breath Last for Days? 🧄",
+  "video_id": "bZGPX6y509w",
+  "publish_at": "2026-12-15T03:00:00Z",
+  "slot": "2026-12-15T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garlic"
+  ],
+  "hook": "Why does garlic breath linger for days?",
+  "hook_score": 30.0,
+  "voice": "gemini:Enceladus",
+  "seconds": 23.8,
+  "demand": 4811912,
+  "music": "The Forest Awakes",
+  "theme": "microbes",
+  "category": "explained",
+  "length": "short",
+  "words": 57,
+  "seasonal": false,
+  "question": "Guess: what percentage of the world's garlic supply did China produce in 2024? 👇",
+  "rubric": "biology",
+  "style": "doc-v1",
+  "mood": "mystery",
+  "answer": "73%",
+  "facts": "Why does garlic breath linger for days? Yet, chewing destroys plant cells to release sulfur compounds. Here's why. Allicin triggers the strong smell. Why does that matter? Because unstable compounds keep reacting. And that's not even the strangest part. Diallyl disulfide enters your bloodstream. It escapes through your lungs for days. So, why does garlic breath linger?"
  }
 ]
