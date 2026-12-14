@@ -1024,5 +1024,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
   "headline": "AI developers don't know how their own models work",
   "media_id": "18121720853149505"
+ },
+ {
+  "slot": "2026-12-14T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-14T14:47+00:00",
+  "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+  "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+  "headline": "Somali Airlines returns to the skies after 35 years.",
+  "media_id": "18201325327402070"
  }
 ]
