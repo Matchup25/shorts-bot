@@ -157,8 +157,10 @@ def main() -> None:
         mood = script.get("mood", "") if doc else ""
         if doc:   # documentary: every picture checked by an AI against the narration; a map when none fits
             log(f"  mood: {mood or '?'}; place: {(script.get('place') or {}).get('label', '-')}")
+            # Dec 14 2026: also real clips and photos of the exact subject from Wikimedia Commons, iNaturalist and
+            # Openverse (free licences, author credited in the description and on screen)
             media_list = media.gather(script, run_dir, second=True, motion3d=True, vet=brain.pick_visuals,
-                                      map_fallback=script.get("place"))
+                                      map_fallback=script.get("place"), extra=True)
         else:
             media_list = media.gather(script, run_dir, second=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history)
@@ -177,11 +179,18 @@ def main() -> None:
         out = str(OUTPUT / f"short_{stamp}_{made + 1}.mp4")
         render.render(props, out)
 
-        credits = sorted({"Pixabay" if "Pixabay" in m.get("credit", "") else
-                          "Pexels" if "Pexels" in m.get("credit", "") else
-                          "NASA" if "NASA" in m.get("credit", "") else
-                          "AI-generated images (FLUX)" if "AI" in m.get("credit", "") else ""
-                          for m in media_list if m} - {""})
+        shown = [x for m in media_list if m for x in [m, m.get("alt"), m.get("alt2")] if x]
+
+        def _source(credit: str) -> str:
+            for name in ("Pixabay", "Pexels", "NASA", "Wikimedia Commons", "iNaturalist"):
+                if name in credit:
+                    return name
+            if credit.startswith("AI"):
+                return "AI-generated images (FLUX)"
+            return "Openverse" if " via " in credit else ""
+        credits = sorted({_source(x.get("credit", "")) for x in shown} - {""})
+        # free-archive pictures need author, licence and link (CC BY / CC BY-SA)
+        free_credits = list(dict.fromkeys(f"• {x['credit']}: {x['link']}" for x in shown if x.get("link")))
         description = (
             f"{script['description']}\n\n"
             + (f"💬 {script['question']}\n\n" if script.get("question") else "")
@@ -189,6 +198,7 @@ def main() -> None:
             "Sources:\n" + "\n".join(f"• {s['source']}: {s['link']}" for s in sources) + "\n\n"
             "Narration voice is AI-generated."
             + (" Visuals: " + "; ".join(credits) + "." if credits else "")
+            + ("\nPhotos and clips (free licences):\n" + "\n".join(free_credits) if free_credits else "")
             + (f"\n{assemble.music_credit()}" if assemble.music_credit() else "") + "\n\n" + " ".join(tags)
         )
 

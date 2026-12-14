@@ -696,7 +696,7 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
                 cand = f"{base}.c{len(cands)}{ext}"
                 os.replace(base + ext, cand)
                 cands.append((name, m, cand, ext))
-                if len(cands) >= 3:
+                if len(cands) >= (4 if extra else 3):   # with the free archives: one more real candidate
                     break
             log(f"  scene {i + 1}: {len(cands)} candidates ({', '.join(c[0] for c in cands) or 'none'})")
             pending[i] = cands
@@ -750,10 +750,13 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
             for i, q in sorted(retry.items()):
                 base = os.path.join(run_dir, f"{prefix}{i + 1}")
                 found = []
-                for name, step in (("Pixabay video", lambda: pixabay_video(q, base + ".mp4", used, place_words)),
-                                   ("Pexels video", lambda: pexels_video(q, base + ".mp4", used)),
-                                   ("Pixabay photo", lambda: pixabay_photo(q, base + ".jpg", used, place_words)),
-                                   ("Pexels photo", lambda: pexels_photo(q, base + ".jpg", used))):
+                again_steps = [("Pixabay video", lambda: pixabay_video(q, base + ".mp4", used, place_words)),
+                               ("Pexels video", lambda: pexels_video(q, base + ".mp4", used))]
+                if extra:
+                    again_steps.append(("Wikimedia clip", lambda: commons_media(q, base + ".mp4", used, video=True)))
+                again_steps += [("Pixabay photo", lambda: pixabay_photo(q, base + ".jpg", used, place_words)),
+                                ("Pexels photo", lambda: pexels_photo(q, base + ".jpg", used))]
+                for name, step in again_steps:
                     try:
                         m = step()
                     except Exception:
