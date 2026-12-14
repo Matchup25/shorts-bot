@@ -100,24 +100,43 @@ def narrate(scenes: list, voice: str, speed: float, gap: float = GAP, tail: floa
 
 
 # ---------------------------------------------------------------------------------------------- Gemini voice
-def _tts_models(client, cfg: dict) -> list:
+API = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def _api(method: str, path: str, key: str, **kw):
+    """Gemini REST call. Plain HTTP on purpose: on Dec 14 2026 the google-genai SDK sent the voice settings in a
+    form the API refused ('Invalid JSON payload ... voice_config'), so the voice did not depend on it."""
+    import requests
+    r = requests.request(method, f"{API}/{path}", headers={"x-goog-api-key": key}, timeout=kw.pop("timeout", 180), **kw)
+    if not r.ok:
+        raise RuntimeError(f"{r.status_code} {r.text[:600]}")
+    return r.json()
+
+
+def _tts_models(key: str, cfg: dict) -> list:
     """Gemini text-to-speech models: the ones in config first, then any other TTS model the key can use
-    (newest flash first; pro last, as it usually has no free allowance)."""
+    (newest flash first; pro last, as it usually has no free allowance), then known names."""
     wanted = [m for m in ((cfg.get("tts") or {}).get("gemini_models") or []) if m]
-    found, listed = [], 0
+    found, listed, token = [], 0, ""
     try:
-        for m in client.models.list():
-            listed += 1
-            name = (getattr(m, "name", "") or "").replace("models/", "")
-            if "tts" in name.lower():
-                found.append(name)
+        for _ in range(10):
+            data = _api("GET", "models", key, params={"pageSize": 1000, **({"pageToken": token} if token else {})},
+                        timeout=30)
+            for m in data.get("models", []):
+                listed += 1
+                name = str(m.get("name", "")).replace("models/", "")
+                if "tts" in name.lower() and "generateContent" in (m.get("supportedGenerationMethods") or ["generateContent"]):
+                    found.append(name)
+            token = data.get("nextPageToken") or ""
+            if not token:
+                break
     except Exception as exc:
-        log(f"    could not list the Gemini voice models: {str(exc)[:100]}")
+        log(f"    could not list the Gemini voice models: {str(exc)[:160]}")
 
     def rank(name):
         nums = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", name)[:1]] or [0.0]
         return ("pro" in name, -nums[0], "preview" in name)
-    models = list(dict.fromkeys(wanted + sorted(found, key=rank) + KNOWN_TTS_MODELS))[:5]
+    models = list(dict.fromkeys(wanted + sorted(found, key=rank) + KNOWN_TTS_MODELS))[:6]
     log(f"    Gemini voice models: {len(found)} found among {listed} listed; trying {models}")
     return models
 
@@ -182,18 +201,21 @@ def _speed_up(samples: np.ndarray, factor: float) -> np.ndarray:
     return np.frombuffer(res.stdout, np.float32).copy()
 
 
-def _gemini_audio(client, model: str, voice: str, prompt: str) -> np.ndarray:
-    from google.genai import types
-    resp = client.models.generate_content(
-        model=model, contents=prompt,
-        config=types.GenerateContentConfig(
-            response_modalities=["AUDIO"],
-            speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
-                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice)))))
-    part = next(p for p in resp.candidates[0].content.parts if getattr(p, "inline_data", None))
-    data, mime = part.inline_data.data, (part.inline_data.mime_type or "")
+def _gemini_audio(key: str, model: str, voice: str, prompt: str) -> np.ndarray:
+    import base64
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    data = _api("POST", f"models/{model}:generateContent", key, json=body)
+    parts = (((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
+    inline = next((p.get("inlineData") or p.get("inline_data") for p in parts
+                   if p.get("inlineData") or p.get("inline_data")), None)
+    if not inline:
+        raise RuntimeError(f"no audio in the answer: {str(data)[:200]}")
+    raw = base64.b64decode(inline.get("data", ""))
+    mime = inline.get("mimeType") or inline.get("mime_type") or ""
     rate = int((re.search(r"rate=(\d+)", mime) or [None, SR])[1])
-    pcm = np.frombuffer(data, dtype="<i2").astype(np.float32) / 32768.0
+    pcm = np.frombuffer(raw[: len(raw) // 2 * 2], dtype="<i2").astype(np.float32) / 32768.0
     if rate != SR:
         n = int(len(pcm) * SR / rate)
         pcm = np.interp(np.linspace(0, len(pcm) - 1, n), np.arange(len(pcm)), pcm).astype(np.float32)
@@ -206,8 +228,6 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
     tcfg = cfg.get("tts") or {}
     if not key or tcfg.get("engine", "gemini") != "gemini" or _TTS_STATE["daily_out"]:
         return None
-    from google import genai
-    client = genai.Client(api_key=key)
     direction = MOOD_DIRECTION.get(mood) or MOOD_DIRECTION["mystery"]
     script = "\n\n".join(sc["narration"].replace("—", ", ").replace("–", ", ") for sc in scenes)
     prompt = (f"Read the following script aloud as a captivating storyteller narrating a short documentary video. "
@@ -215,10 +235,10 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
               "your pitch and pace, lean on the key words and numbers, keep a brisk and engaging pace. Pause for "
               "a full second between paragraphs (only there). Say exactly these words and nothing else:\n\n" + script)
     n_words = sum(len(sc["narration"].split()) for sc in scenes)
-    for model in _tts_models(client, cfg):
+    for model in _tts_models(key, cfg):
         for attempt in range(2):
             try:
-                pcm = _gemini_audio(client, model, voice, prompt)
+                pcm = _gemini_audio(key, model, voice, prompt)
             except Exception as exc:
                 msg = str(exc)
                 if "PerDay" in msg or "per day" in msg.lower() or "limit: 0" in msg:
@@ -227,7 +247,7 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
                 if "404" in msg or "NOT_FOUND" in msg or "not supported" in msg.lower():
                     log(f"    {model}: not available to our key")
                     break
-                log(f"    {model} not available ({msg[:90]})")
+                log(f"    {model} not available ({msg[:200]})")
                 if attempt == 0 and ("429" in msg or "503" in msg or "UNAVAILABLE" in msg):
                     time.sleep(25)
                     continue
