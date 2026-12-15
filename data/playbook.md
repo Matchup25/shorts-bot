@@ -1,12 +1,11 @@
 # What works on World in a Shot
 
-Updated 2026-12-14, based on 83 videos.
+Updated 2026-12-15, based on 88 videos.
 
-- Keep curiosity Shorts under 30 seconds; shorter videos consistently achieve higher retention and views than videos over 50 seconds.
-- Start titles with clear, curiosity-driven 'Why' questions that directly state the topic.
-- Include relevant emojis in titles to improve visual engagement and stop the scroll.
-- Focus topics on relatable everyday rules, sports curiosities, and human body facts rather than obscure geography or border technicalities.
-- Deliver a direct, intriguing fact in the very first sentence hook without introductory fluff.
-- Aim for hooks and pacing that push average percentage watched above 70%, which strongly correlates with higher 2-day view totals.
+- Prioritize timeless curiosity themes about everyday systems, rules, and history (such as sports rules or cultural origins) over ephemeral news items, as they form the core future of the channel.
+- Formulate hooks that instantly reveal a surprising paradox, counter-intuitive fact, or hidden mechanism in the very first sentence to boost retention.
+- Keep curiosity and explanation videos concise (around 20 to 35 seconds), since longer formats in this dataset often suffer from lower completion rates.
+- Align topic selection with high-demand search or trending cultural curiosities on YouTube to capture baseline viewer interest effectively.
+- Ensure title and hook phrasing remain strictly factual, objective, and unbiased, avoiding over-sensationalized or politically skewed framing.
 
-Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Why Does China Use Only One Time Zone? 🇨🇳; Why England Stopped Calling It Soccer
+Best so far: Why Trump Renamed CA Forest After John Wayne 🌲; Why Taking Shirt Off Gets a Yellow Card 🟨; Why Does China Use Only One Time Zone? 🇨🇳

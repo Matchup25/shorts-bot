@@ -46,7 +46,7 @@
     "view": 2,
     "like": 0,
     "comment": 0,
-    "age_days": 8.41
+    "age_days": 9.28
    },
    "1d": {
     "view": 0,
@@ -117,13 +117,23 @@
     "view": 5,
     "like": 0,
     "comment": 0,
-    "age_days": 1.41
+    "age_days": 2.28
    },
    "1d": {
     "view": 5,
     "like": 0,
     "comment": 0
+   },
+   "2d": {
+    "view": 5,
+    "like": 0,
+    "comment": 0
    }
+  },
+  "retention": {
+   "views": 2,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  }
 ]
