@@ -1078,5 +1078,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
   "headline": "AI agents can get sidetracked by retro video games",
   "media_id": "18133504018843423"
+ },
+ {
+  "slot": "2026-12-15T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-15T14:48+00:00",
+  "title": "Norway names World Cup chant ‘ro!’ word of the year",
+  "link": "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
+  "headline": "Norway names World Cup chant 'ro!' word of the year",
+  "media_id": "17975056371248038"
  }
 ]
