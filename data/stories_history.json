@@ -1096,5 +1096,14 @@
   "link": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
   "headline": "Sydney father mistakenly buried with six strangers",
   "media_id": "18142338199634483"
+ },
+ {
+  "slot": "2026-12-15T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-15T20:47+00:00",
+  "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+  "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+  "headline": "Saddam Hussein wrote poetry and feared flying.",
+  "media_id": "18100032428682457"
  }
 ]
