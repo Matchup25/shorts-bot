@@ -1069,5 +1069,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
   "headline": "Warren Buffett leaves millions to longtime employees",
   "media_id": "18005562627042844"
+ },
+ {
+  "slot": "2026-12-15T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-15T11:47+00:00",
+  "title": "Even AI agents get distracted by video games, study finds",
+  "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+  "headline": "AI agents can get sidetracked by retro video games",
+  "media_id": "18133504018843423"
  }
 ]
