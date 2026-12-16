@@ -1141,5 +1141,14 @@
   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
   "headline": "British Sign Language created 100 new signs for AI",
   "media_id": "17985129828070092"
+ },
+ {
+  "slot": "2026-12-16T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-16T17:47+00:00",
+  "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+  "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+  "headline": "Indian Himalayan border village dotted with uninhabited 'ghost houses'",
+  "media_id": "18124802699053222"
  }
 ]
