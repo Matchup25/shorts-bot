@@ -1123,5 +1123,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
   "headline": "Europe Plans Astronaut Spaceflights Without NASA or SpaceX",
   "media_id": "18150179419585991"
+ },
+ {
+  "slot": "2026-12-16T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-16T11:47+00:00",
+  "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+  "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+  "headline": "British Sign Language adds new terms including 'AI slop'",
+  "media_id": "18512081278103117"
  }
 ]
