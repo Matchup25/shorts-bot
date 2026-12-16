@@ -1132,5 +1132,14 @@
   "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
   "headline": "British Sign Language adds new terms including 'AI slop'",
   "media_id": "18512081278103117"
+ },
+ {
+  "slot": "2026-12-16T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-16T14:48+00:00",
+  "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+  "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+  "headline": "British Sign Language created 100 new signs for AI",
+  "media_id": "17985129828070092"
  }
 ]
