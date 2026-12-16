@@ -1114,5 +1114,14 @@
   "link": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
   "headline": "Dog food ad generates Australia's highest number of complaints",
   "media_id": "18425869396154599"
+ },
+ {
+  "slot": "2026-12-16T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-16T02:47+00:00",
+  "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+  "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+  "headline": "Europe Plans Astronaut Spaceflights Without NASA or SpaceX",
+  "media_id": "18150179419585991"
  }
 ]
