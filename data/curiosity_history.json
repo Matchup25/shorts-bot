@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 19.06
+    "age_days": 19.92
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 18.06
+    "age_days": 18.92
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 17.06
+    "age_days": 17.92
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 16.18
+    "age_days": 17.04
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 15.77
+    "age_days": 16.63
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 15.64
+    "age_days": 16.51
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 15.39
+    "age_days": 16.25
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 14.89
+    "age_days": 15.75
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 14.77
+    "age_days": 15.63
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 13.89
+    "age_days": 14.75
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 13.77
+    "age_days": 14.63
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 12.89
+    "age_days": 13.75
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 12.77
+    "age_days": 13.63
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 11.89
+    "age_days": 12.75
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 11.77
+    "age_days": 12.63
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 10.89
+    "age_days": 11.75
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 10.77
+    "age_days": 11.63
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 9.89
+    "age_days": 10.75
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 9.77
+    "age_days": 10.63
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 8.89
+    "age_days": 9.75
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 8.77
+    "age_days": 9.63
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 7.89
+    "age_days": 8.75
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 7.77
+    "age_days": 8.63
    },
    "1d": {
     "view": 82,
@@ -1257,10 +1257,10 @@
   "facts": "A World Cup match featured three yellow cards given to one player by mistake. Yet the referee made a rare blunder and forgot to send him off. In the 2006 match between Croatia and Australia, English referee Graham Poll booked Josip Šimunić twice. Why did that happen? Because Poll recorded him as Australia player Craig Moore due to his accent. Poll issued a third yellow card at the very conclusion of the match before finally showing red.",
   "stats": {
    "latest": {
-    "view": 156,
+    "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 6.89
+    "age_days": 7.75
    },
    "1d": {
     "view": 140,
@@ -1269,6 +1269,11 @@
    },
    "2d": {
     "view": 156,
+    "like": 2,
+    "comment": 1
+   },
+   "7d": {
+    "view": 157,
     "like": 2,
     "comment": 1
    }
@@ -1310,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 6.77
+    "age_days": 7.63
    },
    "1d": {
     "view": 94,
@@ -1318,6 +1323,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 98,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
     "view": 98,
     "like": 1,
     "comment": 1
@@ -1360,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 5.89
+    "age_days": 6.75
    },
    "1d": {
     "view": 49,
@@ -1410,7 +1420,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 5.77
+    "age_days": 6.63
    },
    "1d": {
     "view": 812,
@@ -1460,7 +1470,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 4.89
+    "age_days": 5.75
    },
    "1d": {
     "view": 250,
@@ -1508,10 +1518,10 @@
   "facts": "Women's Cuju players were not allowed to use their hands or feet. Yet this ancient football predecessor had strict rules. Here's what really happened. First recorded in the 3rd century BC, women used heads and chests. Why did they play that way? Because they were not allowed to use hands or feet. And that's not even the strangest part. The women played with smaller teams. Smaller fields made women's Cuju popular during festivals, just like professional Cuju teams.",
   "stats": {
    "latest": {
-    "view": 35,
+    "view": 36,
     "like": 0,
     "comment": 1,
-    "age_days": 4.77
+    "age_days": 5.63
    },
    "1d": {
     "view": 31,
@@ -1559,10 +1569,10 @@
   "facts": "Football child mascots started in Brazil in 1976 to stop violence. Yet this tradition started in Brazil in 1976. Here is why. Ronan Ramos Oliveira suggested children join players to bring innocence and attract families. Why does that matter? Because it also deters hooliganism and violence. And that is not even the strangest part. Some clubs even walk with dogs! Now you know why football players walk out with children.",
   "stats": {
    "latest": {
-    "view": 43,
+    "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 3.89
+    "age_days": 4.75
    },
    "1d": {
     "view": 43,
@@ -1612,7 +1622,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 3.77
+    "age_days": 4.63
    },
    "1d": {
     "view": 93,
@@ -1662,7 +1672,7 @@
     "view": 228,
     "like": 2,
     "comment": 1,
-    "age_days": 2.89
+    "age_days": 3.75
    },
    "1d": {
     "view": 219,
@@ -1712,7 +1722,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 2.77
+    "age_days": 3.63
    },
    "1d": {
     "view": 51,
@@ -1763,9 +1773,14 @@
     "view": 71,
     "like": 2,
     "comment": 1,
-    "age_days": 1.89
+    "age_days": 2.75
    },
    "1d": {
+    "view": 71,
+    "like": 2,
+    "comment": 1
+   },
+   "2d": {
     "view": 71,
     "like": 2,
     "comment": 1
@@ -1809,9 +1824,14 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 1.77
+    "age_days": 2.63
    },
    "1d": {
+    "view": 9,
+    "like": 1,
+    "comment": 1
+   },
+   "2d": {
     "view": 9,
     "like": 1,
     "comment": 1
@@ -1855,7 +1875,12 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 0.89
+    "age_days": 1.75
+   },
+   "1d": {
+    "view": 0,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -1891,7 +1916,12 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 0.77
+    "age_days": 1.63
+   },
+   "1d": {
+    "view": 0,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -1922,7 +1952,15 @@
   "style": "doc-v1",
   "mood": "wonder",
   "answer": "Alliinase",
-  "facts": "Why do onions make your eyes sting? Yet slicing them breaks open cell walls. This releases alliinase enzymes into the air. Lachrymatory factor synthase then creates syn-propanethial S-oxide. This volatile liquid triggers your tearing and stinging. Cooking decomposes this compound, turning the taste sweet."
+  "facts": "Why do onions make your eyes sting? Yet slicing them breaks open cell walls. This releases alliinase enzymes into the air. Lachrymatory factor synthase then creates syn-propanethial S-oxide. This volatile liquid triggers your tearing and stinging. Cooking decomposes this compound, turning the taste sweet.",
+  "stats": {
+   "latest": {
+    "view": 4,
+    "like": 1,
+    "comment": 1,
+    "age_days": 0.75
+   }
+  }
  },
  {
   "date": "2026-12-16T21:32",
@@ -1950,6 +1988,42 @@
   "style": "doc-v1",
   "mood": "wonder",
   "answer": "About 1,500",
-  "facts": "How do microscopic water bears survive extreme conditions that kill almost any other life? Yet they are not true extremophiles. Here's why. Why does that matter? Because their chances of dying increase the longer they endure harsh environments. They survive by suspending their metabolism into a cryptobiotic tun state. And that's not even the strangest part. Fossil evidence shows they date back some 500 million years to the Cambrian."
+  "facts": "How do microscopic water bears survive extreme conditions that kill almost any other life? Yet they are not true extremophiles. Here's why. Why does that matter? Because their chances of dying increase the longer they endure harsh environments. They survive by suspending their metabolism into a cryptobiotic tun state. And that's not even the strangest part. Fossil evidence shows they date back some 500 million years to the Cambrian.",
+  "stats": {
+   "latest": {
+    "view": 4,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.63
+   }
+  }
+ },
+ {
+  "date": "2026-12-17T18:14",
+  "topic": "Why Are Almost All Calico Cats Female? 🐱",
+  "title": "Why Are Almost All Calico Cats Female? 🐱",
+  "video_id": "5oowH2QDXxI",
+  "publish_at": "2026-12-18T00:00:00Z",
+  "slot": "2026-12-18T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calico_cat"
+  ],
+  "hook": "Almost every calico cat you see is female.",
+  "hook_score": 37.8,
+  "voice": "gemini:Kore",
+  "seconds": 26.8,
+  "demand": 4843176,
+  "music": "Daybreak",
+  "theme": "cells and DNA",
+  "category": "explained",
+  "length": "short",
+  "words": 71,
+  "seasonal": false,
+  "question": "What is the German word for a calico cat? 👇",
+  "rubric": "biology",
+  "style": "doc-v1",
+  "mood": "wonder",
+  "answer": "Glückskatze",
+  "facts": "Almost every calico cat you see is female. Yet male calicos do exist. Here's why. The orange fur gene sits on the X chromosome. Why does that matter? Because females have two X chromosomes, carrying both orange and black. But the real twist comes next. Males have one X, making male calicos a one in ten thousand anomaly. This chromosome rule is why almost every calico cat you see is female."
  }
 ]

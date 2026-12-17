@@ -1,11 +1,11 @@
 # What works on World in a Shot
 
-Updated 2026-12-15, based on 88 videos.
+Updated 2026-12-17, based on 98 videos.
 
-- Prioritize timeless curiosity themes about everyday systems, rules, and history (such as sports rules or cultural origins) over ephemeral news items, as they form the core future of the channel.
-- Formulate hooks that instantly reveal a surprising paradox, counter-intuitive fact, or hidden mechanism in the very first sentence to boost retention.
-- Keep curiosity and explanation videos concise (around 20 to 35 seconds), since longer formats in this dataset often suffer from lower completion rates.
-- Align topic selection with high-demand search or trending cultural curiosities on YouTube to capture baseline viewer interest effectively.
-- Ensure title and hook phrasing remain strictly factual, objective, and unbiased, avoiding over-sensationalized or politically skewed framing.
+- Keep video length concise (ideally 20–30 seconds): shorter curiosity Shorts consistently achieve higher watch percentages (e.g., 84.9% vs. under 40% for videos over 50 seconds) and higher 2-day view counts.
+- Frame titles as direct 'Why' questions: curiosity videos titled with 'Why...' ('Why Taking Shirt Off Gets a Yellow Card', 'Why England Stopped Calling It Soccer') consistently outperform indirect phrasing.
+- Focus on mainstream sports rules and everyday physical/geographical quirks: topics tied to widely recognized subjects (football rules, flight reactions, national time zones) generate stronger engagement than highly abstract or niche curiosities.
+- Craft the hook (first sentence) around a direct, surprising contrast or rule: state the intriguing core fact immediately (e.g., comparing shirt removal to diving) rather than building up slowly.
+- Use relevant emojis at the end of titles: top-performing curiosity Shorts frequently feature a single thematic emoji (🟨, ⚽, ✈️, 🇨🇳) to draw visual attention.
 
-Best so far: Why Trump Renamed CA Forest After John Wayne 🌲; Why Taking Shirt Off Gets a Yellow Card 🟨; Why Does China Use Only One Time Zone? 🇨🇳
+Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Why Does China Use Only One Time Zone? 🇨🇳; Why England Stopped Calling It Soccer
