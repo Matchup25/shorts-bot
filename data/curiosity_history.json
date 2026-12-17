@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 19.92
+    "age_days": 20.1
    },
    "2d": {
     "view": 348,
@@ -35,7 +35,7 @@
    }
   },
   "retention": {
-   "views": 347,
+   "views": 348,
    "avg_pct": 63.5,
    "avg_sec": 53
   }
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 18.92
+    "age_days": 19.1
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 17.92
+    "age_days": 18.1
    },
    "1d": {
     "view": 4,
@@ -127,7 +127,7 @@
    }
   },
   "retention": {
-   "views": 10,
+   "views": 11,
    "avg_pct": 9.3,
    "avg_sec": 7
   }
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 17.04
+    "age_days": 17.23
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 16.63
+    "age_days": 16.81
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 16.51
+    "age_days": 16.69
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 16.25
+    "age_days": 16.43
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 15.75
+    "age_days": 15.94
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 15.63
+    "age_days": 15.81
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 14.75
+    "age_days": 14.94
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 14.63
+    "age_days": 14.81
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 13.75
+    "age_days": 13.94
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 13.63
+    "age_days": 13.81
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 12.75
+    "age_days": 12.94
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 12.63
+    "age_days": 12.81
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 11.75
+    "age_days": 11.94
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 11.63
+    "age_days": 11.81
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 323,
     "like": 3,
     "comment": 1,
-    "age_days": 10.75
+    "age_days": 10.94
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 10.63
+    "age_days": 10.81
    },
    "1d": {
     "view": 93,
@@ -1006,7 +1006,7 @@
    }
   },
   "retention": {
-   "views": 123,
+   "views": 124,
    "avg_pct": 41.1,
    "avg_sec": 13
   }
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 9.75
+    "age_days": 9.94
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 9.63
+    "age_days": 9.81
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 189,
     "like": 0,
     "comment": 1,
-    "age_days": 8.75
+    "age_days": 8.94
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 8.63
+    "age_days": 8.81
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 7.75
+    "age_days": 7.94
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 7.63
+    "age_days": 7.81
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 6.75
+    "age_days": 6.94
    },
    "1d": {
     "view": 49,
@@ -1420,7 +1420,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 6.63
+    "age_days": 6.81
    },
    "1d": {
     "view": 812,
@@ -1470,7 +1470,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 5.75
+    "age_days": 5.94
    },
    "1d": {
     "view": 250,
@@ -1521,7 +1521,7 @@
     "view": 36,
     "like": 0,
     "comment": 1,
-    "age_days": 5.63
+    "age_days": 5.81
    },
    "1d": {
     "view": 31,
@@ -1535,9 +1535,9 @@
    }
   },
   "retention": {
-   "views": 31,
-   "avg_pct": 48.7,
-   "avg_sec": 12
+   "views": 35,
+   "avg_pct": 34.7,
+   "avg_sec": 9
   }
  },
  {
@@ -1572,7 +1572,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 4.75
+    "age_days": 4.94
    },
    "1d": {
     "view": 43,
@@ -1586,8 +1586,8 @@
    }
   },
   "retention": {
-   "views": 43,
-   "avg_pct": 33.5,
+   "views": 44,
+   "avg_pct": 34.1,
    "avg_sec": 9
   }
  },
@@ -1622,7 +1622,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 4.63
+    "age_days": 4.81
    },
    "1d": {
     "view": 93,
@@ -1672,7 +1672,7 @@
     "view": 228,
     "like": 2,
     "comment": 1,
-    "age_days": 3.75
+    "age_days": 3.94
    },
    "1d": {
     "view": 219,
@@ -1686,9 +1686,9 @@
    }
   },
   "retention": {
-   "views": 199,
-   "avg_pct": 40.6,
-   "avg_sec": 9
+   "views": 238,
+   "avg_pct": 48.5,
+   "avg_sec": 11
   }
  },
  {
@@ -1722,7 +1722,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 3.63
+    "age_days": 3.81
    },
    "1d": {
     "view": 51,
@@ -1773,7 +1773,7 @@
     "view": 71,
     "like": 2,
     "comment": 1,
-    "age_days": 2.75
+    "age_days": 2.94
    },
    "1d": {
     "view": 71,
@@ -1787,8 +1787,8 @@
    }
   },
   "retention": {
-   "views": 53,
-   "avg_pct": 51.7,
+   "views": 75,
+   "avg_pct": 52.0,
    "avg_sec": 13
   }
  },
@@ -1824,7 +1824,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 2.63
+    "age_days": 2.81
    },
    "1d": {
     "view": 9,
@@ -1838,9 +1838,9 @@
    }
   },
   "retention": {
-   "views": 3,
-   "avg_pct": 99.6,
-   "avg_sec": 23
+   "views": 9,
+   "avg_pct": 109.0,
+   "avg_sec": 26
   }
  },
  {
@@ -1875,13 +1875,18 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 1.75
+    "age_days": 1.94
    },
    "1d": {
     "view": 0,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 0,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -1916,13 +1921,18 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 1.63
+    "age_days": 1.81
    },
    "1d": {
     "view": 0,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 0,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -1955,10 +1965,10 @@
   "facts": "Why do onions make your eyes sting? Yet slicing them breaks open cell walls. This releases alliinase enzymes into the air. Lachrymatory factor synthase then creates syn-propanethial S-oxide. This volatile liquid triggers your tearing and stinging. Cooking decomposes this compound, turning the taste sweet.",
   "stats": {
    "latest": {
-    "view": 4,
+    "view": 6,
     "like": 1,
     "comment": 1,
-    "age_days": 0.75
+    "age_days": 0.94
    }
   }
  },
@@ -1991,10 +2001,10 @@
   "facts": "How do microscopic water bears survive extreme conditions that kill almost any other life? Yet they are not true extremophiles. Here's why. Why does that matter? Because their chances of dying increase the longer they endure harsh environments. They survive by suspending their metabolism into a cryptobiotic tun state. And that's not even the strangest part. Fossil evidence shows they date back some 500 million years to the Cambrian.",
   "stats": {
    "latest": {
-    "view": 4,
+    "view": 5,
     "like": 0,
     "comment": 1,
-    "age_days": 0.63
+    "age_days": 0.81
    }
   }
  },
@@ -2025,5 +2035,33 @@
   "mood": "wonder",
   "answer": "Glückskatze",
   "facts": "Almost every calico cat you see is female. Yet male calicos do exist. Here's why. The orange fur gene sits on the X chromosome. Why does that matter? Because females have two X chromosomes, carrying both orange and black. But the real twist comes next. Males have one X, making male calicos a one in ten thousand anomaly. This chromosome rule is why almost every calico cat you see is female."
+ },
+ {
+  "date": "2026-12-17T22:34",
+  "topic": "Why Are White Sand Beaches Made of Fish Poop? 🏝️",
+  "title": "Why White Sand Beaches Are Fish Poop",
+  "video_id": "BFakVc2Xnhk",
+  "publish_at": "2026-12-18T03:00:00Z",
+  "slot": "2026-12-18T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parrotfish"
+  ],
+  "hook": "White sand beaches are actually made of parrotfish poop.",
+  "hook_score": 40.8,
+  "voice": "gemini:Enceladus",
+  "seconds": 22.1,
+  "demand": 2972870,
+  "music": "Daybreak",
+  "theme": "ocean life",
+  "category": "explained",
+  "length": "short",
+  "words": 64,
+  "seasonal": false,
+  "question": "Guess: how much sand can one humphead parrotfish produce in a day? 👇",
+  "rubric": "biology",
+  "style": "doc-v1",
+  "mood": "wonder",
+  "answer": "Almost 250 g",
+  "facts": "White sand beaches are actually made of parrotfish poop. Yet they do not just eat coral for fun. Here is why. Why does that matter? Because their teeth grind down rock and coral. After digesting the edible portions, they excrete the rest as sand. And that is not even the strangest part. A single humphead parrotfish can produce ninety kilograms of sand each year."
  }
 ]
