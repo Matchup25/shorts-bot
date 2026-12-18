@@ -1222,5 +1222,14 @@
   "link": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
   "headline": "Students will soon use Google Search without AI",
   "media_id": "18113645008954997"
+ },
+ {
+  "slot": "2026-12-18T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-18T02:47+00:00",
+  "title": "Sicily to offer €500 a month to stop young people leaving",
+  "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+  "headline": "Sicily offers €500 monthly to keep young residents home",
+  "media_id": "17900317470653329"
  }
 ]
