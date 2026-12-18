@@ -1249,5 +1249,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
   "headline": "Anthropic paid its UK staff £1.2 million on average",
   "media_id": "18112265807347518"
+ },
+ {
+  "slot": "2026-12-18T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-18T17:48+00:00",
+  "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+  "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+  "headline": "A chimpanzee has become the first to receive a pacemaker",
+  "media_id": "18351854455250600"
  }
 ]
