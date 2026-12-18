@@ -1258,5 +1258,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
   "headline": "A chimpanzee has become the first to receive a pacemaker",
   "media_id": "18351854455250600"
+ },
+ {
+  "slot": "2026-12-18T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-18T20:48+00:00",
+  "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+  "link": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+  "headline": "Global leaf photosynthesis rose by 25% over a century",
+  "media_id": "18113744321195725"
  }
 ]
