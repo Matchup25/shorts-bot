@@ -1240,5 +1240,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
   "headline": "A city park is recruiting volunteer goat checkers",
   "media_id": "18021555269975043"
+ },
+ {
+  "slot": "2026-12-18T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-18T14:48+00:00",
+  "title": "Anthropic paid UK staff £1.2m on average last year",
+  "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+  "headline": "Anthropic paid its UK staff £1.2 million on average",
+  "media_id": "18112265807347518"
  }
 ]
