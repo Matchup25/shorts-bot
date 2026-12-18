@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 20.1
+    "age_days": 21.0
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 19.1
+    "age_days": 20.0
    },
    "1d": {
     "view": 23,
@@ -105,10 +105,10 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 12,
+    "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 18.1
+    "age_days": 19.0
    },
    "1d": {
     "view": 4,
@@ -127,7 +127,7 @@
    }
   },
   "retention": {
-   "views": 11,
+   "views": 12,
    "avg_pct": 9.3,
    "avg_sec": 7
   }
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 17.23
+    "age_days": 18.13
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 16.81
+    "age_days": 17.71
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 16.69
+    "age_days": 17.59
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 16.43
+    "age_days": 17.33
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 15.94
+    "age_days": 16.83
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 15.81
+    "age_days": 16.71
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 14.94
+    "age_days": 15.83
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 14.81
+    "age_days": 15.71
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 13.94
+    "age_days": 14.83
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 13.81
+    "age_days": 14.71
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 12.94
+    "age_days": 13.83
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 12.81
+    "age_days": 13.71
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 11.94
+    "age_days": 12.83
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 11.81
+    "age_days": 12.71
    },
    "1d": {
     "view": 50,
@@ -929,10 +929,10 @@
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname.",
   "stats": {
    "latest": {
-    "view": 323,
+    "view": 324,
     "like": 3,
     "comment": 1,
-    "age_days": 10.94
+    "age_days": 11.83
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 10.81
+    "age_days": 11.71
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 9.94
+    "age_days": 10.83
    },
    "1d": {
     "view": 42,
@@ -1060,7 +1060,7 @@
    }
   },
   "retention": {
-   "views": 42,
+   "views": 43,
    "avg_pct": 28.1,
    "avg_sec": 9
   }
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 9.81
+    "age_days": 10.71
    },
    "1d": {
     "view": 37,
@@ -1147,10 +1147,10 @@
   "facts": "Unlike most clubs, Real Madrid is owned entirely by its members. Yet in 2024, it reached six point six billion dollars in value. Here is why. Founded in 1902, the founders wanted a mass sport accessible to everyone. So they set membership fees at just two pesetas a month. That legacy of fan ownership stayed through every single trophy.",
   "stats": {
    "latest": {
-    "view": 189,
+    "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 8.94
+    "age_days": 9.83
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 8.81
+    "age_days": 9.71
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 7.94
+    "age_days": 8.83
    },
    "1d": {
     "view": 140,
@@ -1279,7 +1279,7 @@
    }
   },
   "retention": {
-   "views": 156,
+   "views": 157,
    "avg_pct": 56.8,
    "avg_sec": 14
   }
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 7.81
+    "age_days": 8.71
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 6.94
+    "age_days": 7.83
    },
    "1d": {
     "view": 49,
@@ -1378,6 +1378,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 49,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
     "view": 49,
     "like": 0,
     "comment": 1
@@ -1420,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 6.81
+    "age_days": 7.71
    },
    "1d": {
     "view": 812,
@@ -1431,10 +1436,15 @@
     "view": 817,
     "like": 1,
     "comment": 1
+   },
+   "7d": {
+    "view": 819,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 817,
+   "views": 819,
    "avg_pct": 84.9,
    "avg_sec": 18
   }
@@ -1470,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 5.94
+    "age_days": 6.83
    },
    "1d": {
     "view": 250,
@@ -1518,10 +1528,10 @@
   "facts": "Women's Cuju players were not allowed to use their hands or feet. Yet this ancient football predecessor had strict rules. Here's what really happened. First recorded in the 3rd century BC, women used heads and chests. Why did they play that way? Because they were not allowed to use hands or feet. And that's not even the strangest part. The women played with smaller teams. Smaller fields made women's Cuju popular during festivals, just like professional Cuju teams.",
   "stats": {
    "latest": {
-    "view": 36,
+    "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 5.81
+    "age_days": 6.71
    },
    "1d": {
     "view": 31,
@@ -1535,7 +1545,7 @@
    }
   },
   "retention": {
-   "views": 35,
+   "views": 36,
    "avg_pct": 34.7,
    "avg_sec": 9
   }
@@ -1572,7 +1582,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 4.94
+    "age_days": 5.83
    },
    "1d": {
     "view": 43,
@@ -1586,7 +1596,7 @@
    }
   },
   "retention": {
-   "views": 44,
+   "views": 43,
    "avg_pct": 34.1,
    "avg_sec": 9
   }
@@ -1622,7 +1632,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 4.81
+    "age_days": 5.71
    },
    "1d": {
     "view": 93,
@@ -1669,10 +1679,10 @@
   "facts": "Every mosquito bite you get comes from a female. Yet male mosquitoes never drink blood. Here's why. Males only drink plant nectar, vibrating their wings up to six hundred times per second. Why do females target humans? Because they need blood protein to lay eggs. And that's not even the strangest part. Females sniff carbon dioxide from your breath to hunt.",
   "stats": {
    "latest": {
-    "view": 228,
+    "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 3.94
+    "age_days": 4.83
    },
    "1d": {
     "view": 219,
@@ -1686,7 +1696,7 @@
    }
   },
   "retention": {
-   "views": 238,
+   "views": 237,
    "avg_pct": 48.5,
    "avg_sec": 11
   }
@@ -1722,7 +1732,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 3.81
+    "age_days": 4.71
    },
    "1d": {
     "view": 51,
@@ -1736,7 +1746,7 @@
    }
   },
   "retention": {
-   "views": 54,
+   "views": 51,
    "avg_pct": 50.1,
    "avg_sec": 8
   }
@@ -1770,10 +1780,10 @@
   "facts": "Peppers evolved heat specifically to stop mammals from crushing their seeds. Yet mammals were the target. Here's why. Mammals have molars that crush chili seeds, destroying them completely. Why does that matter? Because birds cannot feel capsaicin at all. And that's not even the strangest part. Capsaicin also stops dangerous fungal infections. This dual defense protects seeds from rot and teeth, leaving you burning.",
   "stats": {
    "latest": {
-    "view": 71,
+    "view": 72,
     "like": 2,
     "comment": 1,
-    "age_days": 2.94
+    "age_days": 3.83
    },
    "1d": {
     "view": 71,
@@ -1824,7 +1834,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 2.81
+    "age_days": 3.71
    },
    "1d": {
     "view": 9,
@@ -1875,9 +1885,14 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 1.94
+    "age_days": 2.83
    },
    "1d": {
+    "view": 0,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
     "view": 0,
     "like": 0,
     "comment": 1
@@ -1921,9 +1936,14 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 1.81
+    "age_days": 2.71
    },
    "1d": {
+    "view": 0,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
     "view": 0,
     "like": 0,
     "comment": 1
@@ -1965,11 +1985,21 @@
   "facts": "Why do onions make your eyes sting? Yet slicing them breaks open cell walls. This releases alliinase enzymes into the air. Lachrymatory factor synthase then creates syn-propanethial S-oxide. This volatile liquid triggers your tearing and stinging. Cooking decomposes this compound, turning the taste sweet.",
   "stats": {
    "latest": {
-    "view": 6,
+    "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 0.94
+    "age_days": 1.83
+   },
+   "1d": {
+    "view": 7,
+    "like": 1,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 3,
+   "avg_pct": 101.6,
+   "avg_sec": 19
   }
  },
  {
@@ -2001,11 +2031,21 @@
   "facts": "How do microscopic water bears survive extreme conditions that kill almost any other life? Yet they are not true extremophiles. Here's why. Why does that matter? Because their chances of dying increase the longer they endure harsh environments. They survive by suspending their metabolism into a cryptobiotic tun state. And that's not even the strangest part. Fossil evidence shows they date back some 500 million years to the Cambrian.",
   "stats": {
    "latest": {
-    "view": 5,
+    "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 0.81
+    "age_days": 1.71
+   },
+   "1d": {
+    "view": 6,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 0,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -2034,7 +2074,15 @@
   "style": "doc-v1",
   "mood": "wonder",
   "answer": "Glückskatze",
-  "facts": "Almost every calico cat you see is female. Yet male calicos do exist. Here's why. The orange fur gene sits on the X chromosome. Why does that matter? Because females have two X chromosomes, carrying both orange and black. But the real twist comes next. Males have one X, making male calicos a one in ten thousand anomaly. This chromosome rule is why almost every calico cat you see is female."
+  "facts": "Almost every calico cat you see is female. Yet male calicos do exist. Here's why. The orange fur gene sits on the X chromosome. Why does that matter? Because females have two X chromosomes, carrying both orange and black. But the real twist comes next. Males have one X, making male calicos a one in ten thousand anomaly. This chromosome rule is why almost every calico cat you see is female.",
+  "stats": {
+   "latest": {
+    "view": 36,
+    "like": 1,
+    "comment": 0,
+    "age_days": 0.83
+   }
+  }
  },
  {
   "date": "2026-12-17T22:34",
@@ -2062,6 +2110,42 @@
   "style": "doc-v1",
   "mood": "wonder",
   "answer": "Almost 250 g",
-  "facts": "White sand beaches are actually made of parrotfish poop. Yet they do not just eat coral for fun. Here is why. Why does that matter? Because their teeth grind down rock and coral. After digesting the edible portions, they excrete the rest as sand. And that is not even the strangest part. A single humphead parrotfish can produce ninety kilograms of sand each year."
+  "facts": "White sand beaches are actually made of parrotfish poop. Yet they do not just eat coral for fun. Here is why. Why does that matter? Because their teeth grind down rock and coral. After digesting the edible portions, they excrete the rest as sand. And that is not even the strangest part. A single humphead parrotfish can produce ninety kilograms of sand each year.",
+  "stats": {
+   "latest": {
+    "view": 12,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.71
+   }
+  }
+ },
+ {
+  "date": "2026-12-18T20:09",
+  "topic": "Why Do Pigeons Bob Their Heads When Walking?",
+  "title": "Why Do Pigeons Bob Their Heads?",
+  "video_id": "ATsio-mKQaA",
+  "publish_at": "2026-12-19T00:00:00Z",
+  "slot": "2026-12-19T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Columbidae"
+  ],
+  "hook": "Why do pigeons bob their heads when walking?",
+  "hook_score": 30.0,
+  "voice": "gemini:Sulafat",
+  "seconds": 19.0,
+  "demand": 3264793,
+  "music": "Daybreak",
+  "theme": "animals",
+  "category": "explained",
+  "length": "short",
+  "words": 55,
+  "seasonal": false,
+  "question": "Guess: how many species are in the pigeon and dove family? 👇",
+  "rubric": "biology",
+  "style": "doc-v1",
+  "mood": "wonder",
+  "answer": "353",
+  "facts": "Why do pigeons bob their heads when walking? Yet they do not do it on treadmills. Here's why. In 1978, Dr. Barrie J. Frost showed surroundings stay constant there. Why does that matter? Because a 1975 test by Dr. Mark B. Friedman proved they want constant vision. So head bobbing locks their view in place."
  }
 ]

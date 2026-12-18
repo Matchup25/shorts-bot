@@ -1,11 +1,10 @@
 # What works on World in a Shot
 
-Updated 2026-12-17, based on 98 videos.
+Updated 2026-12-18, based on 103 videos.
 
-- Keep video length concise (ideally 20–30 seconds): shorter curiosity Shorts consistently achieve higher watch percentages (e.g., 84.9% vs. under 40% for videos over 50 seconds) and higher 2-day view counts.
-- Frame titles as direct 'Why' questions: curiosity videos titled with 'Why...' ('Why Taking Shirt Off Gets a Yellow Card', 'Why England Stopped Calling It Soccer') consistently outperform indirect phrasing.
-- Focus on mainstream sports rules and everyday physical/geographical quirks: topics tied to widely recognized subjects (football rules, flight reactions, national time zones) generate stronger engagement than highly abstract or niche curiosities.
-- Craft the hook (first sentence) around a direct, surprising contrast or rule: state the intriguing core fact immediately (e.g., comparing shirt removal to diving) rather than building up slowly.
-- Use relevant emojis at the end of titles: top-performing curiosity Shorts frequently feature a single thematic emoji (🟨, ⚽, ✈️, 🇨🇳) to draw visual attention.
+- Prioritize timeless 'World Explained' curiosity topics over breaking news, as they align with the channel's strategic future.
+- Target high viewer retention by keeping curiosity scripts tightly paced, since top-performing educational shorts maintain strong engagement.
+- Leverage sports-related historical curiosities (such as football rules and history) as they consistently draw higher view counts and engagement on this channel.
+- Ensure hooks clearly state the core curiosity or mechanism right away to maintain audience attention through the first few seconds.
 
-Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Why Does China Use Only One Time Zone? 🇨🇳; Why England Stopped Calling It Soccer
+Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Why England Stopped Calling It Soccer; Why Football Matches Last 90 Minutes ⚽
