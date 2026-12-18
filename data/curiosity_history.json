@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 21.0
+    "age_days": 21.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 20.0
+    "age_days": 20.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 19.0
+    "age_days": 19.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 18.13
+    "age_days": 18.28
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 17.71
+    "age_days": 17.87
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 66,
     "like": 1,
     "comment": 1,
-    "age_days": 17.59
+    "age_days": 17.75
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 17.33
+    "age_days": 17.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 16.83
+    "age_days": 16.99
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 16.71
+    "age_days": 16.87
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 15.83
+    "age_days": 15.99
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 15.71
+    "age_days": 15.87
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 14.83
+    "age_days": 14.99
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 14.71
+    "age_days": 14.87
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 13.83
+    "age_days": 13.99
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 13.71
+    "age_days": 13.87
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 12.83
+    "age_days": 12.99
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 12.71
+    "age_days": 12.87
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 324,
     "like": 3,
     "comment": 1,
-    "age_days": 11.83
+    "age_days": 11.99
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 11.71
+    "age_days": 11.87
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 10.83
+    "age_days": 10.99
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 10.71
+    "age_days": 10.87
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 9.83
+    "age_days": 9.99
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 9.71
+    "age_days": 9.87
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 8.83
+    "age_days": 8.99
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 8.71
+    "age_days": 8.87
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 7.83
+    "age_days": 7.99
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 7.71
+    "age_days": 7.87
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 6.83
+    "age_days": 6.99
    },
    "1d": {
     "view": 250,
@@ -1531,7 +1531,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 6.71
+    "age_days": 6.87
    },
    "1d": {
     "view": 31,
@@ -1582,7 +1582,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 5.83
+    "age_days": 5.99
    },
    "1d": {
     "view": 43,
@@ -1632,7 +1632,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 5.71
+    "age_days": 5.87
    },
    "1d": {
     "view": 93,
@@ -1682,7 +1682,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 4.83
+    "age_days": 4.99
    },
    "1d": {
     "view": 219,
@@ -1732,7 +1732,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 4.71
+    "age_days": 4.87
    },
    "1d": {
     "view": 51,
@@ -1783,7 +1783,7 @@
     "view": 72,
     "like": 2,
     "comment": 1,
-    "age_days": 3.83
+    "age_days": 3.99
    },
    "1d": {
     "view": 71,
@@ -1834,7 +1834,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 3.71
+    "age_days": 3.87
    },
    "1d": {
     "view": 9,
@@ -1885,7 +1885,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 2.83
+    "age_days": 2.99
    },
    "1d": {
     "view": 0,
@@ -1936,7 +1936,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 2.71
+    "age_days": 2.87
    },
    "1d": {
     "view": 0,
@@ -1988,7 +1988,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 1.83
+    "age_days": 1.99
    },
    "1d": {
     "view": 7,
@@ -2034,7 +2034,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 1.71
+    "age_days": 1.87
    },
    "1d": {
     "view": 6,
@@ -2077,10 +2077,10 @@
   "facts": "Almost every calico cat you see is female. Yet male calicos do exist. Here's why. The orange fur gene sits on the X chromosome. Why does that matter? Because females have two X chromosomes, carrying both orange and black. But the real twist comes next. Males have one X, making male calicos a one in ten thousand anomaly. This chromosome rule is why almost every calico cat you see is female.",
   "stats": {
    "latest": {
-    "view": 36,
+    "view": 38,
     "like": 1,
     "comment": 0,
-    "age_days": 0.83
+    "age_days": 0.99
    }
   }
  },
@@ -2113,10 +2113,10 @@
   "facts": "White sand beaches are actually made of parrotfish poop. Yet they do not just eat coral for fun. Here is why. Why does that matter? Because their teeth grind down rock and coral. After digesting the edible portions, they excrete the rest as sand. And that is not even the strangest part. A single humphead parrotfish can produce ninety kilograms of sand each year.",
   "stats": {
    "latest": {
-    "view": 12,
+    "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 0.71
+    "age_days": 0.87
    }
   }
  },
@@ -2147,5 +2147,33 @@
   "mood": "wonder",
   "answer": "353",
   "facts": "Why do pigeons bob their heads when walking? Yet they do not do it on treadmills. Here's why. In 1978, Dr. Barrie J. Frost showed surroundings stay constant there. Why does that matter? Because a 1975 test by Dr. Mark B. Friedman proved they want constant vision. So head bobbing locks their view in place."
+ },
+ {
+  "date": "2026-12-18T23:56",
+  "topic": "Why Can Bamboo Grow Three Feet in a Day?",
+  "title": "How Fast Does Bamboo Grow Really?",
+  "video_id": "4RhrpvTqeac",
+  "publish_at": "2026-12-19T03:00:00Z",
+  "slot": "2026-12-19T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bamboo"
+  ],
+  "hook": "Ninety-one centimeters in one day: that is how fast certain bamboo species can grow.",
+  "hook_score": 25.9,
+  "voice": "gemini:Algenib",
+  "seconds": 23.8,
+  "demand": 29899388,
+  "music": "Daybreak",
+  "theme": "plants",
+  "category": "explained",
+  "length": "short",
+  "words": 77,
+  "seasonal": false,
+  "question": "Guess: what is the maximum recorded bamboo growth in twenty-four hours in inches? 👇",
+  "rubric": "biology",
+  "style": "doc-v1",
+  "mood": "wonder",
+  "answer": "47.2 inches",
+  "facts": "Ninety-one centimeters in one day: that is how fast certain bamboo species can grow. Yet that extraordinary speed relies on a unique rhizome-dependent system. Here is why. Why does that matter? Because individual culms emerge from the ground at their full diameter. And that is not even the strangest part. Each shoot grows to its full height in just three months. You would think it stops there, but the pulpy wall simply hardens over the next year."
  }
 ]
