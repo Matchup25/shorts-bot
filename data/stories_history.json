@@ -1366,5 +1366,14 @@
   "link": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
   "headline": "Some pro athletes think the US moon landing was fake.",
   "media_id": "18138429430776508"
+ },
+ {
+  "slot": "2026-12-20T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-20T23:48+00:00",
+  "title": "Local New York governments sue Trump over Lake Ontario name change",
+  "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+  "headline": "Lake Ontario's Indigenous name predates the US and Canada.",
+  "media_id": "18034932284879861"
  }
 ]
