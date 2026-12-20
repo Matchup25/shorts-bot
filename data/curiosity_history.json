@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 22.16
+    "age_days": 22.98
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 21.16
+    "age_days": 21.98
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 20.16
+    "age_days": 20.98
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 19.28
+    "age_days": 20.11
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 18.87
+    "age_days": 19.69
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 18.75
+    "age_days": 19.57
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 18.49
+    "age_days": 19.31
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 17.99
+    "age_days": 18.82
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 17.87
+    "age_days": 18.69
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 16.99
+    "age_days": 17.82
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 16.87
+    "age_days": 17.69
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 15.99
+    "age_days": 16.82
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 15.87
+    "age_days": 16.69
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 14.99
+    "age_days": 15.82
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 14.87
+    "age_days": 15.69
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 13.99
+    "age_days": 14.82
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 13.87
+    "age_days": 14.69
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 324,
     "like": 3,
     "comment": 1,
-    "age_days": 12.99
+    "age_days": 13.82
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 12.87
+    "age_days": 13.69
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 11.99
+    "age_days": 12.82
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 11.87
+    "age_days": 12.69
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 10.99
+    "age_days": 11.82
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 11.69
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 9.99
+    "age_days": 10.82
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 10.69
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 8.99
+    "age_days": 9.82
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 9.69
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 7.99
+    "age_days": 8.82
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 8.69
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 6.99
+    "age_days": 7.82
    },
    "1d": {
     "view": 43,
@@ -1600,6 +1600,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 44,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
     "view": 44,
     "like": 0,
     "comment": 1
@@ -1642,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 7.69
    },
    "1d": {
     "view": 93,
@@ -1650,6 +1655,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 93,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
     "view": 93,
     "like": 0,
     "comment": 1
@@ -1692,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 5.99
+    "age_days": 6.82
    },
    "1d": {
     "view": 219,
@@ -1706,9 +1716,9 @@
    }
   },
   "retention": {
-   "views": 233,
-   "avg_pct": 48.5,
-   "avg_sec": 11
+   "views": 228,
+   "avg_pct": 40.6,
+   "avg_sec": 9
   }
  },
  {
@@ -1742,7 +1752,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 6.69
    },
    "1d": {
     "view": 51,
@@ -1793,7 +1803,7 @@
     "view": 73,
     "like": 2,
     "comment": 1,
-    "age_days": 4.99
+    "age_days": 5.82
    },
    "1d": {
     "view": 71,
@@ -1808,8 +1818,8 @@
   },
   "retention": {
    "views": 71,
-   "avg_pct": 52.0,
-   "avg_sec": 13
+   "avg_pct": 49.2,
+   "avg_sec": 12
   }
  },
  {
@@ -1844,7 +1854,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 5.69
    },
    "1d": {
     "view": 9,
@@ -1895,7 +1905,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 3.99
+    "age_days": 4.82
    },
    "1d": {
     "view": 0,
@@ -1946,7 +1956,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 4.69
    },
    "1d": {
     "view": 0,
@@ -1998,7 +2008,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 2.99
+    "age_days": 3.82
    },
    "1d": {
     "view": 7,
@@ -2049,7 +2059,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 3.69
    },
    "1d": {
     "view": 6,
@@ -2097,13 +2107,18 @@
   "facts": "Almost every calico cat you see is female. Yet male calicos do exist. Here's why. The orange fur gene sits on the X chromosome. Why does that matter? Because females have two X chromosomes, carrying both orange and black. But the real twist comes next. Males have one X, making male calicos a one in ten thousand anomaly. This chromosome rule is why almost every calico cat you see is female.",
   "stats": {
    "latest": {
-    "view": 43,
+    "view": 44,
     "like": 1,
     "comment": 0,
-    "age_days": 1.99
+    "age_days": 2.82
    },
    "1d": {
     "view": 43,
+    "like": 1,
+    "comment": 0
+   },
+   "2d": {
+    "view": 44,
     "like": 1,
     "comment": 0
    }
@@ -2143,13 +2158,18 @@
   "facts": "White sand beaches are actually made of parrotfish poop. Yet they do not just eat coral for fun. Here is why. Why does that matter? Because their teeth grind down rock and coral. After digesting the edible portions, they excrete the rest as sand. And that is not even the strangest part. A single humphead parrotfish can produce ninety kilograms of sand each year.",
   "stats": {
    "latest": {
-    "view": 21,
+    "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 2.69
    },
    "1d": {
     "view": 20,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
+    "view": 23,
     "like": 0,
     "comment": 1
    }
@@ -2189,10 +2209,15 @@
   "facts": "Why do pigeons bob their heads when walking? Yet they do not do it on treadmills. Here's why. In 1978, Dr. Barrie J. Frost showed surroundings stay constant there. Why does that matter? Because a 1975 test by Dr. Mark B. Friedman proved they want constant vision. So head bobbing locks their view in place.",
   "stats": {
    "latest": {
-    "view": 13,
+    "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 0.99
+    "age_days": 1.82
+   },
+   "1d": {
+    "view": 15,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -2225,10 +2250,15 @@
   "facts": "Ninety-one centimeters in one day: that is how fast certain bamboo species can grow. Yet that extraordinary speed relies on a unique rhizome-dependent system. Here is why. Why does that matter? Because individual culms emerge from the ground at their full diameter. And that is not even the strangest part. Each shoot grows to its full height in just three months. You would think it stops there, but the pulpy wall simply hardens over the next year.",
   "stats": {
    "latest": {
-    "view": 11,
+    "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 1.69
+   },
+   "1d": {
+    "view": 15,
+    "like": 1,
+    "comment": 1
    }
   }
  },
@@ -2258,7 +2288,15 @@
   "style": "doc-v1",
   "mood": "wonder",
   "answer": "40 percent",
-  "facts": "Did you know your muscles are stronger during lengthening contractions? Yet muscles suffer greater damage when overloaded. Here's why. Chemical energy of fat or glucose is consumed during eccentric work. Why does that matter? Because muscles are approximately forty percent stronger during eccentric contractions. And that's not even the strangest part. Myofilaments slide past each other the opposite way."
+  "facts": "Did you know your muscles are stronger during lengthening contractions? Yet muscles suffer greater damage when overloaded. Here's why. Chemical energy of fat or glucose is consumed during eccentric work. Why does that matter? Because muscles are approximately forty percent stronger during eccentric contractions. And that's not even the strangest part. Myofilaments slide past each other the opposite way.",
+  "stats": {
+   "latest": {
+    "view": 14,
+    "like": 1,
+    "comment": 1,
+    "age_days": 0.82
+   }
+  }
  },
  {
   "date": "2026-12-19T23:55",
@@ -2286,6 +2324,43 @@
   "style": "doc-v1",
   "mood": "mystery",
   "answer": "Eocene",
-  "facts": "Males fuse directly into females in extreme deep-sea sexual parasitism. Yet females can be an order of magnitude larger than males. Here's why. Why does that matter? Because males lack pelvic fins and rely on this attachment. And that's not even the strangest part. Male Photocorynus spiniceps measure just 6.2 to 7.3 millimeters. This extreme sexual dimorphism originated during the Eocene epoch."
+  "facts": "Males fuse directly into females in extreme deep-sea sexual parasitism. Yet females can be an order of magnitude larger than males. Here's why. Why does that matter? Because males lack pelvic fins and rely on this attachment. And that's not even the strangest part. Male Photocorynus spiniceps measure just 6.2 to 7.3 millimeters. This extreme sexual dimorphism originated during the Eocene epoch.",
+  "stats": {
+   "latest": {
+    "view": 10,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.69
+   }
+  }
+ },
+ {
+  "date": "2026-12-20T19:39",
+  "topic": "Why Does Japan Eat KFC for Christmas?",
+  "title": "Japan KFC Christmas: How It Started",
+  "video_id": "IfG-i7U-tUA",
+  "publish_at": "2026-12-21T00:00:00Z",
+  "slot": "2026-12-21T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/KFC_in_Japan",
+   "https://en.wikipedia.org/wiki/Eat_Salmon_on_Christmas!"
+  ],
+  "hook": "A clever marketing trick made Japan eat KFC for Christmas.",
+  "hook_score": 42.2,
+  "voice": "gemini:Kore",
+  "seconds": 23.1,
+  "demand": 2321111,
+  "music": "Familiar Roads",
+  "theme": "traditions by country",
+  "category": "explained",
+  "length": "short",
+  "words": 65,
+  "seasonal": false,
+  "question": "Guess: what year did KFC open its first store in Japan? 👇",
+  "rubric": "christmas",
+  "style": "doc-v1",
+  "mood": "playful",
+  "answer": "1970",
+  "facts": "A clever marketing trick made Japan eat KFC for Christmas. Yet this massive holiday custom started because of a clever marketing trick. Here's why. In 1970, store manager Takeshi Okawara marketed party barrels as a substitute for turkey. Why did it work? Because Christmas lacked widespread traditions in the country back then. By 1974, the Kentucky for Christmas campaign launched nationwide across the entire region."
  }
 ]
