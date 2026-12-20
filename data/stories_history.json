@@ -1348,5 +1348,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
   "headline": "The rare great grey shrike impales prey to eat later",
   "media_id": "18112933334572849"
+ },
+ {
+  "slot": "2026-12-20T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-20T17:48+00:00",
+  "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+  "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+  "headline": "Indigenous community accuses researchers of robbery over elephant study.",
+  "media_id": "18197357242404094"
  }
 ]
