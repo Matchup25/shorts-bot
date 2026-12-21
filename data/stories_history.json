@@ -1384,5 +1384,14 @@
   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
   "headline": "Traditional Christmas pudding sees unexpected sales growth.",
   "media_id": "18102904892388968"
+ },
+ {
+  "slot": "2026-12-21T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-21T14:47+00:00",
+  "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+  "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+  "headline": "An experimental AI model held a wedding and wrote poetry",
+  "media_id": "18121108148037701"
  }
 ]
