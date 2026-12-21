@@ -1393,5 +1393,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
   "headline": "An experimental AI model held a wedding and wrote poetry",
   "media_id": "18121108148037701"
+ },
+ {
+  "slot": "2026-12-21T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-21T17:48+00:00",
+  "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+  "link": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+  "headline": "Scientists make recyclable plastic from carbon dioxide",
+  "media_id": "18001479729107564"
  }
 ]
