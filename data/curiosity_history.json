@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 24.03
+    "age_days": 24.05
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 23.03
+    "age_days": 23.05
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 22.03
+    "age_days": 22.05
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 21.16
+    "age_days": 21.18
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 20.74
+    "age_days": 20.76
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 20.62
+    "age_days": 20.64
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 20.36
+    "age_days": 20.38
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 19.87
+    "age_days": 19.89
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 19.74
+    "age_days": 19.76
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 18.87
+    "age_days": 18.89
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 18.74
+    "age_days": 18.76
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 17.87
+    "age_days": 17.89
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 17.74
+    "age_days": 17.76
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 16.87
+    "age_days": 16.89
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 16.74
+    "age_days": 16.76
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 15.87
+    "age_days": 15.89
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 15.75
+    "age_days": 15.76
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 324,
     "like": 3,
     "comment": 1,
-    "age_days": 14.87
+    "age_days": 14.89
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 14.74
+    "age_days": 14.76
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 13.87
+    "age_days": 13.89
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 13.74
+    "age_days": 13.76
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 12.87
+    "age_days": 12.89
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 12.74
+    "age_days": 12.76
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 11.87
+    "age_days": 11.89
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 11.74
+    "age_days": 11.76
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 10.89
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 10.74
+    "age_days": 10.76
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 9.89
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 9.74
+    "age_days": 9.76
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 8.87
+    "age_days": 8.89
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 8.74
+    "age_days": 8.76
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 7.89
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 7.76
    },
    "1d": {
     "view": 51,
@@ -1813,7 +1813,7 @@
     "view": 73,
     "like": 2,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 6.89
    },
    "1d": {
     "view": 71,
@@ -1864,7 +1864,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 6.76
    },
    "1d": {
     "view": 9,
@@ -1915,7 +1915,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 5.89
    },
    "1d": {
     "view": 0,
@@ -1966,7 +1966,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 5.76
    },
    "1d": {
     "view": 0,
@@ -2018,7 +2018,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 4.89
    },
    "1d": {
     "view": 7,
@@ -2069,7 +2069,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 4.76
    },
    "1d": {
     "view": 6,
@@ -2083,7 +2083,7 @@
    }
   },
   "retention": {
-   "views": 7,
+   "views": 6,
    "avg_pct": 18.6,
    "avg_sec": 4
   }
@@ -2120,7 +2120,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 3.87
+    "age_days": 3.89
    },
    "1d": {
     "view": 43,
@@ -2171,7 +2171,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 3.74
+    "age_days": 3.76
    },
    "1d": {
     "view": 20,
@@ -2222,7 +2222,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 2.89
    },
    "1d": {
     "view": 15,
@@ -2273,7 +2273,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 2.74
+    "age_days": 2.76
    },
    "1d": {
     "view": 15,
@@ -2324,7 +2324,7 @@
     "view": 14,
     "like": 1,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 1.89
    },
    "1d": {
     "view": 14,
@@ -2370,7 +2370,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 1.74
+    "age_days": 1.76
    },
    "1d": {
     "view": 13,
@@ -2417,7 +2417,7 @@
     "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 0.89
    }
   }
  },
@@ -2453,7 +2453,7 @@
     "view": 7,
     "like": 0,
     "comment": 1,
-    "age_days": 0.74
+    "age_days": 0.76
    }
   }
  },
@@ -2484,5 +2484,34 @@
   "mood": "mystery",
   "answer": "16th century",
   "facts": "Why does Santa Claus wear a red coat with white fur? Yet early versions wore green or scarlet robes instead. Why does that matter? Because 16th-century English Father Christmas wore green. And Washington Irving pictured him as a Dutch sailor in green. And that's not even the strangest part. Bishop Saint Nicholas wore canonical robes. Eventually, 19th-century American folklore blended these traditions into the modern red suit."
+ },
+ {
+  "date": "2026-12-21T21:25",
+  "topic": "Why Was Christmas Once Banned in England? 🚫🎄",
+  "title": "Why Was Christmas Banned?",
+  "video_id": "qxSg63bNcZY",
+  "publish_at": "2026-12-22T03:00:00Z",
+  "slot": "2026-12-22T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christmas_controversies",
+   "https://en.wikipedia.org/wiki/Christmas"
+  ],
+  "hook": "Christmas was once completely banned by law in England.",
+  "hook_score": 56.0,
+  "voice": "gemini:Algenib",
+  "seconds": 20.7,
+  "demand": 10040075,
+  "music": "Deeper",
+  "theme": "Christmas history",
+  "category": "explained",
+  "length": "short",
+  "words": 53,
+  "seasonal": false,
+  "question": "Guess: in what century did the Puritans rule England? 👇",
+  "rubric": "christmas",
+  "style": "doc-v1",
+  "mood": "tension",
+  "answer": "17th century",
+  "facts": "Christmas was once completely banned by law in England. Yet the strict Puritans had laws forbidding the celebration. As Calvinists, they objected to the Christian feast during the English Interregnum. Why did that happen? Because unlike Catholics, they viewed the holiday as unbiblical. And that is why history changed how you celebrate today."
  }
 ]
