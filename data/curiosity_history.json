@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 22.98
+    "age_days": 23.16
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 21.98
+    "age_days": 22.16
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 20.98
+    "age_days": 21.16
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 20.11
+    "age_days": 20.28
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 19.69
+    "age_days": 19.87
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 19.57
+    "age_days": 19.75
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 19.31
+    "age_days": 19.49
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 41,
     "like": 0,
     "comment": 1,
-    "age_days": 18.82
+    "age_days": 18.99
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 113,
     "like": 1,
     "comment": 1,
-    "age_days": 18.69
+    "age_days": 18.87
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 17.82
+    "age_days": 17.99
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 17.69
+    "age_days": 17.87
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 16.82
+    "age_days": 16.99
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 16.69
+    "age_days": 16.87
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 15.82
+    "age_days": 15.99
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 15.69
+    "age_days": 15.87
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 14.82
+    "age_days": 14.99
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 14.69
+    "age_days": 14.87
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 324,
     "like": 3,
     "comment": 1,
-    "age_days": 13.82
+    "age_days": 13.99
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 13.69
+    "age_days": 13.87
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 12.82
+    "age_days": 12.99
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 12.69
+    "age_days": 12.87
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 11.82
+    "age_days": 11.99
    },
    "1d": {
     "view": 190,
@@ -1169,7 +1169,7 @@
    }
   },
   "retention": {
-   "views": 189,
+   "views": 190,
    "avg_pct": 37.8,
    "avg_sec": 8
   }
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 11.69
+    "age_days": 11.87
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 10.82
+    "age_days": 10.99
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 10.69
+    "age_days": 10.87
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 9.82
+    "age_days": 9.99
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 9.69
+    "age_days": 9.87
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 8.82
+    "age_days": 8.99
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 8.69
+    "age_days": 8.87
    },
    "1d": {
     "view": 31,
@@ -1555,7 +1555,7 @@
    }
   },
   "retention": {
-   "views": 37,
+   "views": 38,
    "avg_pct": 34.7,
    "avg_sec": 9
   }
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 7.82
+    "age_days": 7.99
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 7.69
+    "age_days": 7.87
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 6.82
+    "age_days": 6.99
    },
    "1d": {
     "view": 219,
@@ -1716,7 +1716,7 @@
    }
   },
   "retention": {
-   "views": 228,
+   "views": 229,
    "avg_pct": 40.6,
    "avg_sec": 9
   }
@@ -1752,7 +1752,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 6.69
+    "age_days": 6.87
    },
    "1d": {
     "view": 51,
@@ -1803,7 +1803,7 @@
     "view": 73,
     "like": 2,
     "comment": 1,
-    "age_days": 5.82
+    "age_days": 5.99
    },
    "1d": {
     "view": 71,
@@ -1817,7 +1817,7 @@
    }
   },
   "retention": {
-   "views": 71,
+   "views": 72,
    "avg_pct": 49.2,
    "avg_sec": 12
   }
@@ -1854,7 +1854,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 5.69
+    "age_days": 5.87
    },
    "1d": {
     "view": 9,
@@ -1905,7 +1905,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 4.82
+    "age_days": 4.99
    },
    "1d": {
     "view": 0,
@@ -1956,7 +1956,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 4.69
+    "age_days": 4.87
    },
    "1d": {
     "view": 0,
@@ -2008,7 +2008,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 3.82
+    "age_days": 3.99
    },
    "1d": {
     "view": 7,
@@ -2059,7 +2059,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 3.69
+    "age_days": 3.87
    },
    "1d": {
     "view": 6,
@@ -2073,9 +2073,9 @@
    }
   },
   "retention": {
-   "views": 6,
-   "avg_pct": 20,
-   "avg_sec": 5
+   "views": 7,
+   "avg_pct": 18.6,
+   "avg_sec": 4
   }
  },
  {
@@ -2110,7 +2110,7 @@
     "view": 44,
     "like": 1,
     "comment": 0,
-    "age_days": 2.82
+    "age_days": 2.99
    },
    "1d": {
     "view": 43,
@@ -2124,9 +2124,9 @@
    }
   },
   "retention": {
-   "views": 29,
-   "avg_pct": 49.9,
-   "avg_sec": 13
+   "views": 41,
+   "avg_pct": 56.3,
+   "avg_sec": 15
   }
  },
  {
@@ -2161,7 +2161,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 2.69
+    "age_days": 2.87
    },
    "1d": {
     "view": 20,
@@ -2175,9 +2175,9 @@
    }
   },
   "retention": {
-   "views": 6,
-   "avg_pct": 0,
-   "avg_sec": 0
+   "views": 16,
+   "avg_pct": 24.4,
+   "avg_sec": 5
   }
  },
  {
@@ -2212,13 +2212,18 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 1.82
+    "age_days": 1.99
    },
    "1d": {
     "view": 15,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 6,
+   "avg_pct": 35.6,
+   "avg_sec": 7
   }
  },
  {
@@ -2253,13 +2258,18 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 1.69
+    "age_days": 1.87
    },
    "1d": {
     "view": 15,
     "like": 1,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 4,
+   "avg_pct": 114.2,
+   "avg_sec": 27
   }
  },
  {
@@ -2294,7 +2304,7 @@
     "view": 14,
     "like": 1,
     "comment": 1,
-    "age_days": 0.82
+    "age_days": 0.99
    }
   }
  },
@@ -2327,10 +2337,10 @@
   "facts": "Males fuse directly into females in extreme deep-sea sexual parasitism. Yet females can be an order of magnitude larger than males. Here's why. Why does that matter? Because males lack pelvic fins and rely on this attachment. And that's not even the strangest part. Male Photocorynus spiniceps measure just 6.2 to 7.3 millimeters. This extreme sexual dimorphism originated during the Eocene epoch.",
   "stats": {
    "latest": {
-    "view": 10,
+    "view": 11,
     "like": 0,
     "comment": 1,
-    "age_days": 0.69
+    "age_days": 0.87
    }
   }
  },
@@ -2362,5 +2372,33 @@
   "mood": "playful",
   "answer": "1970",
   "facts": "A clever marketing trick made Japan eat KFC for Christmas. Yet this massive holiday custom started because of a clever marketing trick. Here's why. In 1970, store manager Takeshi Okawara marketed party barrels as a substitute for turkey. Why did it work? Because Christmas lacked widespread traditions in the country back then. By 1974, the Kentucky for Christmas campaign launched nationwide across the entire region."
+ },
+ {
+  "date": "2026-12-21T00:09",
+  "topic": "Why Does New York Drop a Ball on New Year's Eve?",
+  "title": "The Secret Origin of the Times Square Ball Drop",
+  "video_id": "qJ7JvSnl9Pg",
+  "publish_at": "2026-12-21T03:00:00Z",
+  "slot": "2026-12-21T03:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Times_Square_Ball"
+  ],
+  "hook": "In 1907, a newspaper owner invented the ball drop just for publicity.",
+  "hook_score": 46.2,
+  "voice": "gemini:Enceladus",
+  "seconds": 26.6,
+  "demand": 1073954,
+  "music": "Daybreak",
+  "theme": "New Year customs",
+  "category": "explained",
+  "length": "short",
+  "words": 76,
+  "seasonal": false,
+  "question": "Besides a ball, what object would you drop on New Year's Eve? 👇",
+  "rubric": "christmas",
+  "style": "doc-v1",
+  "mood": "wonder",
+  "answer": "",
+  "facts": "In 1907, a newspaper owner invented the ball drop just for publicity. But it started as a newspaper stunt. Here's what really happened. In 1907, publisher Adolph Ochs needed publicity. Why a ball? Because he copied a telegraph building's time ball. But the real twist comes next. The original ball was made of wood, iron, and light bulbs! That promo created the tradition where every New Year's Eve, a giant illuminated ball drops in New York."
  }
 ]

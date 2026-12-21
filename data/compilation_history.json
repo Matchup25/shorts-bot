@@ -46,7 +46,7 @@
     "view": 2,
     "like": 0,
     "comment": 0,
-    "age_days": 14.23
+    "age_days": 14.41
    },
    "1d": {
     "view": 0,
@@ -117,7 +117,7 @@
     "view": 5,
     "like": 0,
     "comment": 0,
-    "age_days": 7.23
+    "age_days": 7.41
    },
    "1d": {
     "view": 5,
@@ -188,7 +188,7 @@
     "view": 0,
     "like": 0,
     "comment": 0,
-    "age_days": 0.23
+    "age_days": 0.41
    }
   }
  }
