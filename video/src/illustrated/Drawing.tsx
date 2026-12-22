@@ -51,7 +51,10 @@ export const DrawnLayer: React.FC<{ layer: Layer; id: string; length: number }> 
   return (
     <g transform={place + transform || undefined} opacity={opacity}>
       {layer.emoji ? (
-        <Emoji body={layer.emoji} size={layer.size ?? 300} flip={layer.flip} uid={`${id}-${layer.id}`} />
+        // never quite still: after it has arrived, every drawing keeps breathing a little
+        <g transform={`rotate(${Math.sin(t * 2.6 + px) * 2.2} ${px} ${(layer.size ?? 300) * 0.95}) translate(0 ${-Math.abs(Math.sin(t * 2.6 + px)) * 9})`}>
+          <Emoji body={layer.emoji} size={layer.size ?? 300} flip={layer.flip} uid={`${id}-${layer.id}`} />
+        </g>
       ) : motion === "draw" ? (
         <>
           <g opacity={interpolate(t, [0.55, 1.1], [0, 1], clamp)} dangerouslySetInnerHTML={{ __html: html }} />

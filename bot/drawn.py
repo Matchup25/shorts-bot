@@ -14,7 +14,12 @@ LIBRARY = ROOT / "video" / "node_modules" / "@iconify-json" / "fluent-emoji-flat
 SKIP = re.compile(r"(-(dark|light|medium|medium-dark|medium-light)$)|button|-sign$|arrow|flag|keycap|zodiac|"
                   r"^(aries|taurus|gemini|cancer|leo|virgo|libra|scorpius|sagittarius|capricorn|aquarius|pisces)$|"
                   r"cigarette|middle-finger|pistol|syringe|kiss|heart-on|couple|bikini|underwear")
-ALIASES = {"car": "automobile", "plane": "airplane", "football": "soccer-ball", "soccer": "soccer-ball", "ball": "soccer-ball",
+# Drawings of a head alone look odd standing on the ground: full or half figures instead.
+HEADS = re.compile(r"^(person|man|woman|boy|girl|baby|older-person)(-(bald|beard|blonde-hair|curly-hair|red-hair|white-hair))?$|"
+                   r"-face$|^face-|^(man|woman|person)-(wearing-turban|with-veil|with-skullcap|with-crown)$")
+ALIASES = {"man": "man-standing", "woman": "woman-standing", "person": "person-standing", "people": "person-standing",
+           "manager": "man-office-worker", "businessman": "man-office-worker", "worker": "man-construction-worker",
+           "player": "person-running", "chef": "man-cook", "car": "automobile", "plane": "airplane", "football": "soccer-ball", "soccer": "soccer-ball", "ball": "soccer-ball",
            "shirt": "t-shirt", "jersey": "t-shirt", "motorbike": "motorcycle", "boat": "sailboat", "train": "locomotive",
            "church": "church", "policeman": "police-officer", "santa": "santa-claus", "cow": "cow", "money": "money-bag",
            "earth": "globe-showing-europe-africa", "globe": "globe-showing-europe-africa", "clock": "mantelpiece-clock",
@@ -75,7 +80,7 @@ SOFT_ENTRY = {"none": "hills"}
 def library() -> dict:
     data = json.loads(LIBRARY.read_text())
     return {k: v["body"] for k, v in data["icons"].items()
-            if not SKIP.search(k) and not re.search(r"<(use|filter|clipPath|mask|image)\b", v["body"])}
+            if not SKIP.search(k) and not HEADS.search(k) and not re.search(r"<(use|filter|clipPath|mask|image)\b", v["body"])}
 
 
 def resolve(name: str, lib: dict) -> str | None:
@@ -112,6 +117,7 @@ You can only use drawings from this library, by their EXACT names:
 
 RULES
 - 1 to 4 objects per scene, the most important one biggest. One clear idea per scene, no decoration.
+- People: use the ones with a role or an action (man-office-worker, person-standing, woman-scientist, person-running).
 - Every object must be named or clearly implied by the sentence. If the exact thing is not in the library, take the
   closest thing viewers will understand, never a random one. No object may give a false idea of the facts.
 - Different scenes should look different: change backdrop, objects and motion.

@@ -12,15 +12,33 @@ const nearest = (fill: string): string => {
   const [r, g, b] = rgb(fill);
   if (Math.min(r, g, b) > 225) return "white";
   if (Math.max(r, g, b) < 45) return "ink";
-  let best = "grey";
-  let dist = Infinity;
-  for (const [name, [base]] of Object.entries(MARKERS)) {
-    const [x, y, z] = rgb(base);
-    const mean = (r + x) / 2;
-    const d = (2 + mean / 256) * (r - x) ** 2 + 4 * (g - y) ** 2 + (2 + (255 - mean) / 256) * (b - z) ** 2;
-    if (d < dist) [best, dist] = [name, d];
-  }
-  return best;
+  const [hue, sat, light] = hsl(r, g, b);
+  if (sat < 0.16) return light > 0.45 ? "grey" : "dark";
+  if (light < 0.22 && sat < 0.45) return "dark";
+  if (hue >= 15 && hue < 48 && light < 0.47) return "brown";
+  if (hue >= 12 && hue < 50 && light > 0.72) return hue < 32 ? "skin" : "sand";
+  if (hue >= 185 && hue < 250 && light > 0.82) return "sky";
+  if (hue >= 205 && hue < 255 && light < 0.36) return "navy";
+  if ((hue >= 325 || hue < 12) && light > 0.7) return "pink";
+  if (hue < 14 || hue >= 338) return "red";
+  if (hue < 40) return "orange";
+  if (hue < 68) return "yellow";
+  if (hue < 168) return "green";
+  if (hue < 188) return "teal";
+  if (hue < 238) return "blue";
+  if (hue < 290) return "purple";
+  return "pink";
+};
+
+const hsl = (r: number, g: number, b: number): [number, number, number] => {
+  const [x, y, z] = [r / 255, g / 255, b / 255];
+  const max = Math.max(x, y, z);
+  const min = Math.min(x, y, z);
+  const l = (max + min) / 2;
+  const d = max - min;
+  if (d === 0) return [0, 0, l];
+  const h = max === x ? ((y - z) / d + 6) % 6 : max === y ? (z - x) / d + 2 : (x - y) / d + 4;
+  return [h * 60, d / (1 - Math.abs(2 * l - 1)), l];
 };
 
 type Shape = { d: string; fill: string; big: boolean };
