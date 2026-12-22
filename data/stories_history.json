@@ -1456,5 +1456,14 @@
   "link": "https://www.cbsnews.com/news/odyssey-mars-final-images-mission-gale-crater-mount-sharp/",
   "headline": "Mars Odyssey concludes its 25-year mission.",
   "media_id": "18157691995549927"
+ },
+ {
+  "slot": "2026-12-22T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-22T23:48+00:00",
+  "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+  "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+  "headline": "AI agents write poetry and organize a wedding",
+  "media_id": "18102288512450477"
  }
 ]
