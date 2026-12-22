@@ -6,6 +6,7 @@ overlap or look broken. Maps come from Natural Earth. The result feeds the Remot
 """
 import json
 import re
+import time
 
 from .drawn_objects import OBJECTS, UPGRADE
 from .util import ROOT, log
@@ -142,6 +143,7 @@ RULES
 - NEVER use a drawing of a specific landmark, animal, flag, food or vehicle to stand for a different one (tokyo-tower is
   not the Tower of Pisa, a tiger is not a lion). Never use a metaphor that states something false (a sea wave or a storm
   is not an earthquake: use a house with motion "shake").
+- Keep to the period: no modern city, cars or phones in a scene about the past ("city" is a modern skyline).
 - "custom": if the MAIN SUBJECT of the video is not in the library (a landmark, an animal, an object), name it here in
   2-6 concrete words, e.g. "Leaning Tower of Pisa, tilted white round tower with arches"; then use it in the scenes as an
   object with "name": "custom" and also give "else": the exact name of a NEUTRAL library drawing to use if it cannot be
@@ -281,11 +283,37 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool, custom: dict | No
     return out, missing
 
 
+def add_map(script: dict) -> None:
+    """A story with a known place gets one map that draws itself (never in scene 1): in the scene that names the place,
+    otherwise in scene 2, where the viewer wonders where this happens."""
+    place, scenes = script.get("place"), script["scenes"]
+    if not isinstance(place, dict) or not place.get("country") or len(scenes) < 4 \
+            or any(s["visual"].get("kind") == "map" for s in scenes):
+        return
+    names = [w for w in re.split(r"[^\w']+", f"{place.get('label', '')} {place['country']}".lower()) if len(w) > 3]
+    free = [i for i in range(1, len(scenes)) if scenes[i]["visual"].get("kind") != "stat"]
+    named = [i for i in free if any(n in scenes[i]["narration"].lower() for n in names)]
+    if free:
+        i = (named or free)[0]
+        scenes[i]["visual"] = {**scenes[i]["visual"], "kind": "map", "place": place}
+
+
 def storyboard(brain, script: dict, news: bool = False) -> list | None:
     """Drawn scenes for the whole script, or None when the AI's plan cannot be drawn (the caller uses the usual style)."""
     lib = library()
+    original = [dict(s["visual"]) for s in script["scenes"]]
+    add_map(script)
+    scenes = _storyboard(brain, script, lib, news)
+    if not scenes:   # the usual style takes over: give it back its own pictures
+        for s, v in zip(script["scenes"], original):
+            s["visual"] = v
+    return scenes
+
+
+def _storyboard(brain, script: dict, lib: dict, news: bool) -> list | None:
     n = len(script["scenes"])
     best, feedback, custom, tried = None, "", None, ""
+    started = time.time()   # when the free AI is overloaded every answer can take minutes: never risk the whole run
     for attempt in range(2):
         try:
             plans = ask_storyboard(brain, script, lib, feedback, news)
@@ -295,7 +323,7 @@ def storyboard(brain, script: dict, news: bool = False) -> list | None:
         if len(plans) != n:
             feedback = f"Your last answer had {len(plans)} scenes instead of {n}. Fix it.\n"
             continue
-        if script.get("custom") and script["custom"] != tried:
+        if script.get("custom") and script["custom"] != tried and not brain._gemini_down and time.time() - started < 240:
             tried = script["custom"]
             custom = draw_custom(brain, tried)
         scenes, missing, empty = [], [], []
@@ -328,7 +356,7 @@ def storyboard(brain, script: dict, news: bool = False) -> list | None:
             for i, s in enumerate(scenes)))
         if not empty:
             best = scenes
-            if not missing:
+            if not missing or time.time() - started > 300:
                 return scenes
         feedback = (f"These names are NOT in the library, replace them: {missing}. " if missing else "") + \
                    (f"Scenes without any drawing: {empty}." if empty else "") + "\n"
