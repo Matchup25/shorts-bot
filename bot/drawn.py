@@ -5,9 +5,9 @@ Emoji, MIT licence) and how they move. Fixed code turns them into marker drawing
 overlap or look broken. Maps come from Natural Earth. The result feeds the Remotion composition "IllustratedShort".
 """
 import json
-import math
 import re
 
+from .drawn_objects import OBJECTS, UPGRADE
 from .util import ROOT, log
 
 LIBRARY = ROOT / "video" / "node_modules" / "@iconify-json" / "fluent-emoji-flat" / "icons.json"
@@ -41,7 +41,7 @@ _CLOUD = ('<path d="M80 210 C30 208 34 156 86 162 C94 114 164 112 178 154 C224 1
 BACKDROPS = {
     "none": {"ground": 900, "svg": ""},
     "hills": {"ground": 800, "svg": _SUN + _CLOUD + _p("M-90 720 C120 560 300 560 480 690 C640 560 880 570 1090 700 L1090 990 L-90 990 Z", "green")
-              + _p("M-90 800 C250 770 700 830 1090 790 L1090 990 L-90 990 Z", "teal")},
+              + _p("M-90 800 C250 770 700 830 1090 790 L1090 990 L-90 990 Z", "green")},
     "sea": {"ground": 790, "svg": _SUN + _CLOUD + _p("M-90 760 C40 734 120 784 230 760 S420 736 540 760 S740 786 850 760 S1000 738 1090 760 L1090 990 L-90 990 Z", "blue")},
     "road": {"ground": 830, "svg": _SUN + _p("M-90 700 C160 560 360 590 520 700 C700 600 900 610 1090 700 Z", "green")
              + '<rect x="-90" y="700" width="1180" height="200" fill="grey"/>'
@@ -74,27 +74,45 @@ BACKDROPS = {
                    + '<path d="M130 870 C90 780 170 740 130 650 M190 872 C160 800 220 770 190 710" stroke="#35C58A" stroke-width="20"/>'
                    + '<circle cx="820" cy="330" r="18" fill="sky"/><circle cx="860" cy="250" r="12" fill="sky"/>'},
 }
-SOFT_ENTRY = {"none": "hills"}
+
+
+def wanted(cfg: dict, made: int) -> bool:
+    """Should the next video be drawn? (config: drawn)"""
+    mode = str(cfg.get("drawn", "off")).lower()
+    return mode in ("always", "true") or (mode == "alternate" and made % 2 == 0)
 
 
 def library() -> dict:
     data = json.loads(LIBRARY.read_text())
-    return {k: v["body"] for k, v in data["icons"].items()
+    out = {k: v["body"] for k, v in data["icons"].items()
             if not SKIP.search(k) and not HEADS.search(k) and not re.search(r"<(use|filter|clipPath|mask|image)\b", v["body"])}
+    out.update({k: "" for k in OBJECTS})   # our own drawings, with wheels and propellers that turn
+    return out
 
 
 def resolve(name: str, lib: dict) -> str | None:
-    """The library drawing for a name; None when nothing really matches."""
+    """The drawing for a name (our moving version when there is one); None when nothing really matches."""
+    key = _find(name, lib)
+    return UPGRADE.get(key, key)
+
+
+def _find(name: str, lib: dict) -> str | None:
     key = re.sub(r"[^a-z0-9]+", "-", str(name).lower()).strip("-")
     for k in (key, ALIASES.get(key, ""), key.rstrip("s"), ALIASES.get(key.rstrip("s"), "")):
         if k in lib:
             return k
     words = set(key.split("-"))
     best = sorted(((len(words & set(k.split("-"))) / len(words | set(k.split("-"))), -len(k), k) for k in lib), reverse=True)
-    return best[0][2] if best and best[0][0] >= 0.5 else None
+    return best[0][2] if best and best[0][0] >= 0.6 else None
 
 
-def ask_storyboard(brain, script: dict, lib: dict, feedback: str = "") -> list:
+NEWS_RULES = """- This is REAL NEWS. Draw people only by their role (police officer, judge, scientist), never as a likeness of a real
+  person, and never show someone doing something the line does not say. No jokes about victims, illness, war or accidents:
+  there use neutral objects (a building, a document, a map). If blame or guilt is not certain, do not draw it as a fact.
+"""
+
+
+def ask_storyboard(brain, script: dict, lib: dict, feedback: str = "", news: bool = False) -> list:
     lines = []
     for i, sc in enumerate(script["scenes"]):
         vis = sc["visual"]
@@ -112,7 +130,8 @@ with the sound off: show the thing itself, who does what, cause and effect, a co
 VIDEO: {script['title']}
 {chr(10).join(lines)}
 
-You can only use drawings from this library, by their EXACT names:
+You can only use drawings from this library, by their EXACT names (the "moving-..." ones have wheels, propellers or
+hands that turn: prefer them):
 {", ".join(sorted(lib))}
 
 RULES
@@ -120,6 +139,13 @@ RULES
 - People: use the ones with a role or an action (man-office-worker, person-standing, woman-scientist, person-running).
 - Every object must be named or clearly implied by the sentence. If the exact thing is not in the library, take the
   closest thing viewers will understand, never a random one. No object may give a false idea of the facts.
+- NEVER use a drawing of a specific landmark, animal, flag, food or vehicle to stand for a different one (tokyo-tower is
+  not the Tower of Pisa, a tiger is not a lion). Never use a metaphor that states something false (a sea wave or a storm
+  is not an earthquake: use a house with motion "shake").
+- "custom": if the MAIN SUBJECT of the video is not in the library (a landmark, an animal, an object), name it here in
+  2-6 concrete words, e.g. "Leaning Tower of Pisa, tilted white round tower with arches"; then use it in the scenes as an
+  object with "name": "custom" and also give "else": the exact name of a NEUTRAL library drawing to use if it cannot be
+  drawn (e.g. "classical-building"). One custom drawing per video, "" when the library has everything. Never a person.
 - Different scenes should look different: change backdrop, objects and motion.
 - "backdrop": one of {list(BACKDROPS)}. Use "none" for ideas, comparisons and close-ups of objects.
 - "where": "left", "center" or "right". "level": "ground" (stands on the ground) or "air" (flies, floats, hangs).
@@ -129,16 +155,53 @@ RULES
 - "count": 1-6 copies of the same object in a row (for "many", "a team", a comparison of quantities).
 - "at": 0-0.7, when the object appears during the sentence; order them as they are named.
 - "title": 0-4 words hand-written above the drawing (a year, a name, the key idea), "" when not needed. True to the line.
-- "kicker": 1-3 words above the headline of the video: the place, the date or the field (e.g. "TOKYO, JAPAN").
+{NEWS_RULES if news else ""}- "kicker": 1-3 words above the headline of the video: the place, the date or the field (e.g. "TOKYO, JAPAN").
 {feedback}
-Return JSON: {{"kicker": "...", "scenes": [{{"backdrop": "...", "title": "...", "objects": [{{"name": "...", "where": "...",
+Return JSON: {{"kicker": "...", "custom": "", "scenes": [{{"backdrop": "...", "title": "...", "objects": [{{"name": "...", "where": "...",
  "level": "...", "size": "M", "motion": "...", "count": 1, "at": 0}}]}}]}} with exactly {len(script['scenes'])} scenes, in order."""
     data = brain.ask(prompt, temperature=0.5)
+    script["custom"] = str(data.get("custom") or "").strip()[:90]
     script["kicker"] = str(data.get("kicker") or "").strip()[:28]
     return [s for s in data.get("scenes", []) if isinstance(s, dict)]
 
 
-def _layers(plan: dict, lib: dict, first: bool, has_top: bool) -> tuple:
+def draw_custom(brain, what: str) -> dict | None:
+    """One drawing made by the AI for the video's main subject. Kept only if another look at the finished picture, by an
+    AI that is not told what it should be, recognises it."""
+    prompt = f"""Draw this as a simple, instantly recognisable cartoon in SVG shapes: {what}.
+- Box: 400 wide, 400 high; the drawing fills it (margin 15). Seen from its most typical side, facing right.
+- 8 to 30 shapes from back to front, only <path>, <rect>, <circle>, <ellipse>, <polygon>, <line>, <g transform>. No text.
+- Get the silhouette and the proportions right first, then the 3-5 details that make it unmistakable.
+- fill is one of these names only: red orange yellow green teal blue navy purple pink brown sand skin grey dark sky white
+  none. Do not write stroke colours or widths: black outlines are added automatically. Large plain areas, no tiny shapes.
+Return JSON: {{"svg": "<path .../>..."}}"""
+    try:
+        import cairosvg
+        from google.genai import types
+        svg = str(brain.ask(prompt, temperature=0.4).get("svg") or "")
+        svg = re.sub(r"</?svg[^>]*>", "", svg)
+        if svg.count("<") < 6 or len(svg) > 14000:
+            raise ValueError("no usable drawing")
+        colours = {"sand": "#F6DDA6", "skin": "#F5C39B", "dark": "#4A4E5C", "sky": "#CFEBFF"}
+        page = re.sub(r'fill="(sand|skin|dark|sky)"', lambda m: f'fill="{colours[m[1]]}"', svg)
+        png = cairosvg.svg2png(bytestring=(
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="512" height="512"><rect width="400" height="400" '
+            f'fill="white"/><g stroke="#17171C" stroke-width="5" stroke-linejoin="round" fill="none">{page}</g></svg>').encode())
+        seen = brain._ask_gemini(['What is in this drawing? Name the most specific thing you recognise, and list anything that looks '
+                                  'broken or confusing. Return JSON: {"name": "...", "quality": <0-10>}',
+                                  types.Part.from_bytes(data=png, mime_type="image/png")], temperature=0.0, patience=120)
+        verdict = brain.ask(f'A drawing was meant to show: "{what}". Someone who was not told this saw: "{seen.get("name")}". Is it the '
+                            'same thing (a slightly more general name is fine, a different thing is not)? '
+                            'Return JSON: {"same": true or false}', temperature=0.0)
+        ok = str(verdict.get("same")).lower() == "true" and float(seen.get("quality") or 0) >= 6
+        log(f"  custom drawing of '{what}': seen as '{seen.get('name')}' (quality {seen.get('quality')}): {'used' if ok else 'not used'}")
+        return {"w": 400, "h": 400, "svg": svg, "parts": []} if ok else None
+    except Exception as exc:
+        log(f"  custom drawing skipped: {str(exc)[:140]}")
+        return None
+
+
+def _layers(plan: dict, lib: dict, first: bool, has_top: bool, custom: dict | None = None) -> tuple:
     """Objects of one scene -> placed layers. Returns (layers, names that were not found)."""
     back = plan.get("backdrop") if plan.get("backdrop") in BACKDROPS else "none"
     spec = BACKDROPS[back]
@@ -147,7 +210,10 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool) -> tuple:
         out.append({"id": "back", "svg": spec["svg"], "motion": "none"})
     lanes = {"ground": [], "air": []}
     for o in (plan.get("objects") or [])[:4]:
-        key = resolve(o.get("name", ""), lib) if isinstance(o, dict) else None
+        is_custom = isinstance(o, dict) and str(o.get("name", "")).lower() == "custom"
+        if is_custom and not custom:
+            o = {**o, "name": o.get("else") or ""}
+        key = "custom" if is_custom and custom else resolve(o.get("name", ""), lib) if isinstance(o, dict) else None
         if not key:
             missing.append(str(o.get("name") if isinstance(o, dict) else o))
             continue
@@ -173,7 +239,7 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool) -> tuple:
         items.sort(key=lambda x: x["order"])
         room = (spec["ground"] - top) * (0.52 if both else 0.95)
         total = sum(x["size"] for x in items) + 24 * (len(items) - 1)
-        k = min(1.0, 980 / total, room / max(x["size"] for x in items))
+        k = min(1.5, 960 / total, room / max(x["size"] for x in items))   # fill the picture: small drawings look empty
         if len(items) == 1 and not both and first:
             k = min(room / items[0]["size"], 640 / items[0]["size"])   # the opening object fills the picture
         total *= k
@@ -196,6 +262,17 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool) -> tuple:
                 seen_first = True
             elif first and motion == "slam":
                 motion = "pop"
+            own = custom if it["key"] == "custom" else OBJECTS.get(it["key"])
+            if own:   # drawn in its own box: scale it to the size, standing on the same line
+                scale = min(s / own["w"], s / own["h"]) * (1.25 if own["w"] > own["h"] * 1.5 else 1.0)
+                w, h = own["w"] * scale, own["h"] * scale
+                base = y + s * (0.94 if back != "none" and lane == "ground" else 0.5 + h / s / 2)
+                out.append({"id": f"o{len(out)}", "svg": own["svg"], "parts": own["parts"], "name": it["key"],
+                            "size": own["w"], "flip": motion in ("enter-right", "cross-left"),   # ours face right
+                            "place": [round(x + (s - w) / 2), round(base - h), round(scale, 3)], "motion": motion,
+                            "at": round(it["at"], 2), "pivot": [round(own["w"] / 2), round(own["h"] / 2)]})
+                x += s + gap
+                continue
             out.append({"id": f"o{len(out)}", "emoji": lib[it["key"]], "size": round(s), "name": it["key"],
                         "flip": motion in ("enter-left", "cross-right"),   # library vehicles and animals face left
                         "place": [round(x), round(y), 1], "motion": motion, "at": round(it["at"], 2),
@@ -204,20 +281,23 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool) -> tuple:
     return out, missing
 
 
-def storyboard(brain, script: dict) -> list | None:
+def storyboard(brain, script: dict, news: bool = False) -> list | None:
     """Drawn scenes for the whole script, or None when the AI's plan cannot be drawn (the caller uses the usual style)."""
     lib = library()
     n = len(script["scenes"])
-    best, feedback = None, ""
+    best, feedback, custom, tried = None, "", None, ""
     for attempt in range(2):
         try:
-            plans = ask_storyboard(brain, script, lib, feedback)
+            plans = ask_storyboard(brain, script, lib, feedback, news)
         except Exception as exc:
             log(f"  drawn style: no plan ({str(exc)[:120]})")
             return best
         if len(plans) != n:
             feedback = f"Your last answer had {len(plans)} scenes instead of {n}. Fix it.\n"
             continue
+        if script.get("custom") and script["custom"] != tried:
+            tried = script["custom"]
+            custom = draw_custom(brain, tried)
         scenes, missing, empty = [], [], []
         for i, (sc, plan) in enumerate(zip(script["scenes"], plans)):
             vis = sc["visual"]
@@ -235,9 +315,9 @@ def storyboard(brain, script: dict) -> list | None:
                     title = raw                       # a year is written, not counted
                 elif float(raw) < 1e6:
                     number, title = {"value": float(raw), "unit": str(vis.get("unit") or "")[:14]}, ""
-            layers, lost = _layers(plan, lib, i == 0, bool(number) or (i == 0 and len(script["title"]) > 44))
+            layers, lost = _layers(plan, lib, i == 0, bool(number) or (i == 0 and len(script["title"]) > 44), custom)
             missing += lost
-            if not any(x.get("emoji") for x in layers):
+            if not any(x.get("name") for x in layers):
                 empty.append(i + 1)
             scene = {"title": title, "layers": layers}
             if number:
@@ -258,7 +338,7 @@ def storyboard(brain, script: dict) -> list | None:
 def build_props(cfg: dict, script: dict, scenes: list, timings: list, words: list, audio: str, duration: float) -> dict:
     title = re.sub(r"[^\w\s'’\"$€£%&?!.,:;()\-–/]", "", script["title"]).strip()
     return {
-        "channel": cfg["channel_name"], "kicker": script.get("kicker") or script.get("label") or "World Explained",
+        "channel": cfg["channel_name"], "kicker": script.get("kicker") or script.get("label") or ("World Explained" if script.get("category") == "explained" else "In the news"),
         "headline": title, "audio": audio, "duration": round(duration, 3),
         "scenes": [{**s, "start": round(t["start"], 3), "end": round(t["end"], 3)} for s, t in zip(scenes, timings)],
         "words": [{"text": w["word"], "start": round(w["start"], 3), "end": round(w["end"], 3)} for ws in words for w in ws],
@@ -266,4 +346,5 @@ def build_props(cfg: dict, script: dict, scenes: list, timings: list, words: lis
     }
 
 
-CREDIT = "Drawings: Microsoft Fluent Emoji (MIT), restyled. Maps: Natural Earth."
+CREDIT = "Drawings: World in a Shot and Microsoft Fluent Emoji (MIT), restyled. Maps: Natural Earth."
+STYLE_TAG = "drawn-v1"

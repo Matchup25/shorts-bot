@@ -11,3 +11,4 @@ google-auth
 pyyaml
 cryptography
 opencv-python-headless<5   # face check for archive photos (Haar cascades)
+cairosvg                   # drawn style: a quick picture of an AI drawing, to check it

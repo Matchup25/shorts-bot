@@ -6,7 +6,7 @@ import os
 import re
 import sys
 
-from . import assemble, instagram, learn, media, news, render, slots, voice, youtube, polish
+from . import assemble, drawn, instagram, learn, media, news, render, slots, voice, youtube, polish
 from .brain import Brain
 from .util import OUTPUT, load_config, load_history, log, save_history, DATA
 
@@ -165,7 +165,15 @@ def main() -> None:
         dyn = video_style == "dynamic"
         doc = video_style in ("documentary", "dynamic")   # both: checked pictures, mood music, natural voice
         mood = script.get("mood", "") if doc else ""
-        if doc:   # documentary: every picture checked by an AI against the narration; a map when none fits
+        scenes = None   # drawn style: marker drawings that move; None = clips and photos
+        if drawn.wanted(cfg, len(history)):
+            script.setdefault("kicker", "")
+            scenes = drawn.storyboard(brain, script, news=True)
+            if not scenes:
+                log("  drawn style not possible for this story, using clips and photos")
+        if scenes:
+            media_list = []
+        elif doc:   # documentary: every picture checked by an AI against the narration; a map when none fits
             log(f"  mood: {mood or '?'}; place: {(script.get('place') or {}).get('label', '-')}")
             # Dec 14 2026: also real clips and photos of the exact subject from Wikimedia Commons, iNaturalist and
             # Openverse (free licences, author credited in the description and on screen)
@@ -183,11 +191,14 @@ def main() -> None:
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
         duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn)
         source_names = list(dict.fromkeys(s["source"] for s in sources))
-        props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
-                                     doc=doc and not dyn, bright=dyn)
+        if scenes:
+            props = drawn.build_props(cfg, script, scenes, timings, words, "run/mix.wav", duration)
+        else:
+            props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
+                                         doc=doc and not dyn, bright=dyn)
         stamp = dt.datetime.utcnow().strftime("%Y%m%d_%H%M")
         out = str(OUTPUT / f"short_{stamp}_{made + 1}.mp4")
-        render.render(props, out)
+        render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
 
         shown = [x for m in media_list if m for x in [m, m.get("alt"), m.get("alt2")] if x]
 
@@ -208,6 +219,7 @@ def main() -> None:
             + f"📺 The whole week in 15 stories, every Sunday 19:00 CET: {weekly_link(cfg)}\n\n"
             "Sources:\n" + "\n".join(f"• {s['source']}: {s['link']}" for s in sources) + "\n\n"
             "Narration voice is AI-generated."
+            + (f" {drawn.CREDIT}" if scenes else "")
             + (" Visuals: " + "; ".join(credits) + "." if credits else "")
             + ("\nPhotos and clips (free licences):\n" + "\n".join(free_credits) if free_credits else "")
             + (f"\n{assemble.music_credit()}" if assemble.music_credit() else "") + "\n\n" + " ".join(tags)
@@ -246,7 +258,7 @@ def main() -> None:
                 "voice": voice_name,
                 "music": (assemble.LAST_MUSIC or {}).get("title"),
                 "mood": mood or None,
-                "style": DYN_TAG if dyn else DOC_TAG if doc else STYLE_TAG,
+                "style": drawn.STYLE_TAG if scenes else DYN_TAG if dyn else DOC_TAG if doc else STYLE_TAG,
             })
             save_history(history)
             # The same video goes to Instagram as a Reel (a separate step, only if Instagram is set up).

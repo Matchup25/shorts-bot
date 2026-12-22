@@ -257,8 +257,8 @@ def main() -> None:
         mood = (script.get("mood") or "mystery") if doc else ""
         scenes = None   # drawn style: marker drawings instead of clips; None = the usual style
         made = len([h for h in history if h.get("video_id")])
-        if cur.get("drawn") == "always" or (cur.get("drawn") == "alternate" and made % 2 == 0):
-            from . import drawn
+        from . import drawn
+        if drawn.wanted(cfg, made):
             scenes = drawn.storyboard(brain, script)
             if not scenes:
                 log("  drawn style not possible for this one, using clips and photos")
@@ -349,7 +349,7 @@ def main() -> None:
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
-                        "rubric": (rubric or {}).get("key"), "style": "drawn-v1" if scenes else "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
+                        "rubric": (rubric or {}).get("key"), "style": drawn.STYLE_TAG if scenes else "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))

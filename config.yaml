@@ -47,6 +47,10 @@ voice_speed: 1.08
 #   dynamic: (Dec 22 2026) checked real footage like documentary, but a new shot about every 2 s and bright pictures.
 #            Why: the documentary videos got a median of 15 views, the earlier fast ones 92 in the same two weeks.
 video_style: dynamic
+# Drawn style (Dec 22 2026, the channel owner's choice for ALL Shorts): marker drawings on white paper that move
+# (bot/drawn.py). When a story cannot be drawn, that one video uses video_style above, so nothing is lost.
+#   always = every news Short and curiosity;  alternate = every other one;  off = never
+drawn: always
 # Natural, human-sounding narrator (documentary style only): Google Gemini text-to-speech, free daily allowance
 # on the same GEMINI_API_KEY (about 10 a day in Nov 2026; the channel needs 5). If it is used up or fails, the
 # Kokoro voices above are used automatically, so no video is lost.
@@ -145,9 +149,6 @@ curiosity:
   # false = real archive photos and stock clips first, as before.
   # Dec 22 2026: false again: one dark AI still per scene held for 4-5 s, median 14 views against 96 with real clips.
   ai_pictures: false
-  # Drawn style (Dec 22 2026): marker drawings on white paper that move (bot/drawn.py), instead of clips and photos.
-  #   "off", "alternate" (every other curiosity, to compare the views fairly) or "always".
-  drawn: "always"
   playlist: "World Explained"
   seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion
   # Weekly rubrics (Monday to Sunday). "plan" gives the order from the first Monday; afterwards the rubrics marked

@@ -23,6 +23,7 @@ export const DrawnLayer: React.FC<{ layer: Layer; id: string; length: number }> 
   const appear = spring({ frame: f, fps, config: { damping: 12, stiffness: 170, mass: 0.7 } });
   const at = (s: number) => `translate(${px} ${py}) scale(${s}) translate(${-px} ${-py})`;
 
+  const far = 1150 / (layer.place?.[2] ?? 1); // travel in screen units, also when the drawing is scaled
   let transform = "";
   let opacity = f < 0 ? 0 : 1;
   const enter = interpolate(t, [0, 0.75], [1, 0], { ...clamp, easing: out });
@@ -31,14 +32,14 @@ export const DrawnLayer: React.FC<{ layer: Layer; id: string; length: number }> 
   else if (motion === "slam") {
     const s = interpolate(f, [0, 4, 7, 11], [3.2, 0.94, 1.04, 1], clamp);
     transform = `${at(s)} rotate(${interpolate(f, [0, 5], [-14, 0], clamp)} ${px} ${py})`;
-  } else if (motion === "enter-left") transform = `translate(${-1150 * enter} ${enter > 0.01 ? bump : 0})`;
-  else if (motion === "enter-right") transform = `translate(${1150 * enter} ${enter > 0.01 ? bump : 0})`;
-  else if (motion === "enter-top") transform = `translate(0 ${-1150 * enter})`;
-  else if (motion === "enter-bottom") transform = `translate(0 ${1150 * enter})`;
+  } else if (motion === "enter-left") transform = `translate(${-far * enter} ${enter > 0.01 ? bump : 0})`;
+  else if (motion === "enter-right") transform = `translate(${far * enter} ${enter > 0.01 ? bump : 0})`;
+  else if (motion === "enter-top") transform = `translate(0 ${-far * enter})`;
+  else if (motion === "enter-bottom") transform = `translate(0 ${far * enter})`;
   else if (motion === "cross-right" || motion === "cross-left") {
     const rest = Math.max(1, length - Math.round((layer.at ?? 0) * length));
     const p = interpolate(f, [0, rest], [-1, 1], clamp);
-    transform = `translate(${(motion === "cross-right" ? 1 : -1) * p * 1000} ${bump})`;
+    transform = `translate(${(motion === "cross-right" ? 1 : -1) * p * far * 0.87} ${bump})`;
   } else if (motion === "float") transform = `translate(${Math.sin(t * 1.3) * 10} ${Math.sin(t * 2.1) * 16})`;
   else if (motion === "sway") transform = `rotate(${Math.sin(t * 2.4) * 5} ${px} ${py})`;
   else if (motion === "spin") transform = `rotate(${t * 360 * (layer.turns ?? 1.5)} ${px} ${py})`;
@@ -46,6 +47,7 @@ export const DrawnLayer: React.FC<{ layer: Layer; id: string; length: number }> 
   else if (motion === "pulse") transform = at(1 + 0.06 * Math.sin(t * 6));
   else if (motion === "draw") opacity = f < 0 ? 0 : 1;
 
+  const flip = layer.flip ? `translate(${layer.size ?? 1000} 0) scale(-1 1)` : undefined;
   const draw = motion === "draw" ? interpolate(t, [0, 0.9], [0, 1], { ...clamp, easing: Easing.inOut(Easing.quad) }) : 1;
   const place = layer.place ? `translate(${layer.place[0]} ${layer.place[1]}) scale(${layer.place[2]}) ` : "";
   return (
@@ -70,11 +72,16 @@ export const DrawnLayer: React.FC<{ layer: Layer; id: string; length: number }> 
           />
         </>
       ) : (
-        <g dangerouslySetInnerHTML={{ __html: html }} />
+        <g transform={flip}>
+          <g dangerouslySetInnerHTML={{ __html: html }} />
+          {(layer.parts ?? []).map((p) => (
+            <DrawnLayer key={p.id} layer={p} id={id} length={length} />
+          ))}
+        </g>
       )}
-      {(layer.parts ?? []).map((p) => (
-        <DrawnLayer key={p.id} layer={p} id={id} length={length} />
-      ))}
+      {motion === "draw" || layer.emoji
+        ? (layer.parts ?? []).map((p) => <DrawnLayer key={p.id} layer={p} id={id} length={length} />)
+        : null}
     </g>
   );
 };
