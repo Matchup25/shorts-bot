@@ -44,6 +44,7 @@ export type ShortProps = {
   words: Word[];
   flashes?: Flash[]; // word flashes on black/white (style of the reference reel)
   emphasis?: string[]; // key words (lowercase, letters/digits only) coloured in the captions
+  bright?: boolean; // lighter pictures: less darkening over the footage (dynamic style, Dec 22 2026)
   pace?: "doc"; // documentary style (Dec 2026): about 3 s per shot, cuts on the music's beat, soft dissolves
   beats?: number[]; // beats of the background music (seconds), for cutting on the beat
 };

@@ -1,10 +1,11 @@
 # What works on World in a Shot
 
-Updated 2026-12-21, based on 117 videos.
+Updated 2026-12-22, based on 120 videos.
 
-- Prioritize timeless 'World Explained' curiosity topics with massive baseline YouTube search demand over niche or fleeting news items, as top-performing evergreen curiosities consistently outperform generic news in views and retention.
-- Focus hooks and titles on counter-intuitive mechanics, hidden reasons, or everyday oddities (e.g., why things are banned, shaped, or named a certain way) rather than standard informational summaries.
-- Keep curiosity and explanation videos tightly paced between 20 and 35 seconds to maximize average percentage watched and viewer retention.
-- Frame titles with clear, curiosity-inducing questions or declarative statements that directly address everyday mysteries (such as sports rules, nature anomalies, or historical quirks).
+- News: pick stories a stranger understands at once and can picture: animals, people in odd situations, strange bans and rules, records, famous objects. They beat company and technology news (median 85 views against 35).
+- News: avoid stories about AI companies, chips, encryption and software unless something spectacular can be shown.
+- Curiosities: everyday things people have seen or done and never questioned (a football rule, ears popping on a plane, a mosquito bite) beat obscure species and technical subjects.
+- Titles that name the odd fact itself work best, with a concrete person, place or object: "Why Taking Shirt Off Gets a Yellow Card", "Escaped Tiger in India Triggers Huge Hunt".
+- Videos watched to the end get more views: 17 to 25 seconds, no repeated facts, the best detail saved for the last third.
 
-Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Why England Stopped Calling It Soccer; Why Do Our Ears Pop When We Fly? ✈️
+Best so far: Pakistani Pilot Enters Chinese Space Station; Why Trump Renamed CA Forest After John Wayne; Why Taking Shirt Off Gets a Yellow Card

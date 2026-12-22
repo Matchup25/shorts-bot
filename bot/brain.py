@@ -185,7 +185,7 @@ class Brain:
         from .learn import top_examples
         ex = top_examples(history)
         return (f"WHAT WORKS ON OUR CHANNEL (views 2 days after publishing):\n{ex}\nPrefer stories of the kind our "
-                "audience watched most and avoid the kind they ignored.\n\n" if ex else "")
+                "audience watched most and avoid the kind they ignored (x normal = compared with the videos published around the same days).\n\n" if ex else "")
 
     def pick_stories(self, stories: list, history: list, trends: list | None = None) -> list:
         listing = "\n".join(
@@ -197,8 +197,13 @@ class Brain:
         prompt = f"""You are the editor of a YouTube Shorts channel that turns real news into 45-second animated explainers
 for an international English-speaking audience. Your goal: stories that make people stop scrolling and say "wait, what?".
 
-GOOD: surprising science, space, technology, nature and animals, records, discoveries, strange-but-true news,
-big business/tech milestones, inventions, culture phenomena. Prefer stories reported by 2+ outlets.
+THE STRANGER TEST: would someone who never follows the news, anywhere in the world, get it in two seconds and want
+to know the ending? The story needs something you can SEE (an animal, a person doing something odd, a place, an object,
+a record) and a plain human surprise.
+BEST: animals, people in extraordinary situations, strange rules and bans, odd events in a country, records,
+space with people in it, famous objects and places, sport oddities, nature. Prefer stories reported by 2+ outlets.
+WEAK ON OUR CHANNEL (at most ONE of the 6, and only if it is truly spectacular): AI companies and models, chips,
+software, cybersecurity, company results, surveys and studies without something to see.
 NEVER PICK: {avoid}. Also avoid tragedies, anything graphic, and anything that would be unfair to a private person.
 Do not pick a story we already covered:
 {done}
@@ -611,6 +616,9 @@ article title, e.g. Brickwork>", "query": "<2-4 words people type on YouTube>"}}
         prompt = f"""Propose 10 topics for 30-second YouTube Shorts that TEACH a surprising, evergreen fact about how
 the world works and WHY it is that way. {focus}Spread them over these themes: {", ".join(themes)}.
 {worked}
+THE STRANGER TEST: each topic must be about something people have seen or done themselves (a match, a flight, a
+meal, their own body, a pet, money, a flag) and must make them think "wait, why IS that?". Obscure species, technical
+terms and lab science fail the test.
 Prefer a SPECIFIC surprising fact with a concrete hook (a record, an odd rule, an unexpected origin, a striking
 number) over broad textbook subjects (how tides work, why the sky is blue) that big channels already cover.
 Our viewers are mostly adults in the United States (then India and the UK). List the topics from the MOST to the

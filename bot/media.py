@@ -827,6 +827,12 @@ def gather(script: dict, run_dir: str, prefix: str = "scene", used: set | None =
                     alt["src"] = f"run/{prefix}{i + 1}b{ext2}"
                     media["alt"] = alt
                     log(f"  scene {i + 1}: second shot: {name2}")
+                    if len(ok) > 2:
+                        name3, alt2, cand3, ext3 = ok[2]
+                        os.replace(cand3, base + "c" + ext3)
+                        alt2["src"] = f"run/{prefix}{i + 1}c{ext3}"
+                        media["alt2"] = alt2
+                        log(f"  scene {i + 1}: third shot: {name3}")
             else:
                 near_map = any(map_used[j] for j in (i - 1, i + 1) if 0 <= j < len(map_used))
                 if (map_fallback and i > 0 and vis.get("kind") == "media" and not near_map

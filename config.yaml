@@ -44,12 +44,17 @@ voice_speed: 1.08
 #                about 3 s per shot with soft dissolves cut on the music's beat, music chosen by the story's mood,
 #                natural Gemini voice (below), cinematic AI pictures for World Explained.
 #   reel: the earlier style (a new stock clip about every 2 s, Kokoro voice, random music). One word to go back.
-video_style: documentary
+#   dynamic: (Dec 22 2026) checked real footage like documentary, but a new shot about every 2 s and bright pictures.
+#            Why: the documentary videos got a median of 15 views, the earlier fast ones 92 in the same two weeks.
+video_style: dynamic
 # Natural, human-sounding narrator (documentary style only): Google Gemini text-to-speech, free daily allowance
 # on the same GEMINI_API_KEY (about 10 a day in Nov 2026; the channel needs 5). If it is used up or fails, the
 # Kokoro voices above are used automatically, so no video is lost.
 tts:
   engine: gemini            # gemini, or kokoro to always use the Kokoro voices
+  # Dec 22 2026: voice test. Every other video uses a Kokoro voice, so views can be compared fairly ("voice" in
+  # data/history.json). Set to false to use the Gemini voice for every video again.
+  ab_test: true
   # tried first; then any other Gemini TTS model the key can use. Dec 14 2026: gemini-2.5-flash-preview-tts read the
   # script well; the 3.x TTS models read our instructions aloud too, so the bot rejected their audio.
   gemini_models: [gemini-2.5-flash-preview-tts]
@@ -125,7 +130,8 @@ curiosity:
   start_date: "2026-11-27"
   # US evening prime time (37% of viewers are in the US): 19:00 and 22:00 New York = 01:00 and 04:00 in Zurich,
   # so they never clash with the news Shorts (07:00, 13:00, 19:00 Zurich). Times below are New York time.
-  publish_times: ["19:00", "22:00"]
+  # Dec 22 2026: one a day, the best topic only (the 22:00 one got a median of 40 views, the 19:00 one 60).
+  publish_times: ["19:00"]
   timezone: America/New_York
   instagram_tags: ["#didyouknow", "#facts"]
   # themes for weeks without a rubric (and the mix before Dec 7)
@@ -137,7 +143,8 @@ curiosity:
     short: {words: [60, 72], min: 55, max: 82}       # ~25-30 s
   # Dec 14 2026 (channel owner's choice): cinematic AI pictures for every scene (video_style: documentary).
   # false = real archive photos and stock clips first, as before.
-  ai_pictures: true
+  # Dec 22 2026: false again: one dark AI still per scene held for 4-5 s, median 14 views against 96 with real clips.
+  ai_pictures: false
   playlist: "World Explained"
   seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion
   # Weekly rubrics (Monday to Sunday). "plan" gives the order from the first Monday; afterwards the rubrics marked
@@ -147,7 +154,7 @@ curiosity:
   rubrics:
     football:
       name: Football
-      label: FOOTBALL WEEK
+      label: FOOTBALL
       facts: Football Facts           # Sunday compilation: "14 Football Facts You Didn't Know"
       emoji: "⚽"
       about: "football (soccer): its history, the World Cup, famous records, rules and why they exist, stadiums, balls and kits, tactics, clubs and national teams"
@@ -156,7 +163,7 @@ curiosity:
       repeat: true
     biology:
       name: Biology
-      label: BIOLOGY WEEK
+      label: BIOLOGY
       facts: Biology Facts
       emoji: "🧬"
       about: "biology: surprising animals, plants, cells, DNA, evolution and how living things survive"
@@ -165,7 +172,7 @@ curiosity:
       repeat: true
     christmas:
       name: Christmas Around the World
-      label: CHRISTMAS WEEK
+      label: CHRISTMAS
       facts: Christmas Facts
       emoji: "🎄"
       about: "Christmas and winter traditions around the world: where they come from and how countries celebrate differently"
@@ -174,7 +181,7 @@ curiosity:
       repeat: false
     space:
       name: Space
-      label: SPACE WEEK
+      label: SPACE
       facts: Space Facts
       emoji: "🚀"
       about: "space: planets, the Moon, stars, black holes, space missions and astronauts"
@@ -183,7 +190,7 @@ curiosity:
       repeat: true
     birds:
       name: Birds
-      label: BIRD WEEK
+      label: BIRDS
       facts: Bird Facts
       emoji: "🦅"
       about: "birds: record-breaking species, migration, how birds fly, sing and navigate, and surprising bird behaviour"
@@ -192,7 +199,7 @@ curiosity:
       repeat: true
     human_body:
       name: The Human Body
-      label: HUMAN BODY WEEK
+      label: HUMAN BODY
       facts: Human Body Facts
       emoji: "🫀"
       about: "the human body: how organs, senses, sleep, the brain and the immune system work (no medical advice)"
@@ -201,7 +208,7 @@ curiosity:
       repeat: true
     geography:
       name: Geography
-      label: GEOGRAPHY WEEK
+      label: GEOGRAPHY
       facts: Geography Facts
       emoji: "🗺️"
       about: "geography: strange borders, enclaves, time zones, flags, countries and cities that break the rules"
@@ -210,7 +217,7 @@ curiosity:
       repeat: true
     history:
       name: History
-      label: HISTORY WEEK
+      label: HISTORY
       facts: History Facts
       emoji: "🏛️"
       about: "history: surprising origins of everyday things, forgotten events, empires and inventions"
@@ -226,7 +233,7 @@ compilation:
   weekday: 6                  # Sunday (Monday = 0)
   publish_time: "09:00"       # New York time = 15:00 Zurich (the weekly news show is at 13:00 New York)
   timezone: America/New_York
-  min_videos: 7
+  min_videos: 5
   max_videos: 30
   keep_days: 28               # the Shorts' files are kept this long in the GitHub release "curiosity-archive"
   playlist: "World Explained: the week in curiosities"

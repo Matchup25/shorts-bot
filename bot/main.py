@@ -3,6 +3,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 from . import assemble, instagram, learn, media, news, render, slots, voice, youtube, polish
@@ -10,6 +11,7 @@ from .brain import Brain
 from .util import OUTPUT, load_config, load_history, log, save_history, DATA
 
 STYLE_TAG = "reel-v1"   # 8 Dec 2026: storytelling rhythm, word flashes, keyword captions (compare views before/after)
+DYN_TAG = "dyn-v1"      # 22 Dec 2026: checked real footage, a shot about every 2 s, bright pictures, voice test
 DOC_TAG = "doc-v1"      # 14 Dec 2026: documentary style (checked pictures, maps, beat cuts), Gemini voice, mood music
 
 
@@ -38,9 +40,14 @@ def weekly_link(cfg: dict) -> str:
         return f"https://www.youtube.com/{cfg.get('youtube_handle', '@shottheworld')}/videos"
 
 
+TECH_NEWS = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbots?|OpenAI|Anthropic|ChatGPT|Gemini|Nvidia|Tesla|"
+                       r"encryption|hackers?|cyber\w*|chips?|software|startups?|shares|stocks?)\b", re.I)
+
+
 def rank_by_demand(yt, picks: list) -> list:
-    """Editor's order, corrected by how much people watch Shorts on each topic right now.
-    One order of magnitude more views is worth moving up about 6 places."""
+    """The editor's order decides; how much people watch Shorts on each topic now only breaks ties.
+    (Dec 22 2026: over 80 news Shorts that interest had no link with our own views.) AI, software and company news
+    goes last: 27 of them got a median of 35 views, the other stories 85."""
     log("  Measuring how much each topic is watched on YouTube right now…")
     for rank, story in enumerate(picks):
         story["editor_rank"] = rank + 1
@@ -49,7 +56,8 @@ def rank_by_demand(yt, picks: list) -> list:
     def score(story):
         d = story.get("demand")
         views = d["views"] if d else 0
-        return math.log10(1 + views) - 0.15 * (story["editor_rank"] - 1)
+        return (0.05 * math.log10(1 + views) - 0.15 * (story["editor_rank"] - 1)
+                - (1.0 if TECH_NEWS.search(story["title"]) else 0.0))
 
     ranked = sorted(picks, key=score, reverse=True)
     for s in ranked:
@@ -153,7 +161,9 @@ def main() -> None:
 
         log("5/6 Pictures, voice and animation…")
         run_dir = render.reset_run_dir()
-        doc = cfg.get("video_style", "documentary") == "documentary"
+        video_style = cfg.get("video_style", "dynamic")
+        dyn = video_style == "dynamic"
+        doc = video_style in ("documentary", "dynamic")   # both: checked pictures, mood music, natural voice
         mood = script.get("mood", "") if doc else ""
         if doc:   # documentary: every picture checked by an AI against the narration; a map when none fits
             log(f"  mood: {mood or '?'}; place: {(script.get('place') or {}).get('label', '-')}")
@@ -171,10 +181,10 @@ def main() -> None:
         else:
             log(f"  voice: {voice_name}")
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood)
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn)
         source_names = list(dict.fromkeys(s["source"] for s in sources))
         props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
-                                     doc=doc)
+                                     doc=doc and not dyn, bright=dyn)
         stamp = dt.datetime.utcnow().strftime("%Y%m%d_%H%M")
         out = str(OUTPUT / f"short_{stamp}_{made + 1}.mp4")
         render.render(props, out)
@@ -236,7 +246,7 @@ def main() -> None:
                 "voice": voice_name,
                 "music": (assemble.LAST_MUSIC or {}).get("title"),
                 "mood": mood or None,
-                "style": DOC_TAG if doc else STYLE_TAG,
+                "style": DYN_TAG if dyn else DOC_TAG if doc else STYLE_TAG,
             })
             save_history(history)
             # The same video goes to Instagram as a Reel (a separate step, only if Instagram is set up).

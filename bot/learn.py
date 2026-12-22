@@ -10,6 +10,7 @@ and the writer as advice — never above the rules on truth and neutrality.
 """
 import datetime as dt
 import json
+import statistics
 
 from . import youtube
 from .util import DATA, log
@@ -116,19 +117,39 @@ def instagram_stats() -> None:
     path.write_text(json.dumps(hist, indent=1, ensure_ascii=False))
 
 
-def top_examples(history: list, best: int = 6, worst: int = 4) -> str:
-    """Most and least watched videos at least 2 days old, as lines for a prompt ("" if too few)."""
+def relative_views(history: list, around: int = 6) -> dict:
+    """video_id -> 2-day views divided by the median of the videos published just before and after it.
+    The whole channel goes up and down (style, season, YouTube): this compares each TOPIC fairly, so good topics
+    from a bad week are not thrown away and lucky weeks do not mislead us. 1.0 = normal, 3.0 = three times normal."""
     rows = []
     for h in history:
         st = h.get("stats") or {}
         v = (st.get("2d") or st.get("7d") or {}).get("view")
-        if v is not None and h.get("title"):
-            rows.append((int(v), h["title"]))
+        if v is not None and h.get("title") and h.get("video_id"):
+            rows.append((str(h.get("publish_at") or h.get("date")), h["video_id"], int(v)))
+    rows.sort()
+    out = {}
+    for i, (_, vid, v) in enumerate(rows):
+        near = [r[2] for r in rows[max(0, i - around): i + around + 1] if r[1] != vid]
+        if len(near) >= 4:
+            out[vid] = round((v + 5) / (statistics.median(near) + 5), 2)   # +5: tiny numbers are mostly noise
+    return out
+
+
+def top_examples(history: list, best: int = 8, worst: int = 6) -> str:
+    """Videos that did best and worst against their neighbours, as lines for a prompt ("" if too few)."""
+    rel = relative_views(history)
+    rows = []
+    for h in history:
+        st = h.get("stats") or {}
+        v = (st.get("2d") or st.get("7d") or {}).get("view")
+        if v is not None and h.get("video_id") in rel:
+            rows.append((rel[h["video_id"]], int(v), h["title"]))
     if len(rows) < best + worst:
         return ""
     rows.sort(reverse=True)
-    top = "\n".join(f"  {v} views: {t}" for v, t in rows[:best])
-    low = "\n".join(f"  {v} views: {t}" for v, t in rows[-worst:])
+    top = "\n".join(f"  {v} views ({r}x normal): {t}" for r, v, t in rows[:best])
+    low = "\n".join(f"  {v} views ({r}x normal): {t}" for r, v, t in rows[-worst:])
     return f"Most watched:\n{top}\nLeast watched:\n{low}"
 
 
@@ -140,6 +161,7 @@ def _table(history: list) -> list:
                 ig[h["youtube"]] = h["stats"]
     except Exception:
         pass
+    rel = relative_views(history)
     rows = []
     for h in history:
         two = (h.get("stats") or {}).get("2d")
@@ -151,7 +173,8 @@ def _table(history: list) -> list:
             "youtube_demand_views": (h["demand"].get("views") if isinstance(h.get("demand"), dict)
                                      else h.get("demand")),
             "series": "World Explained (curiosity)" if h.get("topic") else "news",
-            "views_2d": two["view"], "likes_2d": two["like"], "comments_2d": two["comment"],
+            "views_2d": two["view"], "times_normal": rel.get(h.get("video_id")), "style": h.get("style"),
+            "voice": h.get("voice"), "likes_2d": two["like"], "comments_2d": two["comment"],
             "views_7d": (h["stats"].get("7d") or {}).get("view"),
             "avg_pct_watched": (h.get("retention") or {}).get("avg_pct"),
             "ig_likes": (ig.get(h.get("video_id")) or {}).get("likes"),
@@ -177,16 +200,18 @@ def maybe_write_playbook(brain, history: list) -> bool:
         fresh = (dt.date.today() - updated).days < REFRESH_DAYS
         if fresh and old_n.isdigit() and len(rows) < int(old_n) + 5:
             return False
-    rows.sort(key=lambda r: r["views_2d"], reverse=True)
-    prompt = f"""You analyse the results of our YouTube Shorts channel (it posted news first and now posts only
-"World Explained" curiosities: evergreen facts that teach why the world is the way it is). Each row is one of our videos with its
+    rows.sort(key=lambda r: r["times_normal"] or 0, reverse=True)
+    prompt = f"""You analyse the results of our YouTube Shorts channel (3 news Shorts a day and one
+"World Explained" curiosity: an evergreen fact that teaches why the world is the way it is). Each row is one of our videos with its
 numbers after 2 days (and 7 days when available), the share of the video people watched, Instagram likes, and how
 much YouTube was watching the topic when we picked it.
 
 {json.dumps(rows, ensure_ascii=False)}
 
 Write at most 8 short, concrete rules that would help us choose TOPICS and write titles and first sentences that
-get more views ON THIS CHANNEL (weigh the curiosity videos most, they are the channel's future). Only state what the numbers really support; when the data is too thin for a point,
+get more views ON THIS CHANNEL. "times_normal" compares a video with the ones published around it (1 = normal):
+judge topics, titles and hooks by it, not by raw views, because the whole channel dropped from Dec 14 to Dec 22 when
+the picture style ("doc-v1") changed. Say what works for news and for curiosities separately. Only state what the numbers really support; when the data is too thin for a point,
 leave it out. Never suggest anything misleading, sensational beyond the facts, or one-sided on politics.
 Return JSON: {{"rules": ["..."], "best_examples": ["<title of a top video>", "..."]}}"""
     try:
