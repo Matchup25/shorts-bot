@@ -3,6 +3,7 @@ import glob
 from pathlib import Path
 import json
 import random
+import re
 import subprocess
 
 import numpy as np
@@ -20,6 +21,7 @@ MUSIC_IN_GAPS = 0.20       # ...and in the pauses (was 0.14)
 DARK_MOODS = {"mystery", "tension", "dramatic", "epic"}
 
 
+YEAR = re.compile(r"(1[0-9]|20)\d\d")
 HIT_AT = 0.2    # dynamic style: seconds before the opening picture slams in (same moment in NewsShort.tsx)
 
 
@@ -295,7 +297,9 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
             "start": round(tm["start"], 3),
             "end": round(tm["end"], 3),
             "headline": sc["headline"],
-            "kind": "stat" if vis.get("kind") == "stat" and vis.get("value") else "media",
+            # a year is not a quantity: "1974" would count up to "1,974" (test video of Dec 22 2026)
+            "kind": "stat" if vis.get("kind") == "stat" and vis.get("value")
+                    and not YEAR.fullmatch(str(vis.get("value")).strip()) else "media",
             "media": {k: v for k, v in md.items() if k not in ("alt", "alt2")},
             "transition": transitions[(i + offset) % len(transitions)],
         }
