@@ -12,8 +12,8 @@ import { BODY } from "../fonts";
 import { CATEGORY_COLORS, clamp, RED, useAccent } from "../theme";
 
 /** Darkening gradients + vignette so text is always readable. */
-export const Shade: React.FC = () => (
-  <AbsoluteFill style={{ pointerEvents: "none" }}>
+export const Shade: React.FC<{ bright?: boolean }> = ({ bright = false }) => (
+  <AbsoluteFill style={{ pointerEvents: "none", opacity: bright ? 0.5 : 1 }}>
     <AbsoluteFill
       style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.35) 22%, rgba(0,0,0,0) 38%)" }}
     />

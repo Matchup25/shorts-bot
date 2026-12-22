@@ -1,4 +1,4 @@
-"""World Explained: two Shorts a day (US evening) that each teach an evergreen curiosity, next to the three news
+"""World Explained: one Short a day (US evening) that teaches an evergreen curiosity, next to the three news
 Shorts. Each week has a rubric (football, biology, space... see config.yaml -> curiosity.rubrics); weeks without
 one mix themes (odd borders, time zones, history...) with seasonal topics before holidays (bot/occasions.py).
 
@@ -251,7 +251,9 @@ def main() -> None:
         tags = tags[:12]
 
         run_dir = render.reset_run_dir()
-        doc = cfg.get("video_style", "documentary") == "documentary"
+        video_style = cfg.get("video_style", "dynamic")
+        dyn = video_style == "dynamic"
+        doc = video_style in ("documentary", "dynamic")
         mood = (script.get("mood") or "mystery") if doc else ""
         if doc:
             # Dec 14 2026 (channel owner's choice): one cinematic AI picture per scene, in the same moody look;
@@ -259,7 +261,7 @@ def main() -> None:
             # (Dec 2: videos with AI pictures got fewer views; compare "style" doc-v1 against reel-v1.)
             media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
                                       extra=True, motion3d=True, vet=brain.pick_visuals,
-                                      ai_first=bool(cur.get("ai_pictures", True)))
+                                      ai_first=bool(cur.get("ai_pictures", False)))
         else:
             # real footage first (Dec 2: the videos with AI pictures got far fewer views); AI pictures as a fallback
             media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
@@ -272,9 +274,9 @@ def main() -> None:
         else:
             log(f"  voice: {voice_name}")
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood)
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn)
         props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
-                                     doc=doc)
+                                     doc=doc and not dyn, bright=dyn)
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
         render.render(props, out)
 
@@ -334,7 +336,7 @@ def main() -> None:
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
-                        "rubric": (rubric or {}).get("key"), "style": "doc-v1" if doc else "reel-v1", "mood": mood or None,
+                        "rubric": (rubric or {}).get("key"), "style": "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))

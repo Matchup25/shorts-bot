@@ -317,13 +317,14 @@ def pick_gemini_voice(cfg: dict, n: int) -> str:
 
 def narrate_best(scenes: list, kokoro_voice: str, speed: float, cfg: dict, mood: str = "", n: int = 0) -> tuple:
     """Gemini's human-sounding voice when available, otherwise Kokoro (never fails because of Gemini)."""
+    test = bool((cfg.get("tts") or {}).get("ab_test")) and n % 2 == 1   # voice test: every other video
     try:
-        res = narrate_gemini(scenes, pick_gemini_voice(cfg, n), mood or "mystery", cfg)
+        res = None if test else narrate_gemini(scenes, pick_gemini_voice(cfg, n), mood or "mystery", cfg)
         if res:
             return res
     except Exception as exc:
         log(f"  Gemini voice not used ({str(exc)[:120]})")
-    log(f"  voice: Kokoro {kokoro_voice} (fallback)")
+    log(f"  voice: Kokoro {kokoro_voice} ({'voice test' if test else 'fallback'})")
     res = narrate(scenes, kokoro_voice, speed)
     LAST_VOICE.clear()
     LAST_VOICE.update({"engine": "kokoro", "voice": kokoro_voice})

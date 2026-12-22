@@ -20,6 +20,21 @@ MUSIC_IN_GAPS = 0.20       # ...and in the pauses (was 0.14)
 DARK_MOODS = {"mystery", "tension", "dramatic", "epic"}
 
 
+HIT_AT = 0.2    # dynamic style: seconds before the opening picture slams in (same moment in NewsShort.tsx)
+
+
+def _impact(dur: float = 0.9) -> np.ndarray:
+    """The opening hit (channel owner's idea, Dec 22 2026): a sharp crack on a deep boom. Loud enough to stop a
+    thumb, but the loudness step keeps it inside safe levels, so it never hurts people wearing headphones."""
+    n = int(SR * dur)
+    t = np.linspace(0, dur, n, dtype=np.float32)
+    crack = np.random.default_rng(7).normal(0, 1, n).astype(np.float32) * np.exp(-t * 55)
+    freq = 120 * np.exp(-t * 9) + 45
+    low = np.sin(2 * np.pi * np.cumsum(freq) / SR) * np.exp(-t * 5)
+    out = np.tanh(1.6 * low + 0.45 * crack)
+    return (out / (np.max(np.abs(out)) + 1e-6)).astype(np.float32)
+
+
 def _resample(x: np.ndarray, src: int, dst: int) -> np.ndarray:
     n = int(len(x) * dst / src)
     return np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x).astype(np.float32)
@@ -127,12 +142,18 @@ def music_credit(short: bool = False) -> str:
             f"(creativecommons.org/licenses/by/4.0), excerpt. {LAST_MUSIC.get('link', 'github.com/tannerhelland/free-music')}")
 
 
-def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | None = None, mood: str = "") -> float:
+def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | None = None, mood: str = "",
+              hit: bool = False) -> float:
     v = _resample(voice, VOICE_SR, SR)
     mix = v * 0.95
     sfx = np.zeros_like(mix)
     boom = _boom()
-    sfx[: len(boom)] += boom[: len(sfx)] * 0.35
+    if hit:
+        imp, at = _impact(), int(HIT_AT * SR)
+        end = min(len(sfx), at + len(imp))
+        sfx[at:end] += imp[: end - at] * 0.85
+    else:
+        sfx[: len(boom)] += boom[: len(sfx)] * 0.35
     if mood in DARK_MOODS and len(timings) > 1:   # a soft low hit on the twist (start of scene 2)
         at = int(max(0.0, timings[1]["start"] - 0.05) * SR)
         end = min(len(sfx), at + len(boom))
@@ -156,8 +177,24 @@ def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | 
         mix = mix + music * duck
     peak = float(np.max(np.abs(mix))) or 1.0
     mix = (mix / peak * 0.92).astype(np.float32)
-    sf.write(out_wav, mix, SR)
+    sf.write(out_wav, _loudness(mix), SR)
     return len(mix) / SR
+
+
+def _loudness(mix: np.ndarray, target: float = -14.0) -> np.ndarray:
+    """Same loudness for every video (they ranged from -19 to -11 LUFS; YouTube plays at about -14)."""
+    try:
+        raw = mix.astype(np.float32).tobytes()
+        res = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                              "-af", f"loudnorm=I={target}:TP=-1.5:LRA=7", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                             input=raw, capture_output=True, check=True).stdout
+        out = np.frombuffer(res, np.float32)
+        if len(out) < 0.98 * len(mix):
+            raise RuntimeError("audio came back too short")
+        return np.pad(out, (0, max(0, len(mix) - len(out))))[: len(mix)]
+    except Exception as exc:
+        log(f"  loudness step skipped: {exc}")
+        return mix
 
 
 def _norm(word: str) -> str:
@@ -233,7 +270,7 @@ def _flashes(script: dict, words: list) -> list:
 
 
 def build_props(script: dict, timings: list, words: list, media: list, channel: str, audio_rel: str,
-                duration: float, doc: bool = False) -> dict:
+                duration: float, doc: bool = False, bright: bool = False) -> dict:
     """doc=True: documentary style (Dec 14 2026): slower cuts on the music's beat, soft dissolves."""
     rnd = random.Random(script["title"])
     transitions = TRANSITIONS_DOC if doc else TRANSITIONS
@@ -281,6 +318,8 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
     }
     if script.get("label"):   # e.g. the weekly rubric, "FOOTBALL WEEK"
         props["label"] = script["label"]
+    if bright:
+        props["bright"] = True
     if doc:
         props["pace"] = "doc"
         if LAST_BEATS:
@@ -288,6 +327,8 @@ def build_props(script: dict, timings: list, words: list, media: list, channel: 
     flashes = _flashes(script, words)
     if doc:
         flashes = flashes[:2]   # at most two word cards: the pictures tell the story
+    if bright:   # dynamic style: one word card at most, never while viewers decide whether to swipe away
+        flashes = [f for f in flashes if f["start"] >= 3.0][:1]
     if flashes:
         props["flashes"] = flashes
         log(f"  word flashes: {len(flashes)} (" + " | ".join(" ".join(w['text'] for w in f['words']) for f in flashes) + ")")

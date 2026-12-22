@@ -12,6 +12,7 @@ import "./fonts";
 import { AccentContext, clamp, YELLOW } from "./theme";
 import type { ShortProps } from "./types";
 
+const HIT = 6; // dynamic style: frame at which the opening picture slams in, with the sound (assemble.HIT_AT)
 const OVERLAP = 10; // frames the next scene overlaps the previous one (its entrance)
 const SHOT = 1.8; // seconds per shot: a new picture (or a punch-in on the same one) about every 2 seconds
 const MAX_SHOTS = 4;
@@ -49,6 +50,7 @@ export const NewsShort: React.FC<ShortProps> = ({
   flashes = [],
   emphasis = [],
   pace,
+  bright = false,
   beats = [],
 }) => {
   const doc = pace === "doc";
@@ -70,16 +72,26 @@ export const NewsShort: React.FC<ShortProps> = ({
   const beat = lastHit === undefined ? 0 : interpolate(t - lastHit, [0, 0.07, 0.45], [0, 1, 0], clamp);
   const starts = scenes.map((s, i) => (i === 0 ? 0 : Math.round(s.start * fps) - 4));
   const orbit = look === "3d";
+  // Opening hit: an extreme close-up for 0.2 s, then the whole picture snaps in with a shake and one soft flash.
+  const since = frame - HIT;
+  const hitScale = !bright ? 1 : since < 0 ? 2.6 : interpolate(since, [0, 3, 9], [1.35, 0.99, 1], clamp);
+  const shake = bright && since >= 0 && since < 12 ? (1 - since / 12) * 22 : 0;
 
   return (
     <AccentContext.Provider value={accent ?? YELLOW}>
     <AbsoluteFill style={{ backgroundColor: "black" }}>
-      <AbsoluteFill style={{ scale: 1 + 0.045 * beat }}>
+      <AbsoluteFill
+        style={{
+          scale: (1 + 0.045 * beat) * hitScale * (1 + shake / 400),
+          translate: `${Math.sin(since * 2.4) * shake}px ${Math.cos(since * 3.1) * shake}px`,
+          filter: bright && since < 0 ? "brightness(0.5)" : undefined,
+        }}
+      >
       {scenes.map((scene, i) => {
         const from = starts[i];
         const next = i + 1 < scenes.length ? starts[i + 1] : durationInFrames;
         const len = Math.max(1, next - from + OVERLAP);
-        const darken = scene.kind === "stat" ? 0.55 : 0.88;
+        const darken = scene.kind === "stat" ? (bright ? 0.68 : 0.55) : bright ? 1.08 : 0.88;
         // Fast rhythm: a scene is split into shots of about 2 s (up to 3): its pictures in turn, and a punch-in
         // on the same picture when it has fewer pictures than shots.
         if (scene.kind === "map" && scene.place) {
@@ -137,7 +149,7 @@ export const NewsShort: React.FC<ShortProps> = ({
       })}
       </AbsoluteFill>
 
-      <Shade />
+      <Shade bright={bright} />
 
       {scenes.map((scene, i) => {
         const from = starts[i];
@@ -152,6 +164,12 @@ export const NewsShort: React.FC<ShortProps> = ({
           </Sequence>
         );
       })}
+
+      {bright ? (
+        <Sequence from={HIT} durationInFrames={8} layout="none">
+          <Flash strength={0.45} />
+        </Sequence>
+      ) : null}
 
       <Brand channel={channel} category={category} label={label} />
       <Captions words={words} mode="keywords" emphasis={keys} hideDuring={flashes} />
