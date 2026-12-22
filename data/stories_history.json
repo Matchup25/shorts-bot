@@ -1420,5 +1420,14 @@
   "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
   "headline": "Greenland PM reveals emergency seizure contingency plan",
   "media_id": "18657431263022032"
+ },
+ {
+  "slot": "2026-12-22T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-22T02:48+00:00",
+  "title": "Sniffing out your secrets with AI isn't hard. It costs about $100.",
+  "link": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
+  "headline": "AI can build your secret dossier for just $100.",
+  "media_id": "18105337250552487"
  }
 ]
