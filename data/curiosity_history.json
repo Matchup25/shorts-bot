@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 24.05
+    "age_days": 24.98
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 23.05
+    "age_days": 23.98
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 22.05
+    "age_days": 22.98
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 21.18
+    "age_days": 22.11
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 45,
     "like": 1,
     "comment": 1,
-    "age_days": 20.76
+    "age_days": 21.69
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 20.64
+    "age_days": 21.57
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 20.38
+    "age_days": 21.31
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 19.89
+    "age_days": 20.82
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 19.76
+    "age_days": 20.69
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 18.89
+    "age_days": 19.82
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 18.76
+    "age_days": 19.69
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 17.89
+    "age_days": 18.82
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 17.76
+    "age_days": 18.69
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 248,
     "like": 1,
     "comment": 1,
-    "age_days": 16.89
+    "age_days": 17.82
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 16.76
+    "age_days": 17.69
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 15.89
+    "age_days": 16.82
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 15.76
+    "age_days": 16.7
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 324,
     "like": 3,
     "comment": 1,
-    "age_days": 14.89
+    "age_days": 15.82
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 14.76
+    "age_days": 15.69
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 13.89
+    "age_days": 14.82
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 13.76
+    "age_days": 14.69
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 12.89
+    "age_days": 13.82
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 12.76
+    "age_days": 13.69
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 11.89
+    "age_days": 12.82
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 11.76
+    "age_days": 12.69
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 10.89
+    "age_days": 11.82
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 10.76
+    "age_days": 11.69
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 9.89
+    "age_days": 10.82
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 9.76
+    "age_days": 10.69
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 8.89
+    "age_days": 9.82
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 8.76
+    "age_days": 9.69
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 7.89
+    "age_days": 8.82
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 7.76
+    "age_days": 8.69
    },
    "1d": {
     "view": 51,
@@ -1810,10 +1810,10 @@
   "facts": "Peppers evolved heat specifically to stop mammals from crushing their seeds. Yet mammals were the target. Here's why. Mammals have molars that crush chili seeds, destroying them completely. Why does that matter? Because birds cannot feel capsaicin at all. And that's not even the strangest part. Capsaicin also stops dangerous fungal infections. This dual defense protects seeds from rot and teeth, leaving you burning.",
   "stats": {
    "latest": {
-    "view": 73,
+    "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 6.89
+    "age_days": 7.82
    },
    "1d": {
     "view": 71,
@@ -1822,6 +1822,11 @@
    },
    "2d": {
     "view": 71,
+    "like": 2,
+    "comment": 1
+   },
+   "7d": {
+    "view": 75,
     "like": 2,
     "comment": 1
    }
@@ -1864,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 6.76
+    "age_days": 7.69
    },
    "1d": {
     "view": 9,
@@ -1872,6 +1877,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 9,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
     "view": 9,
     "like": 1,
     "comment": 1
@@ -1915,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 5.89
+    "age_days": 6.82
    },
    "1d": {
     "view": 0,
@@ -1966,7 +1976,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 5.76
+    "age_days": 6.69
    },
    "1d": {
     "view": 0,
@@ -2018,7 +2028,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 4.89
+    "age_days": 5.82
    },
    "1d": {
     "view": 7,
@@ -2069,7 +2079,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 4.76
+    "age_days": 5.69
    },
    "1d": {
     "view": 6,
@@ -2120,7 +2130,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 3.89
+    "age_days": 4.82
    },
    "1d": {
     "view": 43,
@@ -2171,7 +2181,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 3.76
+    "age_days": 4.69
    },
    "1d": {
     "view": 20,
@@ -2222,7 +2232,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 2.89
+    "age_days": 3.82
    },
    "1d": {
     "view": 15,
@@ -2273,7 +2283,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 2.76
+    "age_days": 3.69
    },
    "1d": {
     "view": 15,
@@ -2324,9 +2334,14 @@
     "view": 14,
     "like": 1,
     "comment": 1,
-    "age_days": 1.89
+    "age_days": 2.82
    },
    "1d": {
+    "view": 14,
+    "like": 1,
+    "comment": 1
+   },
+   "2d": {
     "view": 14,
     "like": 1,
     "comment": 1
@@ -2370,9 +2385,14 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 1.76
+    "age_days": 2.69
    },
    "1d": {
+    "view": 13,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
     "view": 13,
     "like": 0,
     "comment": 1
@@ -2414,10 +2434,15 @@
   "facts": "A clever marketing trick made Japan eat KFC for Christmas. Yet this massive holiday custom started because of a clever marketing trick. Here's why. In 1970, store manager Takeshi Okawara marketed party barrels as a substitute for turkey. Why did it work? Because Christmas lacked widespread traditions in the country back then. By 1974, the Kentucky for Christmas campaign launched nationwide across the entire region.",
   "stats": {
    "latest": {
-    "view": 14,
-    "like": 0,
+    "view": 16,
+    "like": 1,
     "comment": 1,
-    "age_days": 0.89
+    "age_days": 1.82
+   },
+   "1d": {
+    "view": 16,
+    "like": 1,
+    "comment": 1
    }
   }
  },
@@ -2450,10 +2475,15 @@
   "facts": "In 1907, a newspaper owner invented the ball drop just for publicity. But it started as a newspaper stunt. Here's what really happened. In 1907, publisher Adolph Ochs needed publicity. Why a ball? Because he copied a telegraph building's time ball. But the real twist comes next. The original ball was made of wood, iron, and light bulbs! That promo created the tradition where every New Year's Eve, a giant illuminated ball drops in New York.",
   "stats": {
    "latest": {
-    "view": 7,
+    "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 0.76
+    "age_days": 1.69
+   },
+   "1d": {
+    "view": 13,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -2483,7 +2513,15 @@
   "style": "doc-v1",
   "mood": "mystery",
   "answer": "16th century",
-  "facts": "Why does Santa Claus wear a red coat with white fur? Yet early versions wore green or scarlet robes instead. Why does that matter? Because 16th-century English Father Christmas wore green. And Washington Irving pictured him as a Dutch sailor in green. And that's not even the strangest part. Bishop Saint Nicholas wore canonical robes. Eventually, 19th-century American folklore blended these traditions into the modern red suit."
+  "facts": "Why does Santa Claus wear a red coat with white fur? Yet early versions wore green or scarlet robes instead. Why does that matter? Because 16th-century English Father Christmas wore green. And Washington Irving pictured him as a Dutch sailor in green. And that's not even the strangest part. Bishop Saint Nicholas wore canonical robes. Eventually, 19th-century American folklore blended these traditions into the modern red suit.",
+  "stats": {
+   "latest": {
+    "view": 3,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.82
+   }
+  }
  },
  {
   "date": "2026-12-21T21:25",
@@ -2512,6 +2550,42 @@
   "style": "doc-v1",
   "mood": "tension",
   "answer": "17th century",
-  "facts": "Christmas was once completely banned by law in England. Yet the strict Puritans had laws forbidding the celebration. As Calvinists, they objected to the Christian feast during the English Interregnum. Why did that happen? Because unlike Catholics, they viewed the holiday as unbiblical. And that is why history changed how you celebrate today."
+  "facts": "Christmas was once completely banned by law in England. Yet the strict Puritans had laws forbidding the celebration. As Calvinists, they objected to the Christian feast during the English Interregnum. Why did that happen? Because unlike Catholics, they viewed the holiday as unbiblical. And that is why history changed how you celebrate today.",
+  "stats": {
+   "latest": {
+    "view": 9,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.69
+   }
+  }
+ },
+ {
+  "date": "2026-12-22T19:40",
+  "topic": "Why Do Icelanders Leave Babies Outside in Freezing Weather? 🇮🇸",
+  "title": "Iceland Babies Outside in the Cold? 🇮🇸",
+  "video_id": "rj6yFNJ_i8k",
+  "publish_at": "2026-12-23T00:00:00Z",
+  "slot": "2026-12-23T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stroller"
+  ],
+  "hook": "A mother was arrested for leaving her baby outside in a stroller.",
+  "hook_score": 28.6,
+  "voice": "bm_george",
+  "seconds": 23.2,
+  "demand": 523541,
+  "music": "Daybreak",
+  "theme": "traditions by country",
+  "category": "explained",
+  "length": "short",
+  "words": 59,
+  "seasonal": false,
+  "question": "Guess: in what year was the Danish mother arrested in New York? 👇",
+  "rubric": "christmas",
+  "style": "drawn-v1",
+  "mood": "wonder",
+  "answer": "1997",
+  "facts": "A mother was arrested for leaving her baby outside in a stroller. Yet this practice is completely normal in Denmark. Here's why. People believe naps in fresh air bring health benefits. And that's not even the strangest part. In 1997, a Danish mother was arrested in New York for doing this. Her child was temporarily put into foster care."
  }
 ]
