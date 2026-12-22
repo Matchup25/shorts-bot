@@ -1438,5 +1438,14 @@
   "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
   "headline": "Christmas Eve supermoon to light up UK night sky",
   "media_id": "18457533634120966"
+ },
+ {
+  "slot": "2026-12-22T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-22T17:48+00:00",
+  "title": "First trailer for The Legend of Zelda movie released",
+  "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+  "headline": "Live-action Legend of Zelda movie trailer released.",
+  "media_id": "18122411290966402"
  }
 ]
