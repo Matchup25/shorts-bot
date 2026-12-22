@@ -145,6 +145,9 @@ curiosity:
   # false = real archive photos and stock clips first, as before.
   # Dec 22 2026: false again: one dark AI still per scene held for 4-5 s, median 14 views against 96 with real clips.
   ai_pictures: false
+  # Drawn style (Dec 22 2026): marker drawings on white paper that move (bot/drawn.py), instead of clips and photos.
+  #   "off", "alternate" (every other curiosity, to compare the views fairly) or "always".
+  drawn: "always"
   playlist: "World Explained"
   seasonal: true      # before holidays (Christmas, solstice...) about one video a day explains the occasion
   # Weekly rubrics (Monday to Sunday). "plan" gives the order from the first Monday; afterwards the rubrics marked

@@ -2,6 +2,9 @@ import React from "react";
 import { CalculateMetadataFunction, Composition, Still } from "remotion";
 import demo from "./demo-props.json";
 import weeklyDemo from "./weekly/demo-weekly.json";
+import illustratedDemo from "./illustrated/demo.json";
+import { IllustratedShort } from "./illustrated/IllustratedShort";
+import type { IllustratedProps } from "./illustrated/types";
 import { NewsShort } from "./NewsShort";
 import type { ShortProps } from "./types";
 import type { ThumbProps, WeeklyProps } from "./weekly/types";
@@ -12,6 +15,10 @@ import { AvatarOption, ChannelAvatar, ChannelBanner } from "./brand/ChannelArt";
 const FPS = 30;
 
 const shortMeta: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.duration * FPS)),
+});
+
+const illustratedMeta: CalculateMetadataFunction<IllustratedProps> = ({ props }) => ({
   durationInFrames: Math.max(30, Math.ceil(props.duration * FPS)),
 });
 
@@ -36,6 +43,16 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={demo as ShortProps}
       calculateMetadata={shortMeta}
+    />
+    <Composition
+      id="IllustratedShort"
+      component={IllustratedShort}
+      durationInFrames={900}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={illustratedDemo as IllustratedProps}
+      calculateMetadata={illustratedMeta}
     />
     <Composition
       id="WeeklyShow"

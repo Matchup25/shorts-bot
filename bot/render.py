@@ -16,10 +16,10 @@ def reset_run_dir() -> str:
     return str(RUN_DIR)
 
 
-def render(props: dict, out_path: str) -> None:
+def render(props: dict, out_path: str, composition: str = "NewsShort") -> None:
     props_path = RUN_DIR / "props.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
-    cmd = ["npx", "remotion", "render", "src/index.ts", "NewsShort", os.path.abspath(out_path),
+    cmd = ["npx", "remotion", "render", "src/index.ts", composition, os.path.abspath(out_path),
            f"--props={props_path}", "--crf=19", f"--concurrency={os.cpu_count() or 2}", "--log=warn"]
     chrome = os.environ.get("CHROME_PATH") or shutil.which("google-chrome")
     if chrome:

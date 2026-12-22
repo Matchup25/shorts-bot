@@ -1,0 +1,769 @@
+{
+ "channel": "World in a Shot",
+ "kicker": "Orkney, Scotland",
+ "headline": "The shortest flight on Earth",
+ "audio": "run/mix.wav",
+ "duration": 30.35,
+ "scenes": [
+  {
+   "layers": [
+    {
+     "id": "sun",
+     "svg": "<circle cx=\"835\" cy=\"190\" r=\"82\" fill=\"orange\"/>",
+     "motion": "pulse",
+     "pivot": [
+      835,
+      190
+     ]
+    },
+    {
+     "id": "c1",
+     "svg": "<g transform=\"translate(40 120) scale(1.1)\"><path d=\"M20 90 C-30 88 -26 30 26 36 C34 -12 104 -14 118 28 C164 10 200 52 170 88 C150 96 60 94 20 90 Z\" fill=\"white\"/></g>",
+     "motion": "float"
+    },
+    {
+     "id": "isl",
+     "svg": "<path d=\"M-90 850 C60 740 160 700 270 730 C380 690 470 770 560 850 Z\" fill=\"green\"/><g transform=\"translate(200 650) scale(0.8)\"><rect x=\"0\" y=\"40\" width=\"96\" height=\"70\" fill=\"white\"/><path d=\"M-14 44 L48 -8 L110 44 Z\" fill=\"red\"/><rect x=\"38\" y=\"66\" width=\"24\" height=\"44\" fill=\"brown\"/></g>"
+    },
+    {
+     "id": "isl2",
+     "svg": "<path d=\"M700 850 C770 790 860 770 930 800 C990 790 1030 820 1090 850 Z\" fill=\"green\"/>"
+    },
+    {
+     "id": "sea850",
+     "svg": "<path d=\"M-60 850 C40 824 120 874 230 850 S420 826 540 850 S740 876 850 850 S1000 828 1090 850 L1090 1020 L-90 1020 Z\" fill=\"blue\"/>",
+     "motion": "none"
+    },
+    {
+     "id": "plane",
+     "svg": "",
+     "motion": "slam",
+     "at": 0.045,
+     "pivot": [
+      500,
+      480
+     ],
+     "parts": [
+      {
+       "id": "body",
+       "svg": "<path d=\"M215 472 L172 322 C196 308 244 312 258 328 L338 432 Z\" fill=\"red\"/>\n<path d=\"M205 470 C228 430 330 416 470 416 L640 416 C722 416 792 452 802 500 C806 542 742 562 650 564 L430 564 C350 562 256 532 205 470 Z\" fill=\"yellow\"/>\n<path d=\"M170 452 L300 446 L306 470 L186 480 Z\" fill=\"red\"/>\n<path d=\"M694 436 C738 440 772 466 782 494 L700 496 Z\" fill=\"sky\"/>\n<rect x=\"388\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"456\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"524\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"592\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/>\n<path d=\"M260 512 C400 536 640 540 796 520\" fill=\"none\"/>\n<path d=\"M380 412 C404 372 640 368 676 402 L672 420 L386 424 Z\" fill=\"red\"/>\n<path d=\"M556 392 L690 396 C722 402 722 442 690 446 L566 442 C546 436 542 398 556 392 Z\" fill=\"grey\"/>\n<path d=\"M470 564 L458 610 M640 564 L652 610\" fill=\"none\"/>",
+       "motion": "float",
+       "parts": [
+        {
+         "id": "w1",
+         "svg": "<circle cx=\"455\" cy=\"628\" r=\"27\" fill=\"dark\"/><circle cx=\"455\" cy=\"628\" r=\"11\" fill=\"white\"/><path d=\"M455 601 L455 617\"/>",
+         "motion": "none",
+         "pivot": [
+          455,
+          628
+         ],
+         "turns": 2
+        },
+        {
+         "id": "w2",
+         "svg": "<circle cx=\"655\" cy=\"628\" r=\"27\" fill=\"dark\"/><circle cx=\"655\" cy=\"628\" r=\"11\" fill=\"white\"/><path d=\"M655 601 L655 617\"/>",
+         "motion": "none",
+         "pivot": [
+          655,
+          628
+         ],
+         "turns": 2
+        },
+        {
+         "id": "prop",
+         "svg": "<ellipse cx=\"722\" cy=\"356\" rx=\"13\" ry=\"62\" fill=\"dark\"/><ellipse cx=\"722\" cy=\"482\" rx=\"13\" ry=\"62\" fill=\"dark\"/><circle cx=\"722\" cy=\"419\" r=\"16\" fill=\"red\"/>",
+         "motion": "spin",
+         "pivot": [
+          722,
+          419
+         ],
+         "turns": 3.3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "start": 0.08,
+   "end": 3.33
+  },
+  {
+   "map": {
+    "country": "United Kingdom",
+    "color": "yellow",
+    "pins": [
+     {
+      "label": "Westray",
+      "lat": 59.3,
+      "lon": -2.95,
+      "side": "left"
+     }
+    ]
+   },
+   "start": 3.47,
+   "end": 7.89
+  },
+  {
+   "number": {
+    "value": 2.7,
+    "unit": "km"
+   },
+   "layers": [
+    {
+     "id": "a",
+     "svg": "<path d=\"M-90 830 C20 690 130 650 220 690 C310 720 340 790 350 830 Z\" fill=\"green\"/><g transform=\"translate(90 585) scale(0.9)\"><rect x=\"0\" y=\"40\" width=\"96\" height=\"70\" fill=\"white\"/><path d=\"M-14 44 L48 -8 L110 44 Z\" fill=\"red\"/><rect x=\"38\" y=\"66\" width=\"24\" height=\"44\" fill=\"brown\"/></g><g transform=\"translate(215 625) scale(0.75)\"><path d=\"M20 60 L20 88 M66 60 L66 88\"/><path d=\"M6 44 C-10 20 14 2 32 12 C44 -6 72 0 74 16 C96 18 92 54 72 58 C50 70 20 66 6 44 Z\" fill=\"white\"/><ellipse cx=\"92\" cy=\"30\" rx=\"17\" ry=\"14\" fill=\"dark\"/></g>",
+     "motion": "enter-bottom"
+    },
+    {
+     "id": "b",
+     "svg": "<path d=\"M650 830 C680 720 790 670 880 690 C980 680 1040 760 1090 830 Z\" fill=\"green\"/><g transform=\"translate(820 590) scale(0.85)\"><rect x=\"0\" y=\"40\" width=\"96\" height=\"70\" fill=\"white\"/><path d=\"M-14 44 L48 -8 L110 44 Z\" fill=\"purple\"/><rect x=\"38\" y=\"66\" width=\"24\" height=\"44\" fill=\"brown\"/></g>",
+     "motion": "enter-bottom",
+     "at": 0.08
+    },
+    {
+     "id": "sea830",
+     "svg": "<path d=\"M-60 830 C40 804 120 854 230 830 S420 806 540 830 S740 856 850 830 S1000 808 1090 830 L1090 1000 L-90 1000 Z\" fill=\"blue\"/>",
+     "motion": "none"
+    },
+    {
+     "id": "arc",
+     "svg": "<path d=\"M200 560 C330 330 680 330 815 560\" stroke=\"#F2543D\" stroke-width=\"13\"/>",
+     "motion": "draw",
+     "at": 0.25
+    },
+    {
+     "id": "fly",
+     "svg": "",
+     "motion": "cross-right",
+     "at": 0.2,
+     "parts": [
+      {
+       "id": "mini",
+       "svg": "<g transform=\"translate(300 190) scale(.42)\"><path d=\"M215 472 L172 322 C196 308 244 312 258 328 L338 432 Z\" fill=\"red\"/>\n<path d=\"M205 470 C228 430 330 416 470 416 L640 416 C722 416 792 452 802 500 C806 542 742 562 650 564 L430 564 C350 562 256 532 205 470 Z\" fill=\"yellow\"/>\n<path d=\"M170 452 L300 446 L306 470 L186 480 Z\" fill=\"red\"/>\n<path d=\"M694 436 C738 440 772 466 782 494 L700 496 Z\" fill=\"sky\"/>\n<rect x=\"388\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"456\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"524\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"592\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/>\n<path d=\"M260 512 C400 536 640 540 796 520\" fill=\"none\"/>\n<path d=\"M380 412 C404 372 640 368 676 402 L672 420 L386 424 Z\" fill=\"red\"/>\n<path d=\"M556 392 L690 396 C722 402 722 442 690 446 L566 442 C546 436 542 398 556 392 Z\" fill=\"grey\"/>\n<path d=\"M470 564 L458 610 M640 564 L652 610\" fill=\"none\"/></g>",
+       "motion": "none"
+      }
+     ]
+    }
+   ],
+   "start": 8.03,
+   "end": 11.14
+  },
+  {
+   "title": "Shorter than a runway",
+   "layers": [
+    {
+     "id": "grass",
+     "svg": "<rect x=\"-90\" y=\"420\" width=\"1180\" height=\"580\" fill=\"green\"/>"
+    },
+    {
+     "id": "run",
+     "svg": "<path d=\"M385 420 L615 420 L960 1000 L40 1000 Z\" fill=\"dark\"/><path d=\"M500 450 L500 500 M500 550 L500 625 M500 690 L500 790 M500 870 L500 990\" stroke=\"white\" stroke-width=\"20\"/>",
+     "motion": "draw"
+    },
+    {
+     "id": "tower",
+     "svg": "<path d=\"M812 420 L826 210 L884 210 L898 420 Z\" fill=\"grey\"/><path d=\"M790 210 L804 130 L906 130 L920 210 Z\" fill=\"sky\"/><path d=\"M796 130 L914 130 L890 96 L820 96 Z\" fill=\"red\"/><path d=\"M855 96 L855 40\"/>",
+     "motion": "enter-bottom",
+     "at": 0.1
+    },
+    {
+     "id": "jet",
+     "svg": "<ellipse cx=\"500\" cy=\"470\" rx=\"74\" ry=\"78\" fill=\"white\"/><path d=\"M430 470 L190 510 L190 536 L440 512 Z M570 470 L810 510 L810 536 L560 512 Z\" fill=\"blue\"/><path d=\"M486 394 L494 286 L506 286 L514 394 Z\" fill=\"blue\"/><circle cx=\"330\" cy=\"534\" r=\"32\" fill=\"grey\"/><circle cx=\"670\" cy=\"534\" r=\"32\" fill=\"grey\"/><path d=\"M456 446 C480 426 520 426 544 446 L536 470 L464 470 Z\" fill=\"sky\"/>",
+     "motion": "enter-top",
+     "at": 0.18
+    }
+   ],
+   "start": 11.28,
+   "end": 14.0
+  },
+  {
+   "title": "The record",
+   "layers": [
+    {
+     "id": "btn",
+     "svg": "<rect x=\"462\" y=\"60\" width=\"76\" height=\"70\" rx=\"10\" fill=\"grey\"/><path d=\"M744 200 L800 144 L838 182 L782 238 Z\" fill=\"grey\"/>",
+     "motion": "pop",
+     "pivot": [
+      500,
+      500
+     ]
+    },
+    {
+     "id": "face",
+     "svg": "<circle cx=\"500\" cy=\"500\" r=\"372\" fill=\"red\"/><circle cx=\"500\" cy=\"500\" r=\"300\" fill=\"white\"/><path d=\"M500 222 L500 268 M500 732 L500 778 M222 500 L268 500 M732 500 L778 500 M303 303 L332 332 M697 303 L668 332 M303 697 L332 668 M697 697 L668 668\" stroke-width=\"14\"/>",
+     "motion": "pop",
+     "pivot": [
+      500,
+      500
+     ]
+    },
+    {
+     "id": "hand",
+     "svg": "<path d=\"M488 560 L496 270 L504 270 L512 560 Z\" fill=\"orange\"/><circle cx=\"500\" cy=\"500\" r=\"28\" fill=\"dark\"/>",
+     "motion": "spin",
+     "pivot": [
+      500,
+      500
+     ],
+     "turns": 0.18
+    },
+    {
+     "id": "wind",
+     "svg": "<path d=\"M-30 330 C60 290 120 360 200 320 M-40 470 C40 430 90 500 150 465 M-30 620 C60 580 110 650 190 612\" stroke=\"#3BA7F5\" stroke-width=\"13\"/>",
+     "motion": "draw",
+     "at": 0.45
+    }
+   ],
+   "start": 14.14,
+   "end": 19.94
+  },
+  {
+   "title": "8 seats, since 1967",
+   "layers": [
+    {
+     "id": "cab",
+     "svg": "<path d=\"M-90 330 C200 270 800 270 1090 330 L1090 790 C800 830 200 830 -60 790 Z\" fill=\"yellow\"/><path d=\"M40 400 L960 400 L960 600 L40 600 Z\" fill=\"sky\"/>",
+     "motion": "enter-left"
+    },
+    {
+     "id": "p0",
+     "svg": "<path d=\"M76 562 C78 514 146 514 148 562 Z\" fill=\"blue\"/><circle cx=\"112\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M79 478 C80 434 144 434 145 478 C124 460 100 460 79 478 Z\" fill=\"brown\"/><path d=\"M102 486 L102 490 M124 486 L124 490 M104 500 C110 506 118 506 124 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      112,
+      560
+     ],
+     "at": 0.08
+    },
+    {
+     "id": "p1",
+     "svg": "<path d=\"M187 562 C189 514 257 514 259 562 Z\" fill=\"pink\"/><circle cx=\"223\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M190 478 C191 434 255 434 256 478 C235 460 211 460 190 478 Z\" fill=\"dark\"/><path d=\"M213 486 L213 490 M235 486 L235 490 M215 500 C221 506 229 506 235 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      223,
+      560
+     ],
+     "at": 0.14
+    },
+    {
+     "id": "p2",
+     "svg": "<path d=\"M298 562 C300 514 368 514 370 562 Z\" fill=\"green\"/><circle cx=\"334\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M301 478 C302 434 366 434 367 478 C346 460 322 460 301 478 Z\" fill=\"orange\"/><path d=\"M324 486 L324 490 M346 486 L346 490 M326 500 C332 506 340 506 346 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      334,
+      560
+     ],
+     "at": 0.2
+    },
+    {
+     "id": "p3",
+     "svg": "<path d=\"M409 562 C411 514 479 514 481 562 Z\" fill=\"orange\"/><circle cx=\"445\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M412 478 C413 434 477 434 478 478 C457 460 433 460 412 478 Z\" fill=\"grey\"/><path d=\"M435 486 L435 490 M457 486 L457 490 M437 500 C443 506 451 506 457 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      445,
+      560
+     ],
+     "at": 0.26
+    },
+    {
+     "id": "p4",
+     "svg": "<path d=\"M520 562 C522 514 590 514 592 562 Z\" fill=\"purple\"/><circle cx=\"556\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M523 478 C524 434 588 434 589 478 C568 460 544 460 523 478 Z\" fill=\"brown\"/><path d=\"M546 486 L546 490 M568 486 L568 490 M548 500 C554 506 562 506 568 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      556,
+      560
+     ],
+     "at": 0.32
+    },
+    {
+     "id": "p5",
+     "svg": "<path d=\"M631 562 C633 514 701 514 703 562 Z\" fill=\"teal\"/><circle cx=\"667\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M634 478 C635 434 699 434 700 478 C679 460 655 460 634 478 Z\" fill=\"dark\"/><path d=\"M657 486 L657 490 M679 486 L679 490 M659 500 C665 506 673 506 679 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      667,
+      560
+     ],
+     "at": 0.38
+    },
+    {
+     "id": "p6",
+     "svg": "<path d=\"M742 562 C744 514 812 514 814 562 Z\" fill=\"red\"/><circle cx=\"778\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M745 478 C746 434 810 434 811 478 C790 460 766 460 745 478 Z\" fill=\"sand\"/><path d=\"M768 486 L768 490 M790 486 L790 490 M770 500 C776 506 784 506 790 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      778,
+      560
+     ],
+     "at": 0.44
+    },
+    {
+     "id": "p7",
+     "svg": "<path d=\"M853 562 C855 514 923 514 925 562 Z\" fill=\"navy\"/><circle cx=\"889\" cy=\"484\" r=\"32\" fill=\"skin\"/><path d=\"M856 478 C857 434 921 434 922 478 C901 460 877 460 856 478 Z\" fill=\"brown\"/><path d=\"M879 486 L879 490 M901 486 L901 490 M881 500 C887 506 895 506 901 500\" stroke-width=\"5\"/>",
+     "motion": "pop",
+     "pivot": [
+      889,
+      560
+     ],
+     "at": 0.5
+    },
+    {
+     "id": "front",
+     "svg": "<path d=\"M-90 566 L1090 566 L1090 790 C800 830 200 830 -60 790 Z\" fill=\"yellow\"/><path d=\"M-90 690 C300 720 700 720 1090 690 L1090 726 C700 756 300 756 -60 726 Z\" fill=\"red\"/>",
+     "motion": "enter-left"
+    }
+   ],
+   "start": 20.08,
+   "end": 26.95
+  },
+  {
+   "layers": [
+    {
+     "id": "c2",
+     "svg": "<g transform=\"translate(640 90) scale(1.2)\"><path d=\"M20 90 C-30 88 -26 30 26 36 C34 -12 104 -14 118 28 C164 10 200 52 170 88 C150 96 60 94 20 90 Z\" fill=\"white\"/></g>",
+     "motion": "float"
+    },
+    {
+     "id": "hill",
+     "svg": "<path d=\"M-90 760 C120 640 300 620 460 690 C640 600 860 640 1090 760 Z\" fill=\"green\"/><g transform=\"translate(800 590) scale(1)\"><rect x=\"0\" y=\"40\" width=\"96\" height=\"70\" fill=\"white\"/><path d=\"M-14 44 L48 -8 L110 44 Z\" fill=\"purple\"/><rect x=\"38\" y=\"66\" width=\"24\" height=\"44\" fill=\"brown\"/></g>"
+    },
+    {
+     "id": "sock",
+     "svg": "<path d=\"M150 760 L150 470\"/><path d=\"M150 476 L290 496 L290 540 L150 560 Z\" fill=\"orange\"/><path d=\"M196 484 L196 552 M244 490 L244 546\"/>",
+     "motion": "sway",
+     "pivot": [
+      150,
+      760
+     ]
+    },
+    {
+     "id": "strip",
+     "svg": "<rect x=\"-90\" y=\"760\" width=\"1180\" height=\"150\" fill=\"grey\"/><path d=\"M0 838 L120 838 M220 838 L340 838 M440 838 L560 838 M660 838 L780 838 M880 838 L1000 838\" stroke=\"white\" stroke-width=\"12\"/>"
+    },
+    {
+     "id": "dy",
+     "svg": "",
+     "motion": "none",
+     "parts": [
+      {
+       "id": "mv",
+       "svg": "",
+       "motion": "none",
+       "parts": [
+        {
+         "id": "plane",
+         "svg": "",
+         "motion": "enter-left",
+         "parts": [
+          {
+           "id": "body",
+           "svg": "<path d=\"M215 472 L172 322 C196 308 244 312 258 328 L338 432 Z\" fill=\"red\"/>\n<path d=\"M205 470 C228 430 330 416 470 416 L640 416 C722 416 792 452 802 500 C806 542 742 562 650 564 L430 564 C350 562 256 532 205 470 Z\" fill=\"yellow\"/>\n<path d=\"M170 452 L300 446 L306 470 L186 480 Z\" fill=\"red\"/>\n<path d=\"M694 436 C738 440 772 466 782 494 L700 496 Z\" fill=\"sky\"/>\n<rect x=\"388\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"456\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"524\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/><rect x=\"592\" y=\"462\" width=\"44\" height=\"46\" rx=\"12\" fill=\"sky\"/>\n<path d=\"M260 512 C400 536 640 540 796 520\" fill=\"none\"/>\n<path d=\"M380 412 C404 372 640 368 676 402 L672 420 L386 424 Z\" fill=\"red\"/>\n<path d=\"M556 392 L690 396 C722 402 722 442 690 446 L566 442 C546 436 542 398 556 392 Z\" fill=\"grey\"/>\n<path d=\"M470 564 L458 610 M640 564 L652 610\" fill=\"none\"/>",
+           "motion": "none",
+           "parts": [
+            {
+             "id": "w1",
+             "svg": "<circle cx=\"455\" cy=\"628\" r=\"27\" fill=\"dark\"/><circle cx=\"455\" cy=\"628\" r=\"11\" fill=\"white\"/><path d=\"M455 601 L455 617\"/>",
+             "motion": "spin",
+             "pivot": [
+              455,
+              628
+             ],
+             "turns": 2
+            },
+            {
+             "id": "w2",
+             "svg": "<circle cx=\"655\" cy=\"628\" r=\"27\" fill=\"dark\"/><circle cx=\"655\" cy=\"628\" r=\"11\" fill=\"white\"/><path d=\"M655 601 L655 617\"/>",
+             "motion": "spin",
+             "pivot": [
+              655,
+              628
+             ],
+             "turns": 2
+            },
+            {
+             "id": "prop",
+             "svg": "<ellipse cx=\"722\" cy=\"356\" rx=\"13\" ry=\"62\" fill=\"dark\"/><ellipse cx=\"722\" cy=\"482\" rx=\"13\" ry=\"62\" fill=\"dark\"/><circle cx=\"722\" cy=\"419\" r=\"16\" fill=\"red\"/>",
+             "motion": "spin",
+             "pivot": [
+              722,
+              419
+             ],
+             "turns": 3.3
+            }
+           ]
+          }
+         ],
+         "place": [
+          60,
+          165,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh",
+     "svg": "<g transform=\"translate(560 900) scale(1)\"><path d=\"M20 60 L20 88 M66 60 L66 88\"/><path d=\"M6 44 C-10 20 14 2 32 12 C44 -6 72 0 74 16 C96 18 92 54 72 58 C50 70 20 66 6 44 Z\" fill=\"white\"/><ellipse cx=\"92\" cy=\"30\" rx=\"17\" ry=\"14\" fill=\"dark\"/></g><g transform=\"translate(720 925) scale(0.8)\"><path d=\"M20 60 L20 88 M66 60 L66 88\"/><path d=\"M6 44 C-10 20 14 2 32 12 C44 -6 72 0 74 16 C96 18 92 54 72 58 C50 70 20 66 6 44 Z\" fill=\"white\"/><ellipse cx=\"92\" cy=\"30\" rx=\"17\" ry=\"14\" fill=\"dark\"/></g>",
+     "motion": "pop",
+     "pivot": [
+      660,
+      990
+     ],
+     "at": 0.35
+    }
+   ],
+   "start": 27.09,
+   "end": 29.85
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.11,
+   "end": 0.48
+  },
+  {
+   "text": "flight",
+   "start": 0.48,
+   "end": 0.992
+  },
+  {
+   "text": "is",
+   "start": 0.992,
+   "end": 1.22
+  },
+  {
+   "text": "over",
+   "start": 1.22,
+   "end": 1.59
+  },
+  {
+   "text": "in",
+   "start": 1.59,
+   "end": 1.817
+  },
+  {
+   "text": "just",
+   "start": 1.817,
+   "end": 2.187
+  },
+  {
+   "text": "53",
+   "start": 2.187,
+   "end": 2.415
+  },
+  {
+   "text": "seconds.",
+   "start": 2.415,
+   "end": 3.283
+  },
+  {
+   "text": "It",
+   "start": 3.502,
+   "end": 3.705
+  },
+  {
+   "text": "links",
+   "start": 3.705,
+   "end": 4.098
+  },
+  {
+   "text": "two",
+   "start": 4.098,
+   "end": 4.365
+  },
+  {
+   "text": "tiny",
+   "start": 4.365,
+   "end": 4.694
+  },
+  {
+   "text": "Scottish",
+   "start": 4.694,
+   "end": 5.277
+  },
+  {
+   "text": "islands:",
+   "start": 5.277,
+   "end": 5.956
+  },
+  {
+   "text": "Westray",
+   "start": 5.956,
+   "end": 6.475
+  },
+  {
+   "text": "and",
+   "start": 6.475,
+   "end": 6.742
+  },
+  {
+   "text": "Papa",
+   "start": 6.742,
+   "end": 7.071
+  },
+  {
+   "text": "Westray.",
+   "start": 7.071,
+   "end": 7.844
+  },
+  {
+   "text": "They",
+   "start": 8.064,
+   "end": 8.466
+  },
+  {
+   "text": "sit",
+   "start": 8.466,
+   "end": 8.79
+  },
+  {
+   "text": "only",
+   "start": 8.79,
+   "end": 9.191
+  },
+  {
+   "text": "2.7",
+   "start": 9.191,
+   "end": 9.438
+  },
+  {
+   "text": "kilometres",
+   "start": 9.438,
+   "end": 10.303
+  },
+  {
+   "text": "apart.",
+   "start": 10.303,
+   "end": 11.09
+  },
+  {
+   "text": "That's",
+   "start": 11.31,
+   "end": 11.648
+  },
+  {
+   "text": "shorter",
+   "start": 11.648,
+   "end": 12.094
+  },
+  {
+   "text": "than",
+   "start": 12.094,
+   "end": 12.377
+  },
+  {
+   "text": "the",
+   "start": 12.377,
+   "end": 12.606
+  },
+  {
+   "text": "runways",
+   "start": 12.606,
+   "end": 13.053
+  },
+  {
+   "text": "at",
+   "start": 13.053,
+   "end": 13.227
+  },
+  {
+   "text": "Heathrow.",
+   "start": 13.227,
+   "end": 13.946
+  },
+  {
+   "text": "The",
+   "start": 14.166,
+   "end": 14.418
+  },
+  {
+   "text": "timetable",
+   "start": 14.418,
+   "end": 15.03
+  },
+  {
+   "text": "says",
+   "start": 15.03,
+   "end": 15.341
+  },
+  {
+   "text": "about",
+   "start": 15.341,
+   "end": 15.713
+  },
+  {
+   "text": "two",
+   "start": 15.713,
+   "end": 15.965
+  },
+  {
+   "text": "minutes.",
+   "start": 15.965,
+   "end": 16.697
+  },
+  {
+   "text": "But",
+   "start": 16.697,
+   "end": 16.949
+  },
+  {
+   "text": "with",
+   "start": 16.949,
+   "end": 17.261
+  },
+  {
+   "text": "a",
+   "start": 17.261,
+   "end": 17.453
+  },
+  {
+   "text": "strong",
+   "start": 17.453,
+   "end": 17.884
+  },
+  {
+   "text": "tailwind,",
+   "start": 17.884,
+   "end": 18.586
+  },
+  {
+   "text": "the",
+   "start": 18.586,
+   "end": 18.838
+  },
+  {
+   "text": "record",
+   "start": 18.838,
+   "end": 19.27
+  },
+  {
+   "text": "is",
+   "start": 19.27,
+   "end": 19.462
+  },
+  {
+   "text": "53.",
+   "start": 19.462,
+   "end": 19.894
+  },
+  {
+   "text": "Scotland's",
+   "start": 20.114,
+   "end": 20.937
+  },
+  {
+   "text": "Loganair",
+   "start": 20.937,
+   "end": 21.68
+  },
+  {
+   "text": "has",
+   "start": 21.68,
+   "end": 22.019
+  },
+  {
+   "text": "flown",
+   "start": 22.019,
+   "end": 22.52
+  },
+  {
+   "text": "it",
+   "start": 22.52,
+   "end": 22.778
+  },
+  {
+   "text": "since",
+   "start": 22.778,
+   "end": 23.279
+  },
+  {
+   "text": "1967,",
+   "start": 23.279,
+   "end": 23.9
+  },
+  {
+   "text": "in",
+   "start": 23.9,
+   "end": 24.159
+  },
+  {
+   "text": "planes",
+   "start": 24.159,
+   "end": 24.74
+  },
+  {
+   "text": "with",
+   "start": 24.74,
+   "end": 25.16
+  },
+  {
+   "text": "just",
+   "start": 25.16,
+   "end": 25.58
+  },
+  {
+   "text": "eight",
+   "start": 25.58,
+   "end": 26.08
+  },
+  {
+   "text": "seats.",
+   "start": 26.08,
+   "end": 26.904
+  },
+  {
+   "text": "Watch",
+   "start": 27.124,
+   "end": 27.442
+  },
+  {
+   "text": "this",
+   "start": 27.442,
+   "end": 27.709
+  },
+  {
+   "text": "video",
+   "start": 27.709,
+   "end": 28.027
+  },
+  {
+   "text": "twice,",
+   "start": 28.027,
+   "end": 28.473
+  },
+  {
+   "text": "and",
+   "start": 28.473,
+   "end": 28.688
+  },
+  {
+   "text": "you'd",
+   "start": 28.688,
+   "end": 28.955
+  },
+  {
+   "text": "have",
+   "start": 28.955,
+   "end": 29.222
+  },
+  {
+   "text": "landed.",
+   "start": 29.222,
+   "end": 29.797
+  }
+ ],
+ "emphasis": [
+  "seconds",
+  "westray",
+  "papa",
+  "kilometres",
+  "shorter",
+  "record",
+  "tailwind",
+  "eight",
+  "seats",
+  "twice",
+  "landed"
+ ]
+}

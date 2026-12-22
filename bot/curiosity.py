@@ -255,7 +255,16 @@ def main() -> None:
         dyn = video_style == "dynamic"
         doc = video_style in ("documentary", "dynamic")
         mood = (script.get("mood") or "mystery") if doc else ""
-        if doc:
+        scenes = None   # drawn style: marker drawings instead of clips; None = the usual style
+        made = len([h for h in history if h.get("video_id")])
+        if cur.get("drawn") == "always" or (cur.get("drawn") == "alternate" and made % 2 == 0):
+            from . import drawn
+            scenes = drawn.storyboard(brain, script)
+            if not scenes:
+                log("  drawn style not possible for this one, using clips and photos")
+        if scenes:
+            media_list = []
+        elif doc:
             # Dec 14 2026 (channel owner's choice): one cinematic AI picture per scene, in the same moody look;
             # when it cannot be made, real archive pictures checked by an AI against the narration.
             # (Dec 2: videos with AI pictures got fewer views; compare "style" doc-v1 against reel-v1.)
@@ -275,10 +284,13 @@ def main() -> None:
             log(f"  voice: {voice_name}")
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
         duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn)
-        props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
-                                     doc=doc and not dyn, bright=dyn)
+        if scenes:
+            props = drawn.build_props(cfg, script, scenes, timings, words, "run/mix.wav", duration)
+        else:
+            props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
+                                         doc=doc and not dyn, bright=dyn)
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
-        render.render(props, out)
+        render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
 
         # free-archive pictures need author, licence and link (CC BY / CC BY-SA)
         shown = [x for m in media_list if m for x in [m, m.get("alt")] if x]
@@ -300,7 +312,8 @@ def main() -> None:
             f"{script['description']}\n\n"
             + (f"💬 {script['question']}\n\n" if script.get("question") else "")
             + "Sources (Wikipedia, CC BY-SA):\n" + "\n".join(f"• {s['title']}: {s['link']}" for s in sources)
-            + "\n\nNarration voice is AI-generated. Maps: Natural Earth."
+            + "\n\nNarration voice is AI-generated. "
+            + (drawn.CREDIT if scenes else "Maps: Natural Earth.")
             + (" Visuals: " + "; ".join(visuals) + "." if visuals else "")
             + ("\nPhotos and clips (free licences):\n" + "\n".join(credits) if credits else "")
             + (f"\n{assemble.music_credit()}" if assemble.music_credit() else "") + "\n\n" + " ".join(tags)
@@ -336,7 +349,7 @@ def main() -> None:
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
-                        "rubric": (rubric or {}).get("key"), "style": "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
+                        "rubric": (rubric or {}).get("key"), "style": "drawn-v1" if scenes else "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))

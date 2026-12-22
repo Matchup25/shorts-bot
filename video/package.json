@@ -9,10 +9,12 @@
   },
   "private": true,
   "dependencies": {
+    "@iconify-json/fluent-emoji-flat": "1.2.6",
     "@remotion/cli": "4.0.545",
     "@remotion/effects": "4.0.545",
     "@remotion/fonts": "4.0.545",
     "@remotion/media": "4.0.545",
+    "@remotion/paths": "4.0.545",
     "d3-geo": "^3.1.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
