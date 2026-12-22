@@ -14,7 +14,7 @@ from .util import ROOT, log
 LIBRARY = ROOT / "video" / "node_modules" / "@iconify-json" / "fluent-emoji-flat" / "icons.json"
 SKIP = re.compile(r"(-(dark|light|medium|medium-dark|medium-light)$)|button|-sign$|arrow|flag|keycap|zodiac|"
                   r"^(aries|taurus|gemini|cancer|leo|virgo|libra|scorpius|sagittarius|capricorn|aquarius|pisces)$|"
-                  r"cigarette|middle-finger|pistol|syringe|kiss|heart-on|couple|bikini|underwear")
+                  r"index-pointing|^prohibited$|^no-|cigarette|middle-finger|pistol|syringe|kiss|heart-on|couple|bikini|underwear")
 # Drawings of a head alone look odd standing on the ground: full or half figures instead.
 HEADS = re.compile(r"^(person|man|woman|boy|girl|baby|older-person)(-(bald|beard|blonde-hair|curly-hair|red-hair|white-hair))?$|"
                    r"-face$|^face-|^(man|woman|person)-(wearing-turban|with-veil|with-skullcap|with-crown)$")
@@ -172,10 +172,11 @@ def draw_custom(brain, what: str) -> dict | None:
     AI that is not told what it should be, recognises it."""
     prompt = f"""Draw this as a simple, instantly recognisable cartoon in SVG shapes: {what}.
 - Box: 400 wide, 400 high; the drawing fills it (margin 15). Seen from its most typical side, facing right.
-- 8 to 30 shapes from back to front, only <path>, <rect>, <circle>, <ellipse>, <polygon>, <line>, <g transform>. No text.
+- ONLY the subject, cut out like a sticker: no background, no sky, sun, clouds, ground, frame or scenery.
+- 8 to 24 shapes from back to front, only <path>, <rect>, <circle>, <ellipse>, <polygon>, <line>, <g transform>. No text.
 - Get the silhouette and the proportions right first, then the 3-5 details that make it unmistakable.
 - fill is one of these names only: red orange yellow green teal blue navy purple pink brown sand skin grey dark sky white
-  none. Do not write stroke colours or widths: black outlines are added automatically. Large plain areas, no tiny shapes.
+  none. Do not write stroke colours or widths: black outlines are added automatically. Large plain areas; no tiny or repeated small shapes (they turn into black blots).
 Return JSON: {{"svg": "<path .../>..."}}"""
     try:
         import cairosvg
@@ -233,6 +234,9 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool, custom: dict | No
     both = bool(lanes["ground"]) and bool(lanes["air"])
     if back == "none" and not both:          # white paper: one row in the middle
         lanes = {"ground": lanes["ground"] + lanes["air"], "air": []}
+    arrivals = [x["at"] for items in lanes.values() for x in items]
+    for x in (x for items in lanes.values() for x in items):   # something is on screen from the first instant
+        x["at"] = max(0.0, x["at"] - min(arrivals))
     seen_first = False
     top = 230 if has_top else 60
     for lane, items in lanes.items():
