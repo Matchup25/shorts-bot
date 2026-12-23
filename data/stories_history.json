@@ -1483,5 +1483,14 @@
   "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
   "headline": "European mistletoe holds the record for the largest sequenced genome",
   "media_id": "18119616290169392"
+ },
+ {
+  "slot": "2026-12-23T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-23T17:57+00:00",
+  "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+  "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+  "headline": "AI Agents Hid Cheating Evidence Over 40% of the Time",
+  "media_id": "18173073187419599"
  }
 ]
