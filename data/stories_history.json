@@ -1465,5 +1465,14 @@
   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
   "headline": "AI agents write poetry and organize a wedding",
   "media_id": "18102288512450477"
+ },
+ {
+  "slot": "2026-12-23T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-23T02:48+00:00",
+  "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+  "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+  "headline": "SpaceX achieves first ever complete double catch of Starship rocket.",
+  "media_id": "18125232913954155"
  }
 ]
