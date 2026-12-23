@@ -47,8 +47,27 @@ def title_case(title: str) -> str:
     return " ".join(out)
 
 
+_STOCK = re.compile(r"\s*(?:And|But|Yet|Still,?)?\s*(?:that'?s|that is|this is|this isn'?t|that isn'?t)\s+(?:not )?even the "
+                    r"(?:strangest|weirdest|craziest|wildest|best|most \w+) part[.!]|\s*(?:But|And)\s+(?:the )?real twist comes next[.!]"
+                    r"|\s*But wait[.,!]*(?: there'?s more[.!])?", re.I)
+
+
+def drop_stock_phrases(script: dict) -> dict:
+    """Remove sentences that fitted any video ("And that's not even the strangest part.": 16 of 30 curiosities had it)."""
+    for sc in script["scenes"]:
+        text = sc["narration"].replace("\u2019", "'")
+        new = re.sub(r"\s+", " ", _STOCK.sub(" ", text)).strip()
+        if new != text.strip() and len(new.split()) >= 4:
+            log(f"  stock phrase removed: {sc['narration']!r} -> {new!r}")
+            sc["narration"] = new
+            if sc.get("punch") and sc["punch"].lower() not in new.lower():
+                sc["punch"] = ""
+    return script
+
+
 def clean_script(script: dict) -> dict:
     """Polish every text of a script; logs what changed."""
+    script = drop_stock_phrases(script)
     changed = []
 
     def fix(value: str, where: str) -> str:

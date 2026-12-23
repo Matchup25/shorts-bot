@@ -25,8 +25,12 @@ STORY_STYLE = """STYLE (the rhythm of the best viral faceless reels; follow it i
   supported by the facts; if the facts give no real contrast, use a neutral open loop instead, e.g. "But that's
   only half the story." Copy the twist sentence word for word into scene 2's "punch".
 - In the middle, once: a question the viewer is thinking, answered at once ("Why does that matter? Because ...").
-  Once: a line that re-opens the loop just before the best fact ("But the real twist comes next.", "And that's
-  not even the strangest part."). Speak to the viewer as "you" where it fits ("Imagine...", "You'd think...").
+  Once: a short line, made ONLY for this story, that makes the viewer want the best fact (it names the next surprise
+  without giving it away, e.g. "Then someone measured the ground."). Speak to the viewer as "you" where it fits.
+- NEVER use stock phrases that would fit any video: "that's not even the strangest part", "the real twist comes next",
+  "but wait", "you won't believe", "it gets weirder". Half of our past videos had the same one and sounded machine-made.
+- DELIVER THE TITLE: the narration must answer exactly what the title asks or promises, with the reason said plainly.
+  Never say the same fact twice in other words.
 - "punch" (2 or 3 scenes, never scene 1, "" for the others): an exact phrase of 2-7 words copied from that
   scene's narration, its hardest-hitting words (the twist, a number, a verdict). It flashes one word at a time
   on a plain black or white screen, so it must hit hard on its own.
@@ -385,7 +389,7 @@ the correction itself must be supported by the sources. Phrases that only announ
 ("here is how it is built") are not claims either: do not list them as impressions."""
             step3 = "3. Answer stronger_than_outlet: false (there is no news headline here)."
             extra = """
-5. SAFETY: reject (approved false) if the video works as step-by-step instructions for dangerous work (electricity,
+6. SAFETY: reject (approved false) if the video works as step-by-step instructions for dangerous work (electricity,
    gas, chemicals, heights, weapons, medicine) or presents a rule of one country as true everywhere."""
         prompt = f"""{intro}
 OUR TITLE: {script['title']}
@@ -404,7 +408,10 @@ Do this:
    supported only if a source says the SAME thing with the SAME certainty and the SAME subject: a related problem,
    partial progress, an attempt, a claim or a prediction does NOT support "solved", "proved", "cured", "confirmed".
 {step3}
-4. Check the narration, headlines, question and answer: any wrong number, name or date, anything unsupported, misleading,
+4. Does the narration really answer what OUR TITLE asks or promises, about the same subject? If the title mentions
+   something the narration never explains (e.g. "for Christmas" and Christmas never comes up), answer approved false
+   and say in problems which part of the title is not delivered.
+5. Check the narration, headlines, question and answer: any wrong number, name or date, anything unsupported, misleading,
    one-sided on politics, defamatory or unfair to a real person.{extra}
 
 Return JSON:

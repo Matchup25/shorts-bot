@@ -19,7 +19,7 @@ SKIP = re.compile(r"(-(dark|light|medium|medium-dark|medium-light)$)|button|-sig
 # Drawings of a head alone look odd standing on the ground: full or half figures instead.
 HEADS = re.compile(r"^(person|man|woman|boy|girl|baby|older-person)(-(bald|beard|blonde-hair|curly-hair|red-hair|white-hair))?$|"
                    r"-face$|^face-|^(man|woman|person)-(wearing-turban|with-veil|with-skullcap|with-crown)$")
-ALIASES = {"man": "man-standing", "woman": "woman-standing", "person": "person-standing", "people": "person-standing",
+ALIASES = {"bug": "beetle", "insect": "beetle", "moth": "butterfly", "worm": "caterpillar", "man": "man-standing", "woman": "woman-standing", "person": "person-standing", "people": "person-standing",
            "manager": "man-office-worker", "businessman": "man-office-worker", "worker": "man-construction-worker",
            "player": "person-running", "chef": "man-cook", "car": "automobile", "plane": "airplane", "football": "soccer-ball", "soccer": "soccer-ball", "ball": "soccer-ball",
            "shirt": "t-shirt", "jersey": "t-shirt", "motorbike": "motorcycle", "boat": "sailboat", "train": "locomotive",
@@ -88,6 +88,8 @@ def library() -> dict:
     data = json.loads(LIBRARY.read_text())
     out = {k: v["body"] for k, v in data["icons"].items()
             if not SKIP.search(k) and not HEADS.search(k) and not re.search(r"<(use|filter|clipPath|mask|image)\b", v["body"])}
+    if "bug" in out:
+        out["caterpillar"] = out.pop("bug")   # that is what the drawing shows
     out.update({k: "" for k in OBJECTS})   # our own drawings, with wheels and propellers that turn
     return out
 
@@ -145,7 +147,7 @@ RULES
 - Every object must be named or clearly implied by the sentence. If the exact thing is not in the library, take the
   closest thing viewers will understand, never a random one. No object may give a false idea of the facts.
 - NEVER use a drawing of a specific landmark, animal, flag, food or vehicle to stand for a different one (tokyo-tower is
-  not the Tower of Pisa, a tiger is not a lion). Never use a metaphor that states something false (a sea wave or a storm
+  not the Tower of Pisa, a tiger is not a lion, a caterpillar is not a moth, a baby animal is not the adult). Never use a metaphor that states something false (a sea wave or a storm
   is not an earthquake: use a house with motion "shake").
 - Keep to the period: no modern city, cars or phones in a scene about the past ("city" is a modern skyline).
 - "custom": if the MAIN SUBJECT of the video is not in the library (a landmark, an animal, an object), name it here in
@@ -305,6 +307,11 @@ def _layers(plan: dict, lib: dict, first: bool, has_top: bool, custom: dict | No
     return out, missing
 
 
+REGIONS = {"africa", "europe", "asia", "north america", "south america", "america", "the americas", "latin america", "oceania",
+           "antarctica", "arctic", "middle east", "the middle east", "world", "earth", "global", "worldwide", "space",
+           "sub-saharan africa", "southeast asia", "the tropics", "tropics", "atlantic ocean", "pacific ocean", "indian ocean"}
+
+
 def add_map(script: dict) -> None:
     """A story with a known place gets one map that draws itself (never in scene 1): in the scene that names the place,
     otherwise in scene 2, where the viewer wonders where this happens."""
@@ -312,7 +319,13 @@ def add_map(script: dict) -> None:
     if not isinstance(place, dict) or not place.get("country") or len(scenes) < 4 \
             or any(s["visual"].get("kind") == "map" for s in scenes):
         return
-    names = [w for w in re.split(r"[^\w']+", f"{place.get('label', '')} {place['country']}".lower()) if len(w) > 3]
+    label = str(place.get("label") or "").lower()
+    if re.sub(r"[^a-z ]", "", label).strip() in REGIONS or not label:      # "Africa" is not a point in one country
+        return
+    names = [w for w in re.split(r"[^\w']+", f"{label} {place['country']}".lower()) if len(w) > 3]
+    said = " ".join([script.get("title", ""), script.get("description", "")] + [s["narration"] for s in scenes]).lower()
+    if not any(n[:5] in said for n in names):       # the story never says where: a map would only confuse
+        return
     free = [i for i in range(1, len(scenes)) if scenes[i]["visual"].get("kind") != "stat"]
     named = [i for i in free if any(n in scenes[i]["narration"].lower() for n in names)]
     if free:
@@ -352,7 +365,7 @@ def _storyboard(brain, script: dict, lib: dict, news: bool) -> list | None:
         scenes, missing, empty = [], [], []
         for i, (sc, plan) in enumerate(zip(script["scenes"], plans)):
             vis = sc["visual"]
-            title = "" if i == 0 else str(plan.get("title") or "").strip()[:30]
+            title = "" if i == 0 or vis.get("kind") == "map" else str(plan.get("title") or "").strip()[:30]
             if vis.get("kind") == "map" and isinstance(vis.get("place"), dict) and vis["place"].get("country"):
                 pl = vis["place"]
                 scenes.append({"title": title, "map": {"country": pl["country"], "color": ["yellow", "green", "orange"][i % 3],
