@@ -46,7 +46,7 @@
     "view": 3,
     "like": 0,
     "comment": 0,
-    "age_days": 16.23
+    "age_days": 17.22
    },
    "1d": {
     "view": 0,
@@ -117,7 +117,7 @@
     "view": 5,
     "like": 0,
     "comment": 0,
-    "age_days": 9.23
+    "age_days": 10.22
    },
    "1d": {
     "view": 5,
@@ -188,7 +188,7 @@
     "view": 1,
     "like": 0,
     "comment": 0,
-    "age_days": 2.23
+    "age_days": 3.22
    },
    "1d": {
     "view": 1,
@@ -200,6 +200,11 @@
     "like": 0,
     "comment": 0
    }
+  },
+  "retention": {
+   "views": 1,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  }
 ]
