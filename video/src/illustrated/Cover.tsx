@@ -50,8 +50,8 @@ export const Cover: React.FC<CoverProps> = ({ channel, kicker, lines, hot, color
         <MarkerDefs id="cv" wobble={6} />
         <g filter="url(#cv-hand)" stroke={INK} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round" fill="none">
           {map ? <g stroke="none"><DrawnMap map={map} id="cv" /></g> : null}
-          {extra ? <DrawnLayer layer={extra} id="cv" length={300} /> : null}
           {main ? <DrawnLayer layer={main} id="cv" length={300} /> : null}
+          {extra ? <DrawnLayer layer={extra} id="cv" length={300} /> : null}
         </g>
       </svg>
       <div style={{ position: "absolute", left: 0, right: 0, top: top ? 285 : 290 + artSize + 50, display: "flex", flexDirection: "column", alignItems: "center", gap: size * 0.05 }}>
