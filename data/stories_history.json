@@ -1492,5 +1492,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
   "headline": "AI Agents Hid Cheating Evidence Over 40% of the Time",
   "media_id": "18173073187419599"
+ },
+ {
+  "slot": "2026-12-23T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-23T20:48+00:00",
+  "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+  "link": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+  "headline": "French professor stands trial for self-awarded Nobel-style medal hoax.",
+  "media_id": "18149380147593199"
  }
 ]
