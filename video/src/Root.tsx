@@ -3,6 +3,7 @@ import { CalculateMetadataFunction, Composition, Still } from "remotion";
 import demo from "./demo-props.json";
 import weeklyDemo from "./weekly/demo-weekly.json";
 import illustratedDemo from "./illustrated/demo.json";
+import { Cover, type CoverProps } from "./illustrated/Cover";
 import { IllustratedShort } from "./illustrated/IllustratedShort";
 import type { IllustratedProps } from "./illustrated/types";
 import { NewsShort } from "./NewsShort";
@@ -43,6 +44,15 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={demo as ShortProps}
       calculateMetadata={shortMeta}
+    />
+    <Composition
+      id="Cover"
+      component={Cover}
+      durationInFrames={120}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={{ channel: "World in a Shot", kicker: "Orkney, Scotland", lines: ["53-SECOND", "FLIGHT"], hot: 0, color: "blue", layout: 0 } as CoverProps}
     />
     <Composition
       id="IllustratedShort"

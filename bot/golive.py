@@ -6,6 +6,7 @@
 import argparse
 import datetime as dt
 import json
+import os
 import time
 
 from . import youtube
@@ -22,6 +23,13 @@ def wait(meta: dict) -> None:
     if dt.timedelta(0) < left <= MAX_WAIT:
         log(f"Waiting until {when} UTC, when the Short goes live...")
         time.sleep(left.total_seconds() + 60)
+
+
+def cover(meta: dict, folder: str) -> None:
+    """Set the cover again now that YouTube has surely finished processing the Short."""
+    path = os.path.join(folder, meta.get("cover") or "")
+    if meta.get("cover") and meta.get("video_id") and os.path.exists(path):
+        youtube.set_cover(youtube.service(meta.get("token_env") or "YT_REFRESH_TOKEN"), meta["video_id"], path, minutes=3)
 
 
 def comment(meta: dict) -> None:
@@ -54,4 +62,8 @@ if __name__ == "__main__":
     if args.step == "wait":
         wait(meta)
     else:
+        try:
+            cover(meta, os.path.dirname(os.path.abspath(args.meta)))
+        except Exception as exc:
+            log(f"  cover step skipped: {str(exc)[:160]}")
         comment(meta)

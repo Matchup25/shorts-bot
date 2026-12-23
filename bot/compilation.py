@@ -353,6 +353,16 @@ def build(chosen: list, week: str, rubric: dict | None = None) -> tuple:
     return out, chapters, t
 
 
+def _music_credit(title: str) -> str:
+    """'"Title" by Artist (link)' (assets/music/tracks.json)."""
+    try:
+        cat = json.loads((ASSETS / "music" / "tracks.json").read_text())["tracks"].values()
+    except Exception:
+        cat = []
+    info = next((i for i in cat if i.get("title") == title), {})
+    return f'"{title}" by {info.get("artist", "Tanner Helland")} ({info.get("link", "github.com/tannerhelland/free-music")})'
+
+
 def describe(chapters: list, week: str, total_sec: float, rubric: dict | None = None) -> tuple[str, str, list]:
     n = len(chapters)
     title = (f"{n} {rubric['facts']} You Didn't Know {rubric.get('emoji', '')} | {week}".replace("  ", " ")
@@ -363,8 +373,8 @@ def describe(chapters: list, week: str, total_sec: float, rubric: dict | None = 
     links = list(dict.fromkeys(s for _, h in chapters for s in h.get("sources", [])))
     music = sorted({h["music"] for _, h in chapters if h.get("music")})
     credits = ("Narration voices are AI-generated. Maps: Natural Earth. Footage: Pixabay and Pexels contributors"
-               + (f". Music: {', '.join(chr(34) + m + chr(34) for m in music)} by Tanner Helland, CC BY 4.0 "
-                  "(creativecommons.org/licenses/by/4.0), github.com/tannerhelland/free-music" if music else "") + ".")
+               + (f". Music (excerpts, tempo adjusted): {', '.join(_music_credit(m) for m in music)}. Licensed under "
+                  "CC BY 4.0 (creativecommons.org/licenses/by/4.0)" if music else "") + ".")
     about = f"{rubric['name'].lower()}" if rubric else "how the world works"
     head = (f"{n} surprising facts about {about}, from this week's World Explained Shorts, in one "
             f"{max(1, round(total_sec / 60))}-minute video.\n💬 Which one surprised you most? Tell us its number 👇\n\n"

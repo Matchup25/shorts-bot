@@ -91,6 +91,8 @@ def _music(length: int, mood: str = "") -> np.ndarray | None:
     files = sorted(glob.glob(str(ASSETS / "music" / "*.mp3")))
     if not files:
         return None
+    if not mood:   # the weekly news show: only the neutral pieces it always had
+        files = [f for f in files if "tanner" in f] or files
     cat = _catalog()
     moods = {Path(f).name: (cat.get(Path(f).name) or {}).get("moods") or [] for f in files}
     primary = [f for f in files if mood and moods[Path(f).name][:1] == [mood]]
@@ -134,6 +136,11 @@ def _music(length: int, mood: str = "") -> np.ndarray | None:
         return None
 
 
+def track_list() -> str:
+    """The tracks an art director can choose from, one per line."""
+    return "\n".join(f"- {name}: {i['about']} ({i['bpm']:.0f} bpm)" for name, i in sorted(_catalog().items()) if i.get("about") and i.get("seconds"))
+
+
 def music_credit(short: bool = False) -> str:
     """Credit line required by the music licence (CC BY 4.0); empty when the last video had no music."""
     if not LAST_MUSIC:
@@ -141,11 +148,73 @@ def music_credit(short: bool = False) -> str:
     if short:
         return f"🎵 \"{LAST_MUSIC['title']}\" by {LAST_MUSIC['artist']} (CC BY 4.0)"
     return (f"Music: \"{LAST_MUSIC['title']}\" by {LAST_MUSIC['artist']}, CC BY 4.0 "
-            f"(creativecommons.org/licenses/by/4.0), excerpt. {LAST_MUSIC.get('link', 'github.com/tannerhelland/free-music')}")
+            f"(creativecommons.org/licenses/by/4.0), excerpt, tempo adjusted. {LAST_MUSIC.get('link', 'github.com/tannerhelland/free-music')}")
+
+
+def choose_track(mood: str = "", wanted: str = "", avoid: tuple = ()) -> str | None:
+    """The track the art director asked for, or one that fits the mood and was not used in the last videos."""
+    files = {Path(f).name: f for f in sorted(glob.glob(str(ASSETS / "music" / "*.mp3")))}
+    cat = _catalog()
+    if wanted in files and (cat.get(wanted) or {}).get("seconds"):
+        return files[wanted]
+    ready = [n for n in files if (cat.get(n) or {}).get("seconds")]
+    fresh = [n for n in ready if cat[n].get("title") not in avoid] or ready
+    fitting = [n for n in fresh if mood in (cat[n].get("moods") or [])[:1]] or [n for n in fresh if mood in (cat[n].get("moods") or [])]
+    names = fitting or fresh
+    return files[random.choice(names)] if names else None
+
+
+def _story_mix(voice: np.ndarray, timings: list, words: list, out_wav: str, mood: str, hit: bool, track: str, avoid: tuple) -> float:
+    """Narrator plus music arranged on the story (bot/score.py), in stereo."""
+    from . import score
+    path = choose_track(mood, track, avoid)
+    if not path:
+        raise RuntimeError("no music track ready")
+    info = _catalog()[Path(path).name]
+    try:
+        voice = score.warm_voice(voice, VOICE_SR)
+    except Exception as exc:
+        log(f"  voice polish skipped: {exc}")
+    v = _resample(voice, VOICE_SR, SR)
+    music, note, beats = score.bed(path, info, v, timings, words)
+    mix = np.repeat((v * 0.95)[:, None], 2, axis=1) + music * 0.95
+    if hit:
+        imp, at = _impact(), int(HIT_AT * SR)
+        end = min(len(mix), at + len(imp))
+        mix[at:end] += (imp[: end - at] * 0.6 * float(np.max(np.abs(v))))[:, None]
+    LAST_MUSIC.clear()
+    LAST_MUSIC.update({"title": info["title"], "artist": info["artist"], "link": info["link"]})
+    LAST_BEATS[:] = beats
+    log(f"  music: {info['title']} by {info['artist']} (mood {mood or 'any'}{', chosen for the story' if Path(path).name == track else ''}): {note}")
+    sf.write(out_wav, _level(mix.astype(np.float32)), SR)
+    return len(mix) / SR
+
+
+def _level(mix: np.ndarray, target: float = -14.0) -> np.ndarray:
+    """One gain for the whole video plus a peak limiter: the breaks and rises of the music stay as arranged."""
+    ch = 1 if mix.ndim == 1 else mix.shape[1]
+    base = ["ffmpeg", "-hide_banner", "-nostats", "-f", "f32le", "-ar", str(SR), "-ac", str(ch), "-i", "-"]
+    try:
+        text = subprocess.run(base + ["-af", "ebur128", "-f", "null", "-"], input=mix.tobytes(), capture_output=True, check=True).stderr.decode()
+        now = float(re.findall(r"I:\s*(-?[\d.]+) LUFS", text)[-1])
+        out = subprocess.run(base[:1] + ["-v", "error"] + base[3:] + ["-af", f"volume={target - now:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=disabled",
+                                                                      "-f", "f32le", "-"], input=mix.tobytes(), capture_output=True, check=True).stdout
+        res = np.frombuffer(out, np.float32).reshape(-1, ch)
+        if len(res) < 0.98 * len(mix):
+            raise RuntimeError("audio came back too short")
+        return np.pad(res, ((0, max(0, len(mix) - len(res))), (0, 0)))[: len(mix)]
+    except Exception as exc:
+        log(f"  loudness step skipped: {exc}")
+        return mix / (float(np.max(np.abs(mix))) or 1.0) * 0.9
 
 
 def build_mix(voice: np.ndarray, timings: list, out_wav: str, whoosh_at: list | None = None, mood: str = "",
-              hit: bool = False) -> float:
+              hit: bool = False, words: list | None = None, track: str = "", avoid: tuple = ()) -> float:
+    if words:   # Dec 23 2026: music arranged on the story; the old way below is only the safety net
+        try:
+            return _story_mix(voice, timings, words, out_wav, mood, hit, track, avoid)
+        except Exception as exc:
+            log(f"  story music not possible ({str(exc)[:160]}), using the simple mix")
     v = _resample(voice, VOICE_SR, SR)
     mix = v * 0.95
     sfx = np.zeros_like(mix)

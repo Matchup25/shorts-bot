@@ -155,13 +155,14 @@ jobs:
           path: |
             output/*.mp4
             output/ig.json
+            output/cover.jpg
           retention-days: 7
           if-no-files-found: ignore
 
       - name: Save the test video on the test-output branch
         if: success() && inputs.test_mode == true
         run: |
-          mkdir /tmp/out && cp output/*.mp4 /tmp/out/ && cp video/public/run/props.json /tmp/out/
+          mkdir /tmp/out && cp output/*.mp4 /tmp/out/ && (cp output/cover.jpg /tmp/out/ || true) && cp video/public/run/props.json /tmp/out/
           cd /tmp/out
           git init -q -b test-output
           git config user.name "shorts-bot"
@@ -221,6 +222,7 @@ jobs:
           VIDEO=$(python -c "import json;print(json.load(open('output/ig.json'))['video'])")
           NAME="reel_$(date -u +%Y%m%d_%H%M%S).mp4"
           mkdir -p /tmp/ig && cp "output/$VIDEO" "/tmp/ig/$NAME"
+          if [ -f output/cover.jpg ]; then C="${NAME/reel_/cover_}"; cp output/cover.jpg "/tmp/ig/${C%.mp4}.jpg"; fi
           cd /tmp/ig && git init -q -b ig-media && git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
           git add . && git commit -q -m "Reel $NAME"
           # only a fallback (the video is normally uploaded directly), so a failed push must not stop the Reel

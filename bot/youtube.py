@@ -158,6 +158,26 @@ def upload(yt, video_path: str, title: str, description: str, tags: list, catego
     return response["id"]
 
 
+def set_cover(yt, video_id: str, path: str, minutes: float = 6) -> bool:
+    """Our own cover on a Short. Since Nov 3 2026 the YouTube API accepts one for Shorts, once the video is processed;
+    bot/golive.py tries again when the video goes live. Never fatal."""
+    from googleapiclient.http import MediaFileUpload
+    end = time.time() + minutes * 60
+    while True:
+        try:
+            info = yt.videos().list(part="processingDetails,status", id=video_id).execute().get("items", [])
+            state = ((info[0].get("processingDetails") or {}).get("processingStatus") if info else "") or "?"
+            if state != "processing" or time.time() > end:
+                yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(path, mimetype="image/jpeg")).execute()
+                log(f"  cover set on YouTube (video {state})")
+                return True
+        except Exception as exc:
+            log(f"  cover not accepted yet: {str(exc)[:160]}")
+        if time.time() > end:
+            return False
+        time.sleep(30)
+
+
 def add_to_playlist(yt, video_id: str, title: str, description: str = "", also: list | None = None) -> None:
     """Put the video in the channel's playlist with this title (created the first time). Never fatal.
     `also`: older videos that belong there too; added at the end if they are missing."""

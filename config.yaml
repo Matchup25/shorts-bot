@@ -56,16 +56,24 @@ drawn: always
 # Kokoro voices above are used automatically, so no video is lost.
 tts:
   engine: gemini            # gemini, or kokoro to always use the Kokoro voices
-  # Dec 22 2026: voice test. Every other video uses a Kokoro voice, so views can be compared fairly ("voice" in
-  # data/history.json). Set to false to use the Gemini voice for every video again.
-  ab_test: true
+  # voice test (every other video with a Kokoro voice): off since Dec 23 2026, one voice for the whole channel
+  ab_test: false
   # tried first; then any other Gemini TTS model the key can use. Dec 14 2026: gemini-2.5-flash-preview-tts read the
   # script well; the 3.x TTS models read our instructions aloud too, so the bot rejected their audio.
   gemini_models: [gemini-2.5-flash-preview-tts]
-  # Gemini voices, in turn: Charon (informative, male), Kore (firm, female), Enceladus (breathy, male),
-  # Sulafat (warm, female), Algenib (gravelly, male), Despina (smooth, female)
-  gemini_voices: [Charon, Kore, Enceladus, Sulafat, Algenib, Despina]
-  words_per_second: 2.75    # a slower reading is sped up a little (same pitch) to keep the Shorts snappy
+  # Dec 23 2026: one voice, chosen for its closeness to the narrator of the reel the channel owner likes (a young woman,
+  # bright and smooth, 200-240 Hz, short natural pauses). Measured on the same text: Despina 221 Hz, Laomedeia 216,
+  # Zephyr 190, Leda 187, Autonoe 181. A stock voice, not a copy of anybody's.
+  gemini_voices: [Despina]
+  kokoro_voice: af_bella    # when Gemini is not available: the closest free voice (206 Hz)
+  persona: >-
+    You are a woman of about thirty, a journalist who tells one surprising story a day to a friend. Bright, clear,
+    smooth voice, very close to the microphone, medium-high pitch, relaxed and lively, never announcing or selling.
+    Lift your pitch and stretch the vowel a little on names, numbers and the key word of each sentence. Ask questions as
+    if you really wanted to know. When the last line has a twist, say it dry, with a small ironic smile.
+  gap: 0.24                 # pause between scenes (was 0.1): time to look at the drawing and hear the music
+  tail: 0.85                # after the last word: the music finishes its phrase
+  words_per_second: 2.65    # a slower reading is sped up a little (same pitch) to keep the Shorts snappy
   max_speedup: 1.15
 
 # Tell YouTube that the video contains AI-generated sound/visuals (recommended: true)

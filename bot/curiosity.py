@@ -259,6 +259,7 @@ def main() -> None:
         made = len([h for h in history if h.get("video_id")])
         from . import drawn
         if drawn.wanted(cfg, made):
+            script.update(drawn.recent(history))
             scenes = drawn.storyboard(brain, script)
             if not scenes:
                 log("  drawn style not possible for this one, using clips and photos")
@@ -283,7 +284,8 @@ def main() -> None:
         else:
             log(f"  voice: {voice_name}")
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn)
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn, words=words,
+                                      track=script.get("music", ""), avoid=tuple(script.get("avoid_music") or ()))
         if scenes:
             props = drawn.build_props(cfg, script, scenes, timings, words, "run/mix.wav", duration)
         else:
@@ -291,6 +293,7 @@ def main() -> None:
                                          doc=doc and not dyn, bright=dyn)
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
         render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
+        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history)) if scenes else None
 
         # free-archive pictures need author, licence and link (CC BY / CC BY-SA)
         shown = [x for m in media_list if m for x in [m, m.get("alt")] if x]
@@ -350,12 +353,15 @@ def main() -> None:
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
                         "rubric": (rubric or {}).get("key"), "style": drawn.STYLE_TAG if scenes else "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
+                        "cover": (art or {}).get("text"), "cover_color": (art or {}).get("color"),
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
+        if art:
+            youtube.set_cover(yt, video_id, art["path"])
         (OUTPUT / "ig.json").write_text(json.dumps({
             "title": script["title"], "slot": slot, "publish_at": publish_at, "video_id": video_id,
-            "video": os.path.basename(out), "caption": caption, "question": script.get("question", ""),
+            "video": os.path.basename(out), "cover": "cover.jpg" if art else None, "caption": caption, "question": script.get("question", ""),
             "cover_ms": 1500,   # Reel cover: the opening question on screen (Instagram grid)
         }, ensure_ascii=False, indent=1), encoding="utf-8")
         summary(f"### ✅ World Explained: {script['title']}\n- https://youtube.com/shorts/{video_id}\n- Topic: {topic}")

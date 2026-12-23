@@ -8,6 +8,7 @@ import json
 import re
 import time
 
+from . import assemble
 from .drawn_objects import OBJECTS, UPGRADE
 from .util import ROOT, log
 
@@ -113,6 +114,9 @@ NEWS_RULES = """- This is REAL NEWS. Draw people only by their role (police offi
 """
 
 
+COVER_COLORS = ["yellow", "orange", "red", "pink", "purple", "blue", "teal", "green"]
+
+
 def ask_storyboard(brain, script: dict, lib: dict, feedback: str = "", news: bool = False) -> list:
     lines = []
     for i, sc in enumerate(script["scenes"]):
@@ -158,10 +162,24 @@ RULES
 - "at": 0-0.7, when the object appears during the sentence; order them as they are named.
 - "title": 0-4 words hand-written above the drawing (a year, a name, the key idea), "" when not needed. True to the line.
 {NEWS_RULES if news else ""}- "kicker": 1-3 words above the headline of the video: the place, the date or the field (e.g. "TOKYO, JAPAN").
+- "music": you are also the composer's ear. Choose the ONE track that fits this exact story: its subject, its period, its
+  humour or seriousness, and how it should feel at the answer. Light and curious beats dramatic unless the story is
+  grave; nothing jokey under victims, illness or conflict. Give the exact file name. Tracks:
+{assemble.track_list()}
+  Not these, just used: {", ".join(script.get("avoid_music") or []) or "-"}
+- "cover": the picture people see BEFORE they tap, as a small tile. It must be about this video only and make them need
+  the answer. "text": 2-6 words, at most 26 letters in all, not the title again: the oddest true detail, a number or a
+  short question ("53-SECOND FLIGHT", "WHY IS IT PURPLE?"). It must be true. "hot": the one word that matters most.
+  "main": the one drawing that shows the subject (exact library name, or "custom"). "extra": a second, small drawing
+  that creates the surprise next to it, or "". "color": the background, one of {COVER_COLORS}, far from the main
+  drawing's own colour{" and not " + ", ".join(script["avoid_colors"]) if script.get("avoid_colors") else ""}.
 {feedback}
-Return JSON: {{"kicker": "...", "custom": "", "scenes": [{{"backdrop": "...", "title": "...", "objects": [{{"name": "...", "where": "...",
+Return JSON: {{"kicker": "...", "custom": "", "music": "file.mp3", "cover": {{"text": "...", "hot": "...", "main": "...",
+ "extra": "", "color": "..."}}, "scenes": [{{"backdrop": "...", "title": "...", "objects": [{{"name": "...", "where": "...",
  "level": "...", "size": "M", "motion": "...", "count": 1, "at": 0}}]}}]}} with exactly {len(script['scenes'])} scenes, in order."""
     data = brain.ask(prompt, temperature=0.5)
+    script["music"] = str(data.get("music") or "").strip()
+    script["cover_plan"] = data.get("cover") if isinstance(data.get("cover"), dict) else {}
     script["custom"] = str(data.get("custom") or "").strip()[:90]
     script["kicker"] = str(data.get("kicker") or "").strip()[:28]
     return [s for s in data.get("scenes", []) if isinstance(s, dict)]
@@ -330,6 +348,7 @@ def _storyboard(brain, script: dict, lib: dict, news: bool) -> list | None:
         if script.get("custom") and script["custom"] != tried and not brain._gemini_down and time.time() - started < 240:
             tried = script["custom"]
             custom = draw_custom(brain, tried)
+        script["custom_drawing"] = custom
         scenes, missing, empty = [], [], []
         for i, (sc, plan) in enumerate(zip(script["scenes"], plans)):
             vis = sc["visual"]
@@ -365,6 +384,76 @@ def _storyboard(brain, script: dict, lib: dict, news: bool) -> list | None:
         feedback = (f"These names are NOT in the library, replace them: {missing}. " if missing else "") + \
                    (f"Scenes without any drawing: {empty}." if empty else "") + "\n"
     return best
+
+
+def _cover_lines(text: str) -> list:
+    """2-6 words in 1-3 lines of similar length."""
+    words = text.split()
+    if len(words) == 1 or len(text) <= 9:
+        return [text]
+    options = []
+    n = len(words)
+    for a in range(1, n + 1):
+        for b in range(a, n + 1):
+            lines = [" ".join(x) for x in (words[:a], words[a:b], words[b:]) if x]
+            options.append((max(map(len, lines)) + 5.5 * len(lines), lines))
+    return min(options, key=lambda o: o[0])[1]
+
+
+def cover(cfg: dict, script: dict, scenes: list | None, out_path: str, number: int) -> dict | None:
+    """A new picture for this video's cover: its own words, subject, colour and layout. None if it cannot be made
+    (then YouTube and Instagram show a frame of the video, as before)."""
+    from . import render
+    try:
+        plan = script.get("cover_plan") or {}
+        lib = library()
+        text = re.sub(r"[^\w\s'’$€£%°&?!.,:\-]", "", str(plan.get("text") or "")).strip().upper()
+        if not text or len(text) > 34:
+            text = " ".join(re.sub(r"[^\w\s'’?-]", "", script["title"]).split()[:5]).upper()
+        lines = _cover_lines(text)
+        hot = re.sub(r"\W", "", str(plan.get("hot") or "")).upper()
+        hot_line = next((i for i, l in enumerate(lines) if hot and hot in re.sub(r"[^\w ]", "", l)), len(lines) - 1)
+        custom = script.get("custom_drawing")
+
+        def layer(name: str, box: tuple, flip: bool = False) -> dict | None:
+            x, y, s = box
+            key = "custom" if str(name).lower() == "custom" and custom else resolve(name, lib) if name else None
+            own = custom if key == "custom" else OBJECTS.get(key or "")
+            if own:
+                k = min(s / own["w"], s / own["h"]) * (1.12 if own["w"] > own["h"] * 1.4 else 1.0)
+                return {"id": f"c{x}", "svg": own["svg"], "parts": own["parts"], "size": own["w"], "flip": flip,
+                        "place": [round(x + (s - own["w"] * k) / 2), round(y + (s - own["h"] * k) / 2), round(k, 3)], "motion": "none"}
+            if key:
+                return {"id": f"c{x}", "svg": "", "emoji": lib[key], "size": s, "flip": flip, "place": [x, y, 1], "motion": "none",
+                        "pivot": [s // 2, s // 2]}
+            return None
+        first = next((x.get("name") for sc in scenes or [] for x in sc.get("layers") or [] if x.get("name")), "")
+        main = layer(plan.get("main") or "", (60, 60, 880)) or layer(first, (60, 60, 880))
+        extra = layer(plan.get("extra") or "", (690, 640, 360))
+        the_map = None if main else next((sc["map"] for sc in scenes or [] if sc.get("map")), None)
+        if not main and not the_map:
+            raise RuntimeError("no subject to draw")
+        used = script.get("avoid_colors") or []
+        color = plan.get("color") if plan.get("color") in COVER_COLORS else ""
+        if not color or color in used[-1:]:
+            free = [c for c in COVER_COLORS if c not in used] or COVER_COLORS
+            color = free[number % len(free)]
+        props = {"channel": cfg["channel_name"], "kicker": script.get("kicker") or "", "lines": lines, "hot": hot_line,
+                 "color": color, "layout": number % 3}
+        props.update({k: v for k, v in (("main", main), ("extra", extra), ("map", the_map)) if v})
+        render.still(props, out_path)
+        log(f"  cover: {' / '.join(lines)} on {color} ({plan.get('main') or first})")
+        return {"path": out_path, "color": color, "text": text}
+    except Exception as exc:
+        log(f"  cover skipped: {str(exc)[:200]}")
+        return None
+
+
+def recent(history: list) -> dict:
+    """What the last videos used, so that the next one sounds and looks different."""
+    last = [h for h in history if h.get("video_id")][-6:]
+    return {"avoid_music": [h["music"] for h in last if h.get("music")][-5:],
+            "avoid_colors": [h["cover_color"] for h in last if h.get("cover_color")][-3:]}
 
 
 def build_props(cfg: dict, script: dict, scenes: list, timings: list, words: list, audio: str, duration: float) -> dict:

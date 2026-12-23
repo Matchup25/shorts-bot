@@ -168,6 +168,7 @@ def main() -> None:
         scenes = None   # drawn style: marker drawings that move; None = clips and photos
         if drawn.wanted(cfg, len(history)):
             script.setdefault("kicker", "")
+            script.update(drawn.recent(history))
             scenes = drawn.storyboard(brain, script, news=True)
             if not scenes:
                 log("  drawn style not possible for this story, using clips and photos")
@@ -189,7 +190,8 @@ def main() -> None:
         else:
             log(f"  voice: {voice_name}")
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn)
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn, words=words,
+                                      track=script.get("music", ""), avoid=tuple(script.get("avoid_music") or ()))
         source_names = list(dict.fromkeys(s["source"] for s in sources))
         if scenes:
             props = drawn.build_props(cfg, script, scenes, timings, words, "run/mix.wav", duration)
@@ -199,6 +201,7 @@ def main() -> None:
         stamp = dt.datetime.utcnow().strftime("%Y%m%d_%H%M")
         out = str(OUTPUT / f"short_{stamp}_{made + 1}.mp4")
         render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
+        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history)) if scenes else None
 
         shown = [x for m in media_list if m for x in [m, m.get("alt"), m.get("alt2")] if x]
 
@@ -258,13 +261,16 @@ def main() -> None:
                 "voice": voice_name,
                 "music": (assemble.LAST_MUSIC or {}).get("title"),
                 "mood": mood or None,
+                "cover": (art or {}).get("text"), "cover_color": (art or {}).get("color"),
                 "style": drawn.STYLE_TAG if scenes else DYN_TAG if dyn else DOC_TAG if doc else STYLE_TAG,
             })
             save_history(history)
+            if art:
+                youtube.set_cover(yt, video_id, art["path"])
             # The same video goes to Instagram as a Reel (a separate step, only if Instagram is set up).
             (OUTPUT / "ig.json").write_text(json.dumps({
                 "title": script["title"], "slot": slot, "publish_at": publish_at, "video_id": video_id,
-                "video": os.path.basename(out),
+                "video": os.path.basename(out), "cover": "cover.jpg" if art else None,
                 "caption": instagram.caption_for(script["title"], script["description"], source_names, tags,
                                                  script.get("question", ""), cfg.get("youtube_handle", ""),
                                                  assemble.music_credit(short=True)),

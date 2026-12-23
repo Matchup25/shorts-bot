@@ -230,10 +230,10 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
         return None
     direction = MOOD_DIRECTION.get(mood) or MOOD_DIRECTION["mystery"]
     script = "\n\n".join(sc["narration"].replace("—", ", ").replace("–", ", ") for sc in scenes)
-    prompt = (f"Read the following script aloud as a captivating storyteller narrating a short documentary video. "
-              f"Tone: {direction}. Sound completely natural and human, never like someone reading a text: vary "
-              "your pitch and pace, lean on the key words and numbers, keep a brisk and engaging pace. Pause for "
-              "a full second between paragraphs (only there). Say exactly these words and nothing else:\n\n" + script)
+    persona = str(tcfg.get("persona") or "You are a captivating storyteller narrating a short documentary video.").strip()
+    prompt = (f"Read the following script aloud. {persona} For this story sound {direction}. Completely natural and "
+              "human, never like someone reading a text: vary your pitch and pace, keep an engaging, steady pace. Pause "
+              "for a full second between paragraphs (only there). Say exactly these words and nothing else:\n\n" + script)
     n_words = sum(len(sc["narration"].split()) for sc in scenes)
     for model in _tts_models(key, cfg):
         for attempt in range(2):
@@ -318,14 +318,17 @@ def pick_gemini_voice(cfg: dict, n: int) -> str:
 def narrate_best(scenes: list, kokoro_voice: str, speed: float, cfg: dict, mood: str = "", n: int = 0) -> tuple:
     """Gemini's human-sounding voice when available, otherwise Kokoro (never fails because of Gemini)."""
     test = bool((cfg.get("tts") or {}).get("ab_test")) and n % 2 == 1   # voice test: every other video
+    tcfg = cfg.get("tts") or {}
+    gap, tail = float(tcfg.get("gap", GAP)), float(tcfg.get("tail", TAIL))
+    kokoro_voice = os.environ.get("VOICE_OVERRIDE", "").strip() or tcfg.get("kokoro_voice") or kokoro_voice
     try:
-        res = None if test else narrate_gemini(scenes, pick_gemini_voice(cfg, n), mood or "mystery", cfg)
+        res = None if test else narrate_gemini(scenes, pick_gemini_voice(cfg, n), mood or "mystery", cfg, gap, tail)
         if res:
             return res
     except Exception as exc:
         log(f"  Gemini voice not used ({str(exc)[:120]})")
     log(f"  voice: Kokoro {kokoro_voice} ({'voice test' if test else 'fallback'})")
-    res = narrate(scenes, kokoro_voice, speed)
+    res = narrate(scenes, kokoro_voice, speed, gap, tail)
     LAST_VOICE.clear()
     LAST_VOICE.update({"engine": "kokoro", "voice": kokoro_voice})
     return res

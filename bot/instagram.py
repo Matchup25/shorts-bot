@@ -177,10 +177,12 @@ def _wait_ready(api: str, token: str, container: str) -> None:
 
 
 def _container_upload(acc: dict, token: str, video_path: str, caption: str, media_type: str = "REELS",
-                      cover_ms: int | None = None) -> str:
+                      cover_ms: int | None = None, cover_url: str = "") -> str:
     """Unified/Facebook login: send the file itself (no public link needed)."""
     extra = {"caption": caption, "share_to_feed": "true"} if media_type == "REELS" else {}
-    if cover_ms and media_type == "REELS":
+    if cover_url and media_type == "REELS":
+        extra["cover_url"] = cover_url               # our own picture (Dec 23 2026)
+    elif cover_ms and media_type == "REELS":
         extra["thumb_offset"] = str(int(cover_ms))   # cover = the frame at this time (milliseconds)
     r = _call("POST", f"{acc['api']}/{acc['ig_id']}/media", token, media_type=media_type,
               upload_type="resumable", **extra)
@@ -198,9 +200,9 @@ def _container_upload(acc: dict, token: str, video_path: str, caption: str, medi
     return container
 
 
-def _container_link(acc: dict, token: str, video_url: str, caption: str, cover_ms: int | None = None) -> str:
+def _container_link(acc: dict, token: str, video_url: str, caption: str, cover_ms: int | None = None, cover_url: str = "") -> str:
     """Instagram downloads the video from a public link."""
-    extra = {"thumb_offset": str(int(cover_ms))} if cover_ms else {}
+    extra = {"cover_url": cover_url} if cover_url else {"thumb_offset": str(int(cover_ms))} if cover_ms else {}
     r = _call("POST", f"{acc['api']}/{acc['ig_id']}/media", token, media_type="REELS",
               video_url=video_url, caption=caption, share_to_feed="true", **extra)
     if not r.ok:
@@ -209,11 +211,11 @@ def _container_link(acc: dict, token: str, video_url: str, caption: str, cover_m
 
 
 def publish(token: str, acc: dict, video_path: str, video_url: str, caption: str,
-            cover_ms: int | None = None) -> tuple[str, str]:
+            cover_ms: int | None = None, cover_url: str = "") -> tuple[str, str]:
     container = None
     if acc["mode"] == "facebook" and video_path and os.path.exists(video_path):
         try:
-            container = _container_upload(acc, token, video_path, caption, cover_ms=cover_ms)
+            container = _container_upload(acc, token, video_path, caption, cover_ms=cover_ms, cover_url=cover_url)
             _wait_ready(acc["api"], token, container)
         except RuntimeError as exc:
             if not video_url:
@@ -223,7 +225,7 @@ def publish(token: str, acc: dict, video_path: str, video_url: str, caption: str
     if container is None:
         if not video_url:
             raise RuntimeError("No public link for the video")
-        container = _container_link(acc, token, video_url, caption, cover_ms)
+        container = _container_link(acc, token, video_url, caption, cover_ms, cover_url)
         _wait_ready(acc["api"], token, container)
     r = _call("POST", f"{acc['api']}/{acc['ig_id']}/media_publish", token, creation_id=container)
     if not r.ok:
@@ -251,7 +253,18 @@ def post(meta_path: str, url: str) -> None:
     token, acc = get_token()
     log(f"Publishing the Reel on @{acc.get('username')} ({acc['mode']} login)…")
     video_path = os.path.join(os.path.dirname(os.path.abspath(meta_path)), meta.get("video", ""))
-    media_id, link = publish(token, acc, video_path, url, meta["caption"], meta.get("cover_ms"))
+    cover_url = url.rsplit("/", 1)[0] + "/" + os.path.basename(url).replace("reel_", "cover_").replace(".mp4", ".jpg") \
+        if url and meta.get("cover") else ""
+    if cover_url and not requests.head(cover_url, timeout=30).ok:
+        log("  the cover is not online, using a frame of the video")
+        cover_url = ""
+    try:
+        media_id, link = publish(token, acc, video_path, url, meta["caption"], meta.get("cover_ms"), cover_url)
+    except RuntimeError as exc:
+        if not cover_url or "did not publish" in str(exc):   # never risk publishing the same Reel twice
+            raise
+        log(f"  Instagram did not take the cover ({str(exc)[:160]}): once more with a frame of the video")
+        media_id, link = publish(token, acc, video_path, url, meta["caption"], meta.get("cover_ms"))
     log(f"  done: {link}")
     history.append({"date": _now().isoformat(timespec="minutes"), "slot": slot, "title": meta.get("title"),
                     "media_id": media_id, "permalink": link, "youtube": meta.get("video_id")})
