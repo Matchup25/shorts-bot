@@ -16,9 +16,9 @@ jobs:
       - run: pip install -q requests numpy soundfile pyyaml
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          VOICES: "Zephyr Leda Autonoe Laomedeia Despina"
-          CATALOG: "1"
-          TRACKS: ""
+          VOICES: ""
+          CATALOG: ""
+          TRACKS: "Montauk Point.mp3|Easy Lemon.mp3|Fretless.mp3|Inspired.mp3|Life of Riley.mp3|Rainbows.mp3|Almost Bliss.mp3|Daily Beetle.mp3|On My Way.mp3|Evening.mp3|Thinking Music.mp3|Hidden Agenda.mp3|Marty Gots a Plan.mp3|Doobly Doo.mp3|The Show Must Be Go.mp3|Andreas Theme.mp3|Rising Tide.mp3|Twisting.mp3|Secrets of the Schoolyard.mp3|Almost New.mp3|The Path of the Goblin King.mp3|Spy Glass.mp3|On the Ground.mp3|Envision.mp3|Jellyfish in Space.mp3|I Can Feel it Coming.mp3|Industrial Cinematic.mp3|Teller of the Tales.mp3|Lord of the Land.mp3|Island Meet and Greet.mp3|Nonstop.mp3|Funky Chunk.mp3|Nouvelle Noel.mp3|River of Io.mp3"
         run: python scripts/audio_lab.py
       - run: |
           cd lab && git init -q -b out && git config user.name shorts-bot && git config user.email shorts-bot@users.noreply.github.com
