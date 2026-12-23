@@ -1474,5 +1474,14 @@
   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
   "headline": "SpaceX achieves first ever complete double catch of Starship rocket.",
   "media_id": "18125232913954155"
+ },
+ {
+  "slot": "2026-12-23T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-23T11:48+00:00",
+  "title": "Mistletoe claims world record for its super-sized genome",
+  "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+  "headline": "European mistletoe holds the record for the largest sequenced genome",
+  "media_id": "18119616290169392"
  }
 ]
