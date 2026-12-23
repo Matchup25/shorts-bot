@@ -76,7 +76,7 @@ jobs:
       group: make-short-${{ inputs.test_mode == true && 'test' || 'live' }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 80   # mornings when the free AI is overloaded take over 35 minutes
     steps:
       - uses: actions/checkout@v5
         with:

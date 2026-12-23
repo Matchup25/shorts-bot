@@ -26,7 +26,7 @@ export const Cover: React.FC<CoverProps> = ({ channel, kicker, lines, hot, color
   const c = MARKERS[color] ? color : "blue";
   const top = layout !== 1;
   const longest = Math.max(...lines.map((l) => l.length), 1);
-  const size = Math.min(172, Math.floor(1010 / (longest * 0.68)), lines.length > 2 ? 142 : 172);
+  const size = Math.min(172, Math.floor(1010 / (longest * 0.68)), lines.length > 3 ? 112 : lines.length > 2 ? 142 : 172);
   const words = lines.length * size * 1.16;
   const artSize = Math.min(1000, 1340 - words - 90);
   const artTop = top ? 300 + words + 70 : 290;

@@ -293,7 +293,7 @@ def main() -> None:
                                          doc=doc and not dyn, bright=dyn)
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
         render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
-        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history)) if scenes else None
+        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history), brain) if scenes else None
 
         # free-archive pictures need author, licence and link (CC BY / CC BY-SA)
         shown = [x for m in media_list if m for x in [m, m.get("alt")] if x]

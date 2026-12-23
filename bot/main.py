@@ -201,7 +201,7 @@ def main() -> None:
         stamp = dt.datetime.utcnow().strftime("%Y%m%d_%H%M")
         out = str(OUTPUT / f"short_{stamp}_{made + 1}.mp4")
         render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
-        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history)) if scenes else None
+        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history), brain) if scenes else None
 
         shown = [x for m in media_list if m for x in [m, m.get("alt"), m.get("alt2")] if x]
 

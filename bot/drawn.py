@@ -147,7 +147,8 @@ RULES
 - Every object must be named or clearly implied by the sentence. If the exact thing is not in the library, take the
   closest thing viewers will understand, never a random one. No object may give a false idea of the facts.
 - NEVER use a drawing of a specific landmark, animal, flag, food or vehicle to stand for a different one (tokyo-tower is
-  not the Tower of Pisa, a tiger is not a lion, a caterpillar is not a moth, a baby animal is not the adult). Never use a metaphor that states something false (a sea wave or a storm
+  not the Tower of Pisa, a tiger is not a lion, a caterpillar is not a moth, a baby animal is not the adult,
+  evergreen-tree is a fir: for a rainforest use deciduous-tree or palm-tree). Never use a metaphor that states something false (a sea wave or a storm
   is not an earthquake: use a house with motion "shake").
 - Keep to the period: no modern city, cars or phones in a scene about the past ("city" is a modern skyline).
 - "custom": if the MAIN SUBJECT of the video is not in the library (a landmark, an animal, an object), name it here in
@@ -408,8 +409,15 @@ def _storyboard(brain, script: dict, lib: dict, news: bool) -> list | None:
 
 
 def _cover_lines(text: str) -> list:
-    """2-6 words in 1-3 lines of similar length."""
+    """2-6 words in 1-3 lines of similar length (a longer title: up to 4 lines)."""
     words = text.split()
+    if len(text) > 36:
+        lines, limit = [""], max(13, len(text) // 4 + 3)
+        for w in words:
+            if lines[-1] and len(lines[-1]) + 1 + len(w) > limit:
+                lines.append("")
+            lines[-1] = (lines[-1] + " " + w).strip()
+        return lines
     if len(words) == 1 or len(text) <= 9:
         return [text]
     options = []
@@ -421,7 +429,37 @@ def _cover_lines(text: str) -> list:
     return min(options, key=lambda o: o[0])[1]
 
 
-def cover(cfg: dict, script: dict, scenes: list | None, out_path: str, number: int) -> dict | None:
+def check_cover(brain, script: dict, text: str) -> str:
+    """The cover is read alone, without the video: it must be true and must not be understood in another way.
+    (Dec 23 2026: "20 PEOPLE LEFT" for 20 people who left a forest reads as "only 20 are left alive".)
+    Returns the text, a corrected one, or "" (then the title's words are used)."""
+    told = " ".join(s["narration"] for s in script["scenes"])
+    for _ in range(2):
+        try:
+            res = brain.ask(f"""You check the words printed on a video's cover. People read them ALONE, before watching.
+COVER WORDS: {text}
+VIDEO TITLE: {script['title']}
+WHAT THE VIDEO SAYS (all of it is verified): {told}
+
+Reject the cover words if anyone could reasonably read in them something the video does not say: a wrong meaning, a
+double meaning, a bigger or more certain claim, a number about something else, a death or a crime that did not happen,
+or something disrespectful to the people in the story. Think of the most natural reading for someone in a hurry.
+If you reject, write better ones: 2-6 words, at most 26 letters in all, true, clear, and still making people curious
+(a short honest question works well).
+Return JSON: {{"natural_reading": "...", "ok": true or false, "better": ""}}""", temperature=0.0)
+        except Exception as exc:
+            log(f"  cover words could not be checked ({str(exc)[:80]}): using the title")
+            return ""
+        if str(res.get("ok")).lower() == "true":
+            return text
+        log(f"  cover words refused: {text!r} (reads as: {str(res.get('natural_reading'))[:90]})")
+        text = str(res.get("better") or "").strip()
+        if not text:
+            return ""
+    return ""
+
+
+def cover(cfg: dict, script: dict, scenes: list | None, out_path: str, number: int, brain=None) -> dict | None:
     """A new picture for this video's cover: its own words, subject, colour and layout. None if it cannot be made
     (then YouTube and Instagram show a frame of the video, as before)."""
     from . import render
@@ -429,8 +467,10 @@ def cover(cfg: dict, script: dict, scenes: list | None, out_path: str, number: i
         plan = script.get("cover_plan") or {}
         lib = library()
         text = re.sub(r"[^\w\s'’$€£%°&?!.,:\-]", "", str(plan.get("text") or "")).strip().upper()
+        if text and brain:
+            text = re.sub(r"[^\w\s'’$€£%°&?!.,:\-]", "", check_cover(brain, script, text)).strip().upper()
         if not text or len(text) > 34:
-            text = " ".join(re.sub(r"[^\w\s'’?-]", "", script["title"]).split()[:5]).upper()
+            text = re.sub(r"[^\w\s'’$€£%°&?!.,:\-]", "", script["title"]).strip().upper()   # the whole title: never cut a meaning in two
         lines = _cover_lines(text)
         hot = re.sub(r"\W", "", str(plan.get("hot") or "")).upper()
         hot_line = next((i for i, l in enumerate(lines) if hot and hot in re.sub(r"[^\w ]", "", l)), len(lines) - 1)

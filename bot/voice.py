@@ -271,15 +271,15 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
                 log(f"    speed-up skipped: {exc}")
             cuts = _split_points(pcm, scenes)
             if cuts is None:
-                log(f"    {model}: could not find the pauses between scenes, not used")
-                break
+                log(f"    {model}: could not find the pauses between scenes{', reading it again' if attempt == 0 else ', not used'}")
+                continue
             bounds = [0.0] + cuts + [len(pcm) / SR]
             # every scene must take about as long as its words need: otherwise a cut is in the wrong place
             per = [(bounds[k + 1] - bounds[k]) / max(_scene_weights(sc["narration"]), 1.0) for k, sc in enumerate(scenes)]
             mid = sorted(per)[len(per) // 2]
             if any(not 0.55 * mid <= x <= 1.8 * mid for x in per):
-                log(f"    {model}: the scenes do not line up with the pauses, not used")
-                break
+                log(f"    {model}: the scenes do not line up with the pauses{', reading it again' if attempt == 0 else ', not used'}")
+                continue
             pieces, timings, words = [np.zeros(int(SR * 0.08), dtype=np.float32)], [], []
             cursor = 0.08
             for i, scene in enumerate(scenes):

@@ -63,7 +63,7 @@ jobs:
       group: curiosity-${{ inputs.test_mode == true && 'test' || 'live' }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 80   # mornings when the free AI is overloaded take over 35 minutes
     outputs:
       published: ${{ steps.make.outputs.published }}
     steps:
