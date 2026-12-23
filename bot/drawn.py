@@ -312,6 +312,14 @@ REGIONS = {"africa", "europe", "asia", "north america", "south america", "americ
            "sub-saharan africa", "southeast asia", "the tropics", "tropics", "atlantic ocean", "pacific ocean", "indian ocean"}
 
 
+def _short(label: str, limit: int = 16) -> str:
+    """A place name that fits on the map, cut between words ("Singapore Changi Airport" -> "Singapore Changi")."""
+    words = label.split()
+    while len(words) > 1 and len(" ".join(words)) > limit:
+        words.pop()
+    return " ".join(words)[:22]
+
+
 def add_map(script: dict) -> None:
     """A story with a known place gets one map that draws itself (never in scene 1): in the scene that names the place,
     otherwise in scene 2, where the viewer wonders where this happens."""
@@ -369,7 +377,7 @@ def _storyboard(brain, script: dict, lib: dict, news: bool) -> list | None:
             if vis.get("kind") == "map" and isinstance(vis.get("place"), dict) and vis["place"].get("country"):
                 pl = vis["place"]
                 scenes.append({"title": title, "map": {"country": pl["country"], "color": ["yellow", "green", "orange"][i % 3],
-                               "pins": [{"label": str(pl.get("label") or "").split(",")[0][:18],
+                               "pins": [{"label": _short(str(pl.get("label") or "").split(",")[0]),
                                          "lat": float(pl.get("lat") or 0), "lon": float(pl.get("lon") or 0)}]}})
                 continue
             number = None

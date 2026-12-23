@@ -320,7 +320,7 @@ RULES
   facts hold a striking contrast (huge vs tiny, expected vs real), put it in the hook.
 - Apart from the twist and the promise line, every sentence adds a new fact. No "in today's video".
 {STORY_STYLE}
-- The last sentence must lead naturally back to the first one, so the Short loops seamlessly when it restarts.
+- The last sentence must lead naturally back to the first one, so the Short loops seamlessly when it restarts. That sentence must make full sense on its own and state a real fact: never mention a loop, a cycle or 'back to the start'.
   Do NOT end with "follow", "subscribe" or any call to action.
 - "headline": 2 to 5 words shown big on screen (uppercase-friendly), different from the narration.
 - "visual" for each scene (what the viewer SEES behind the text):
@@ -552,7 +552,7 @@ RULES
 - Each middle scene introduces ONE technical term and what it does, in plain words.
 - One scene starts with "Myth:" followed by the misconception, then "Reality:" with what the sources say.
   Only bust a myth if the sources contain the facts that correct it.
-- The last sentence leads naturally back to the first one (the Short loops). No call to action.
+- The last sentence leads naturally back to the first one (the Short loops). That sentence must make full sense on its own and state a real fact: never mention a loop, a cycle or 'back to the start'. No call to action.
 - "headline": the TECHNICAL TERM of that scene (2-4 words, e.g. "DAMP-PROOF COURSE", "RESIDUAL CURRENT DEVICE"),
   or "MYTH" / "REALITY" for the myth scene, or a 2-4 word hook for scene 1.
 - "visual" for each scene (the pictures are 3D renders in the style of a high-end "How It's Made" animation):
@@ -671,7 +671,7 @@ RULES
 - Scene 1 is the hook (max 14 words): the surprising fact or a question viewers want answered. Never start
   with a date. No later scene may repeat the hook or another scene. Scene 1's visual is never a map: it is the
   most spectacular, eye-catching real view of the subject (its "subject" and "footage" must find a striking shot).
-- Then explain step by step WHY (cause -> consequence), with concrete dates, numbers or names from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops).
+- Then explain step by step WHY (cause -> consequence), with concrete dates, numbers or names from the sources. End with one takeaway sentence that leads naturally back to the first sentence (the Short loops). That sentence must make full sense on its own and state a real fact: never mention a loop, a cycle or 'back to the start'.
 {STORY_STYLE}
 - "headline" for each scene: 2-4 words in capitals-friendly style (e.g. "A 1945 DECISION", "CUT OFF BY LAND").
   Scene 1's headline is on screen from the very first frame: make it the intriguing question or claim in 2-5
