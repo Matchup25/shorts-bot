@@ -1528,5 +1528,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
   "headline": "Australia could see a white Christmas during its summer.",
   "media_id": "18150425083585801"
+ },
+ {
+  "slot": "2026-12-24T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-24T17:48+00:00",
+  "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+  "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+  "headline": "Popular belief about lemming migration is a complete myth.",
+  "media_id": "17918625204487624"
  }
 ]
