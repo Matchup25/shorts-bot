@@ -1546,5 +1546,14 @@
   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
   "headline": "Santa tracker began 71 years ago via a child's misdialed call.",
   "media_id": "18117862619233510"
+ },
+ {
+  "slot": "2026-12-24T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-24T23:48+00:00",
+  "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+  "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+  "headline": "Nasa shares image of 'Christmas Tree' star cluster",
+  "media_id": "18161767519455081"
  }
 ]
