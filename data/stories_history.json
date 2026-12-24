@@ -1519,5 +1519,14 @@
   "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
   "headline": "Cold War radio broadcasts remain uncrackable by modern AI",
   "media_id": "17928813840530916"
+ },
+ {
+  "slot": "2026-12-24T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-24T14:48+00:00",
+  "title": "Australian mainland set for first white Christmas in 20 years",
+  "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+  "headline": "Australia could see a white Christmas during its summer.",
+  "media_id": "18150425083585801"
  }
 ]
