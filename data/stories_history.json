@@ -1510,5 +1510,14 @@
   "link": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
   "headline": "First Christmas Eve supermoon since 1787 lights up skies",
   "media_id": "18145710043718799"
+ },
+ {
+  "slot": "2026-12-24T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-24T11:48+00:00",
+  "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+  "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+  "headline": "Cold War radio broadcasts remain uncrackable by modern AI",
+  "media_id": "17928813840530916"
  }
 ]
