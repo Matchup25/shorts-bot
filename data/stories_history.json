@@ -1564,5 +1564,14 @@
   "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
   "headline": "Australians revel in rare summer Christmas snowfall",
   "media_id": "18119499238863177"
+ },
+ {
+  "slot": "2026-12-25T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-25T11:48+00:00",
+  "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+  "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+  "headline": "A rare all-white giant panda has survived into adulthood",
+  "media_id": "18384996583214231"
  }
 ]
