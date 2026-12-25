@@ -1,5 +1,299 @@
 [
 {
+"title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+"summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+"source": "BBC News",
+"link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+"published": 1798205186
+},
+{
+"title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+"summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the publication of a parental leave review, the former leader of the Labour party said the UK should look to c",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+"published": 1798203654
+},
+{
+"title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+"summary": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an ambitious orbital rendezvous featuring next-generation moon landers: these are biggest highlights – and challenges – for Nasa and its private partners in 2027 during w",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+"published": 1798203653
+},
+{
+"title": "China threatens reprisals as Trump says he'll sign chip controls law",
+"summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+"source": "BBC News",
+"link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+"published": 1798203042
+},
+{
+"title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+"summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+"published": 1798202335
+},
+{
+"title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+"summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+"source": "NPR",
+"link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+"published": 1798201297
+},
+{
+"title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+"summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+"published": 1798200358
+},
+{
+"title": "Floating drones use UV light to clear US lakes of dangerous algae",
+"summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+"published": 1798200053
+},
+{
+"title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+"summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh, you shouldn’t have!” at the gifts people genuinely shouldn’t have. For my daughter,",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
+"published": 1798200052
+},
+{
+"title": "How AI companies can avoid paying their fair share",
+"summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+"source": "NPR",
+"link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+"published": 1798200000
+},
+{
+"title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+"summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of the three US-brokered ceasefires began ",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+"published": 1798199919
+},
+{
+"title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+"summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+"published": 1798198377
+},
+{
+"title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+"summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+"published": 1798197451
+},
+{
+"title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+"summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+"source": "NPR",
+"link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+"published": 1798196202
+},
+{
+"title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+"summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be missing out on the service “but hopes to join the family for some elements of the private celebratio",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+"published": 1798195905
+},
+{
+"title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+"summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+"published": 1798195721
+},
+{
+"title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+"summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+"published": 1798195044
+},
+{
+"title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+"summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+"published": 1798193052
+},
+{
+"title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+"summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions had",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+"published": 1798192849
+},
+{
+"title": "How 'love thy neighbor' became a political rallying cry",
+"summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+"source": "NPR",
+"link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+"published": 1798192800
+},
+{
+"title": "Israel finds its military most likely killed captive soldier in Gaza",
+"summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+"published": 1798192446
+},
+{
+"title": "Morning news brief",
+"summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+"source": "NPR",
+"link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+"published": 1798192056
+},
+{
+"title": "Woman recalls how she became an organ donor for a child",
+"summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+"source": "NPR",
+"link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+"published": 1798191992
+},
+{
+"title": "The language of Jesus, on the lips of Syria’s children",
+"summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+"published": 1798190922
+},
+{
+"title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+"summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+"source": "BBC News",
+"link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+"published": 1798190062
+},
+{
+"title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+"summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+"published": 1798188891
+},
+{
+"title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+"summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweep",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+"published": 1798188657
+},
+{
+"title": "How the West's new animal arrivals are settling in",
+"summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+"source": "BBC News",
+"link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+"published": 1798187545
+},
+{
+"title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+"summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+"published": 1798186501
+},
+{
+"title": "Christmas is becoming a luxury for too many Africans",
+"summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+"published": 1798185978
+},
+{
+"title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+"summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public ser",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+"published": 1798185647
+},
+{
+"title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+"summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system use",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+"published": 1798185647
+},
+{
+"title": "Japan boosts five-year spending on US troops to record $10.25bn",
+"summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+"published": 1798184878
+},
+{
+"title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+"summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+"published": 1798183591
+},
+{
+"title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+"summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+"published": 1798182688
+},
+{
+"title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+"summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+"published": 1798181702
+},
+{
+"title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+"summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+"published": 1798181274
+},
+{
+"title": "Iraq’s prime minister says army to be deployed across country",
+"summary": "Al-Zaidi gov't working to bring all weapons under state control within six months amid efforts to uphold rule of law.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+"published": 1798180804
+},
+{
+"title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+"summary": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
+"source": "Al Jazeera",
+"link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+"published": 1798180623
+},
+{
+"title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+"summary": "A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in scientific research, I thought back over the years I have worked on cells, the basic building blocks of all living organisms. My research has been mostly on what controls the divisi",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
+"published": 1798178445
+},
+{
+"title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+"summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British p",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+"published": 1798178445
+},
+{
+"title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+"summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on l",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+"published": 1798178444
+},
+{
 "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
 "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
 "source": "Al Jazeera",
@@ -7194,502 +7488,5 @@
 "source": "BBC News",
 "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
 "published": 1797515549
-},
-{
-"title": "HSBC prevents AI agents from accessing customer accounts",
-"summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needed a “safe route” for agents before it fully embraced the technology an",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-"published": 1797514385
-},
-{
-"title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-"summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especiall",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-"published": 1797513371
-},
-{
-"title": "Teacher fined for taping children's mouths in Swedish preschool class",
-"summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-"published": 1797512151
-},
-{
-"title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-"summary": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland Poundland has been sold to a little-known Blackburn-based businessman in a last-ditch rescue deal that is set to save more than 10,000 jobs just before Christmas. Salim Patel, the co-founder of the property group Adhan, has bought all of the 600 budget stores in the UK and Ireland, including the Deal",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-"published": 1797511630
-},
-{
-"title": "CPS releases new guidance on gangs and drill music to prevent racial bias in trials",
-"summary": "Campaigners welcome development but say further ‘statutory safeguards’ requiring expert evidence are needed Criminal prosecutors have announced a shake-up of how they deal with gangs and drill music as a result of concerns young black men are being unjustly affected by bias and stereotyping. In an announcement on Thursday, prosecutors said two new pieces of guidance, one relating to musical expres",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/law/2026/dec/17/cps-new-guidance-gangs-drill-music-prevent-racial-bias",
-"published": 1797511328
-},
-{
-"title": "England's esports team crowned champions of Europe",
-"summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-"published": 1797511116
-},
-{
-"title": "Delight at first peat bog beaver release",
-"summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
-"published": 1797511091
-},
-{
-"title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-"summary": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-"published": 1797510624
-},
-{
-"title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-"summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-"published": 1797510545
-},
-{
-"title": "‘Streets on fire’: Political violence grips Israel for another night",
-"summary": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-"published": 1797510436
-},
-{
-"title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-"summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-"published": 1797510337
-},
-{
-"title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-"summary": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
-"published": 1797510040
-},
-{
-"title": "Danish police seize seven reindeer from van and launch search for owner",
-"summary": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van headed for Germany. The animals were discovered during a check at a motorway rest area in southern Denmark. Continue reading...",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-"published": 1797509854
-},
-{
-"title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-"summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-"published": 1797509604
-},
-{
-"title": "Senate of the nations to replace House of Lords under Burnham’s 10-year plan",
-"summary": "PM plans to replace unelected peers by 2030 with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to replace the House of Lords with a senate of the nations and regions by 2030, as he gears up for a showdown with Britain’s unelected peers. In one of the most radical proposals laid out in his 10-year plan fo",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
-"published": 1797509355
-},
-{
-"title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-"summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers. According to Entertainment Weekly , Gable, who died in 1960 aged 59, will appear in a short-form story ",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-"published": 1797508960
-},
-{
-"title": "Bank of England leaves interest rates on hold at 4%",
-"summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for a winter rise in energy bills fuelled by the conflict in the Middle East. In a decision wrongfooting City predictions for a rise in bo",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-"published": 1797508849
-},
-{
-"title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
-"summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open ",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-"published": 1797508838
-},
-{
-"title": "How to stop trying to fix yourself and unlock contentment",
-"summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-"published": 1797508800
-},
-{
-"title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-"summary": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-"published": 1797508610
-},
-{
-"title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-"summary": "Gaurav Srivastava is accused of impersonating a CIA operative.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-"published": 1797507897
-},
-{
-"title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-"summary": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-"published": 1797507745
-},
-{
-"title": "Why it matters that 2026 will become UK's warmest year on record",
-"summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-"published": 1797507697
-},
-{
-"title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-"summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecu",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-"published": 1797506589
-},
-{
-"title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-"summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-"published": 1797506577
-},
-{
-"title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-"summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-"published": 1797506414
-},
-{
-"title": "Philippines' vice president removed from post",
-"summary": "The vice president of the Philippines has been removed from office after she was found guilty of amassing unexplained wealth.",
-"source": "Sky News",
-"link": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
-"published": 1797505680
-},
-{
-"title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-"summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe t",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-"published": 1797505240
-},
-{
-"title": "What's in the new Epstein bill and why is Trump trying to block it?",
-"summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-"published": 1797505160
-},
-{
-"title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-"summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-"published": 1797505094
-},
-{
-"title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-"summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-"published": 1797505082
-},
-{
-"title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-"summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-"published": 1797504900
-},
-{
-"title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-"summary": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-"published": 1797504548
-},
-{
-"title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-"summary": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-"published": 1797504089
-},
-{
-"title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-"summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of ",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-"published": 1797503895
-},
-{
-"title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-"summary": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-"published": 1797502974
-},
-{
-"title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-"summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-"published": 1797502953
-},
-{
-"title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-"summary": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-"published": 1797502838
-},
-{
-"title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-"summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-"published": 1797502368
-},
-{
-"title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-"summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-"published": 1797502211
-},
-{
-"title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-"summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-"published": 1797502049
-},
-{
-"title": "A company has been hacked and my data has been stolen - what should I do?",
-"summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-"published": 1797502036
-},
-{
-"title": "'Walking soccer' keeps athletes on the field into old age",
-"summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-"published": 1797501960
-},
-{
-"title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-"summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK’s prime minister, and the newly inaugurated US president, George W Bush, were caught on the hop by ",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-"published": 1797501610
-},
-{
-"title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
-"summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress. I found it so instantly and soporifically comfortable that I told everyone it was the best mattress I’d ever reviewed. It ultimately lost that cr",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
-"published": 1797501608
-},
-{
-"title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-"summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-"published": 1797501600
-},
-{
-"title": "How the head of the federal prison system is trying to fix a staffing crisis",
-"summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-"published": 1797501600
-},
-{
-"title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-"summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-"published": 1797501600
-},
-{
-"title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-"summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-"published": 1797501600
-},
-{
-"title": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
-"summary": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
-"published": 1797501575
-},
-{
-"title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-"summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comme",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-"published": 1797500709
-},
-{
-"title": "Nigeria hit by nationwide blackout after power grid collapse",
-"summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-"published": 1797500019
-},
-{
-"title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-"summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-"published": 1797499604
-},
-{
-"title": "Trump vetoes Epstein files bill: What happens next?",
-"summary": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-"published": 1797499375
-},
-{
-"title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
-"summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco , telling its investors that the bid “significantly undervalues” the cigarette maker. The FTSE 100 company, which owns Davidoff cigarettes and Blu vapes, said it was “willing to consider any furt",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
-"published": 1797499273
-},
-{
-"title": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls",
-"summary": "NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
-"published": 1797499214
-},
-{
-"title": "Morning news brief",
-"summary": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
-"source": "NPR",
-"link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
-"published": 1797499144
-},
-{
-"title": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
-"summary": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
-"published": 1797498441
-},
-{
-"title": "Philippine Senate votes to impeach VP Sara Duterte",
-"summary": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
-"published": 1797498256
-},
-{
-"title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
-"summary": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the Nancy Grace Roman space telescope are in fact multiple shots, stitched together by supercomputers into extremely high-resolution panorama",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-"published": 1797497755
-},
-{
-"title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-"summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways,",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-"published": 1797496561
-},
-{
-"title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-"summary": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-"published": 1797496506
-},
-{
-"title": "US House rejects $1.15 trillion defence bill for third time",
-"summary": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-"published": 1797496113
-},
-{
-"title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
-"summary": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
-"source": "Sky News",
-"link": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
-"published": 1797494700
-},
-{
-"title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-"summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-"published": 1797494328
-},
-{
-"title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
-"summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-"published": 1797493974
-},
-{
-"title": "2026 will be UK's hottest year on record",
-"summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-"published": 1797491545
-},
-{
-"title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-"summary": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The priceless vessels were “burned to ashes” in the strike, according to the historian and heritage expert Leonid Marushchak, wh",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-"published": 1797490807
-},
-{
-"title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-"summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-"published": 1797488525
-},
-{
-"title": "Former fighter pilot extradited from Australia to face charges in US",
-"summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-"source": "BBC News",
-"link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-"published": 1797487508
-},
-{
-"title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-"summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the o",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-"published": 1797487205
 }
 ]
