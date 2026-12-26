@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 27.96
+    "age_days": 29.03
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 26.96
+    "age_days": 28.03
    },
    "1d": {
     "view": 23,
@@ -108,7 +108,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 25.96
+    "age_days": 27.03
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 25.08
+    "age_days": 26.16
    },
    "1d": {
     "view": 46,
@@ -219,10 +219,10 @@
   "facts": "In 1868, New Zealand adopted a standard time 11 hours and 30 minutes ahead of GMT. While most global regions use whole hourly offsets from Coordinated Universal Time, others deviate by half or quarter hours. On November 2, 1868, New Zealand adopted a standard time based on longitude 172 degrees 30 minutes east, giving an 11 hour 30 minute offset. By 1929, the majority of countries adopted hourly zones, though countries like India and Myanmar kept a 30 minute offset. Nepal was the last country to adopt a standard offset, shifting slightly to UTC plus 05:45 in 1986. Also, parts of Western Australia and South Australia use UTC plus 08:45, a practice dating back to at least 1935. These regional variations developed because areas kept local offsets instead of strict hourly zones, explaining why some time zones change by 30 or 45 minutes.",
   "stats": {
    "latest": {
-    "view": 45,
+    "view": 46,
     "like": 1,
     "comment": 1,
-    "age_days": 24.67
+    "age_days": 25.74
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 24.54
+    "age_days": 25.62
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 24.29
+    "age_days": 25.36
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 23.79
+    "age_days": 24.87
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 23.67
+    "age_days": 24.74
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 22.79
+    "age_days": 23.87
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 22.67
+    "age_days": 23.74
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 21.79
+    "age_days": 22.87
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 21.67
+    "age_days": 22.74
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 20.79
+    "age_days": 21.87
    },
    "1d": {
     "view": 182,
@@ -731,9 +731,9 @@
    }
   },
   "retention": {
-   "views": 248,
-   "avg_pct": 69.2,
-   "avg_sec": 20
+   "views": 250,
+   "avg_pct": 73,
+   "avg_sec": 21
   }
  },
  {
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 20.67
+    "age_days": 21.74
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 19.79
+    "age_days": 20.87
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 19.67
+    "age_days": 20.74
    },
    "1d": {
     "view": 50,
@@ -929,10 +929,10 @@
   "facts": "The word soccer was actually invented in England in the 1880s. In 1863, England codified association football rules to separate it from rugby. British students coined the slang word soccer from associationer in the 1880s. As American football grew, the U.S. Added soccer to its official federation name in 1945. Britain later dropped the term, leaving America using England's original nickname.",
   "stats": {
    "latest": {
-    "view": 324,
+    "view": 325,
     "like": 3,
     "comment": 1,
-    "age_days": 18.79
+    "age_days": 19.87
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 18.67
+    "age_days": 19.74
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 17.79
+    "age_days": 18.87
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 17.67
+    "age_days": 18.74
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 16.79
+    "age_days": 17.87
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 16.67
+    "age_days": 17.74
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 15.79
+    "age_days": 16.87
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 98,
     "like": 1,
     "comment": 1,
-    "age_days": 15.67
+    "age_days": 16.74
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 14.79
+    "age_days": 15.87
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 14.67
+    "age_days": 15.74
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 13.79
+    "age_days": 14.87
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 13.67
+    "age_days": 14.74
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 12.79
+    "age_days": 13.87
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 12.67
+    "age_days": 13.74
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 11.79
+    "age_days": 12.87
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 11.67
+    "age_days": 12.74
    },
    "1d": {
     "view": 51,
@@ -1813,7 +1813,7 @@
     "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 10.79
+    "age_days": 11.87
    },
    "1d": {
     "view": 71,
@@ -1869,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 10.67
+    "age_days": 11.74
    },
    "1d": {
     "view": 9,
@@ -1925,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 9.79
+    "age_days": 10.87
    },
    "1d": {
     "view": 0,
@@ -1981,7 +1981,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 9.67
+    "age_days": 10.74
    },
    "1d": {
     "view": 0,
@@ -2038,7 +2038,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 8.79
+    "age_days": 9.87
    },
    "1d": {
     "view": 7,
@@ -2094,7 +2094,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 8.67
+    "age_days": 9.74
    },
    "1d": {
     "view": 6,
@@ -2150,7 +2150,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 7.79
+    "age_days": 8.87
    },
    "1d": {
     "view": 43,
@@ -2206,7 +2206,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 7.67
+    "age_days": 8.74
    },
    "1d": {
     "view": 20,
@@ -2262,7 +2262,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 6.79
+    "age_days": 7.87
    },
    "1d": {
     "view": 15,
@@ -2270,6 +2270,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 15,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
     "view": 15,
     "like": 0,
     "comment": 1
@@ -2313,7 +2318,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 6.67
+    "age_days": 7.74
    },
    "1d": {
     "view": 15,
@@ -2321,6 +2326,11 @@
     "comment": 1
    },
    "2d": {
+    "view": 15,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
     "view": 15,
     "like": 1,
     "comment": 1
@@ -2364,7 +2374,7 @@
     "view": 14,
     "like": 1,
     "comment": 1,
-    "age_days": 5.79
+    "age_days": 6.87
    },
    "1d": {
     "view": 14,
@@ -2415,7 +2425,7 @@
     "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 5.67
+    "age_days": 6.74
    },
    "1d": {
     "view": 13,
@@ -2467,7 +2477,7 @@
     "view": 20,
     "like": 1,
     "comment": 1,
-    "age_days": 4.79
+    "age_days": 5.87
    },
    "1d": {
     "view": 16,
@@ -2481,7 +2491,7 @@
    }
   },
   "retention": {
-   "views": 18,
+   "views": 19,
    "avg_pct": 49.9,
    "avg_sec": 11
   }
@@ -2515,10 +2525,10 @@
   "facts": "In 1907, a newspaper owner invented the ball drop just for publicity. But it started as a newspaper stunt. Here's what really happened. In 1907, publisher Adolph Ochs needed publicity. Why a ball? Because he copied a telegraph building's time ball. But the real twist comes next. The original ball was made of wood, iron, and light bulbs! That promo created the tradition where every New Year's Eve, a giant illuminated ball drops in New York.",
   "stats": {
    "latest": {
-    "view": 20,
+    "view": 21,
     "like": 0,
     "comment": 1,
-    "age_days": 4.67
+    "age_days": 5.74
    },
    "1d": {
     "view": 13,
@@ -2532,7 +2542,7 @@
    }
   },
   "retention": {
-   "views": 18,
+   "views": 20,
    "avg_pct": 44.6,
    "avg_sec": 12
   }
@@ -2569,7 +2579,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 3.79
+    "age_days": 4.87
    },
    "1d": {
     "view": 6,
@@ -2583,9 +2593,9 @@
    }
   },
   "retention": {
-   "views": 4,
-   "avg_pct": 8.9,
-   "avg_sec": 2
+   "views": 10,
+   "avg_pct": 29.3,
+   "avg_sec": 8
   }
  },
  {
@@ -2618,10 +2628,10 @@
   "facts": "Christmas was once completely banned by law in England. Yet the strict Puritans had laws forbidding the celebration. As Calvinists, they objected to the Christian feast during the English Interregnum. Why did that happen? Because unlike Catholics, they viewed the holiday as unbiblical. And that is why history changed how you celebrate today.",
   "stats": {
    "latest": {
-    "view": 10,
+    "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 3.67
+    "age_days": 4.74
    },
    "1d": {
     "view": 10,
@@ -2635,8 +2645,8 @@
    }
   },
   "retention": {
-   "views": 9,
-   "avg_pct": 54.3,
+   "views": 10,
+   "avg_pct": 56.3,
    "avg_sec": 11
   }
  },
@@ -2669,10 +2679,10 @@
   "facts": "A mother was arrested for leaving her baby outside in a stroller. Yet this practice is completely normal in Denmark. Here's why. People believe naps in fresh air bring health benefits. And that's not even the strangest part. In 1997, a Danish mother was arrested in New York for doing this. Her child was temporarily put into foster care.",
   "stats": {
    "latest": {
-    "view": 49,
+    "view": 50,
     "like": 0,
     "comment": 1,
-    "age_days": 2.79
+    "age_days": 3.87
    },
    "1d": {
     "view": 43,
@@ -2686,9 +2696,9 @@
    }
   },
   "retention": {
-   "views": 18,
-   "avg_pct": 38.5,
-   "avg_sec": 9
+   "views": 50,
+   "avg_pct": 33.5,
+   "avg_sec": 8
   }
  },
  {
@@ -2722,16 +2732,26 @@
   "facts": "Two entire months of Yule were celebrated by ancient Germanic peoples. Yet some scholars once thought the name meant wheel. Here is why. Jacob Grimm proposed it referred to completing a solar cycle at midwinter. But linguists found no clear connection to the Old English word for wheel. A more plausible etymology links Yule to entertainment and public celebration.",
   "stats": {
    "latest": {
-    "view": 34,
+    "view": 36,
     "like": 0,
     "comment": 1,
-    "age_days": 1.79
+    "age_days": 2.87
    },
    "1d": {
     "view": 34,
     "like": 0,
     "comment": 1
+   },
+   "2d": {
+    "view": 36,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 34,
+   "avg_pct": 86.9,
+   "avg_sec": 19
   }
  },
  {
@@ -2766,11 +2786,21 @@
   "facts": "Why do people in Japan eat fried chicken for Christmas? Yet in 1970, the holiday lacked local traditions. Here's why. Manager Takeshi Okawara marketed party barrels as a substitute for an American turkey dinner. KFC expanded the Kentucky Christmas campaign nationwide in 1974. Today, Christmas Eve sales account for nearly five percent of annual revenue.",
   "stats": {
    "latest": {
-    "view": 129,
+    "view": 296,
     "like": 0,
     "comment": 1,
-    "age_days": 0.79
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 296,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 85,
+   "avg_pct": 44,
+   "avg_sec": 9
   }
  },
  {
@@ -2801,6 +2831,45 @@
   "cover": "THE REAL RUDOLPH ORIGIN STORY",
   "cover_color": "green",
   "answer": "1823",
-  "facts": "Store executives initially rejected Rudolph because red noses implied chronic alcoholism. But store executives initially rejected the story. Here's what really happened. In 1939, Chicago retailer Montgomery Ward wanted to save money on holiday gifts. Why did bosses doubt it? Because back then, red noses implied chronic alcoholism. Then thick Lake Michigan fog sparked the ultimate fix. Montgomery Ward gave away 2.4 million copies."
+  "facts": "Store executives initially rejected Rudolph because red noses implied chronic alcoholism. But store executives initially rejected the story. Here's what really happened. In 1939, Chicago retailer Montgomery Ward wanted to save money on holiday gifts. Why did bosses doubt it? Because back then, red noses implied chronic alcoholism. Then thick Lake Michigan fog sparked the ultimate fix. Montgomery Ward gave away 2.4 million copies.",
+  "stats": {
+   "latest": {
+    "view": 9,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
+ },
+ {
+  "date": "2026-12-26T20:57",
+  "topic": "Why Do Spanish People Eat 12 Grapes at Midnight on New Year's Eve? 🍇",
+  "title": "Why Spain Eats Grapes at Midnight 🍇",
+  "video_id": "wubAB429QTc",
+  "publish_at": "2026-12-27T00:00:00Z",
+  "slot": "2026-12-27T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Twelve_Grapes",
+   "https://en.wikipedia.org/wiki/New_Year%27s_Eve"
+  ],
+  "hook": "In Spain, people eat a grape for every clock bell strike at midnight.",
+  "hook_score": 36.4,
+  "voice": "gemini:Despina",
+  "seconds": 29.2,
+  "demand": 385782,
+  "music": "Life of Riley",
+  "theme": "New Year customs",
+  "category": "explained",
+  "length": "short",
+  "words": 57,
+  "seasonal": false,
+  "question": "Guess: in what year was the grape tradition greatly popularized? 👇",
+  "rubric": "christmas",
+  "style": "drawn-v1",
+  "mood": "playful",
+  "cover": "12 MIDNIGHT GRAPES",
+  "cover_color": "purple",
+  "answer": "1909",
+  "facts": "In Spain, people eat a grape for every clock bell strike at midnight. Yet this custom dates back from at least 1895. Here's why. In December 1909, vine growers popularized it due to an excellent harvest. Alicantese growers wanted to encourage sales because of overproduction. Eating these grapes leads to a year of good luck and prosperity."
  }
 ]

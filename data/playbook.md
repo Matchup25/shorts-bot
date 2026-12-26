@@ -1,11 +1,13 @@
 # What works on World in a Shot
 
-Updated 2026-12-24, based on 132 videos.
+Updated 2026-12-26, based on 140 videos.
 
-- For news topics, select high-demand stories where YouTube demand views exceed 700,000, as these correlate with much higher relative performance.
-- For curiosity and World Explained series, focus on relatable everyday phenomena or surprising historical contexts regarding rules, rather than obscure biology.
-- Keep news titles direct and concrete, focusing on clear subjects like political figures, major companies, or prominent events.
-- For curiosity hooks, phrase the opening sentence around a direct counterintuitive fact or a clear explanation of a common paradox.
-- Avoid the doc-v1 style format for news content, as the data indicates a severe drop in performance metrics when this style is applied.
+- For World Explained (curiosity): Pick topics centered around popular sports rules, famous origins, and widespread cultural habits rather than obscure biology or niche nature facts.
+- For News: Prioritize humanized animal stories, major AI/tech breakthroughs, and high-stakes real-world disruptions over dry policy surveys, niche security news, or technical papers.
+- Title framing (Curiosity): Structure titles around direct 'Why [Subject] [Action]' questions about recognizable real-world rules or terms.
+- Title formatting: Use a single relevant emoji at the end of titles to stand out visually in short feeds.
+- Hook writing (Curiosity): Open immediately with a surprising direct comparison or counter-intuitive connection instead of repeating the title as a question.
+- Hook writing (News): Lead with the most tangible, high-stakes human outcome in sentence one (e.g. passengers turned away at airports, 500 people hunting a tiger).
+- Duration: Keep video scripts concise (around 20-30 seconds), avoiding long formats (50+ seconds) which suffer steep drop-offs in relative performance.
 
-Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Why Trump Renamed CA Forest After John Wayne 🌲
+Best so far: Why Taking Shirt Off Gets a Yellow Card 🟨; Puppy Dog Eyes Science: A Trick for Treats? 🐶; New Biological AI Discoveries by Anthropic
