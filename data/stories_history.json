@@ -1609,5 +1609,14 @@
   "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
   "headline": "A busy Nairobi roundabout hosts fifty different churches.",
   "media_id": "17975436495209586"
+ },
+ {
+  "slot": "2026-12-26T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-26T02:48+00:00",
+  "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+  "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+  "headline": "Floating drones use UV light to clear lake algae.",
+  "media_id": "18142283134646718"
  }
 ]
