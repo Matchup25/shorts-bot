@@ -901,7 +901,7 @@
         "view": 953,
         "like": 8,
         "comment": 2,
-        "age_days": 29.37
+        "age_days": 29.82
       },
       "1d": {
         "view": 921,
@@ -920,8 +920,8 @@
       }
     },
     "retention": {
-      "views": 953,
-      "avg_pct": 63.0,
+      "views": 874,
+      "avg_pct": 63.7,
       "avg_sec": 15
     }
   },
@@ -993,7 +993,7 @@
         "view": 182,
         "like": 2,
         "comment": 1,
-        "age_days": 29.12
+        "age_days": 29.57
       },
       "1d": {
         "view": 113,
@@ -1088,7 +1088,7 @@
         "view": 108,
         "like": 2,
         "comment": 1,
-        "age_days": 28.87
+        "age_days": 29.32
       },
       "1d": {
         "view": 83,
@@ -1170,7 +1170,7 @@
         "view": 326,
         "like": 0,
         "comment": 5,
-        "age_days": 28.37
+        "age_days": 28.82
       },
       "1d": {
         "view": 228,
@@ -1268,7 +1268,7 @@
         "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 28.12
+        "age_days": 28.57
       },
       "1d": {
         "view": 1,
@@ -1362,7 +1362,7 @@
         "view": 72,
         "like": 1,
         "comment": 1,
-        "age_days": 27.87
+        "age_days": 28.32
       },
       "1d": {
         "view": 48,
@@ -1453,7 +1453,7 @@
         "view": 749,
         "like": 1,
         "comment": 1,
-        "age_days": 27.37
+        "age_days": 27.82
       },
       "1d": {
         "view": 637,
@@ -1551,7 +1551,7 @@
         "view": 36,
         "like": 0,
         "comment": 1,
-        "age_days": 27.12
+        "age_days": 27.57
       },
       "1d": {
         "view": 35,
@@ -1640,7 +1640,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 26.87
+        "age_days": 27.32
       },
       "1d": {
         "view": 68,
@@ -1730,7 +1730,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 26.37
+        "age_days": 26.82
       },
       "1d": {
         "view": 81,
@@ -1824,7 +1824,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 26.12
+        "age_days": 26.57
       },
       "2d": {
         "view": 49,
@@ -1913,7 +1913,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 25.87
+        "age_days": 26.32
       },
       "2d": {
         "view": 96,
@@ -1982,7 +1982,7 @@
         "view": 81,
         "like": 0,
         "comment": 1,
-        "age_days": 25.37
+        "age_days": 25.82
       },
       "2d": {
         "view": 62,
@@ -2075,7 +2075,7 @@
         "view": 250,
         "like": 2,
         "comment": 3,
-        "age_days": 25.12
+        "age_days": 25.57
       },
       "1d": {
         "view": 207,
@@ -2174,7 +2174,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 23.24
+        "age_days": 23.7
       },
       "1d": {
         "view": 32,
@@ -2264,7 +2264,7 @@
         "view": 51,
         "like": 1,
         "comment": 1,
-        "age_days": 22.99
+        "age_days": 23.45
       },
       "1d": {
         "view": 47,
@@ -2354,7 +2354,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 22.87
+        "age_days": 23.33
       },
       "1d": {
         "view": 116,
@@ -2449,7 +2449,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 22.37
+        "age_days": 22.82
       },
       "1d": {
         "view": 33,
@@ -2545,7 +2545,7 @@
         "view": 24,
         "like": 1,
         "comment": 1,
-        "age_days": 22.12
+        "age_days": 22.57
       },
       "1d": {
         "view": 16,
@@ -2643,7 +2643,7 @@
         "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 21.87
+        "age_days": 22.32
       },
       "1d": {
         "view": 12,
@@ -2737,7 +2737,7 @@
         "view": 175,
         "like": 1,
         "comment": 1,
-        "age_days": 21.37
+        "age_days": 21.82
       },
       "1d": {
         "view": 85,
@@ -2836,7 +2836,7 @@
         "view": 56,
         "like": 0,
         "comment": 1,
-        "age_days": 21.12
+        "age_days": 21.57
       },
       "1d": {
         "view": 44,
@@ -2926,7 +2926,7 @@
         "view": 111,
         "like": 0,
         "comment": 1,
-        "age_days": 20.87
+        "age_days": 21.32
       },
       "1d": {
         "view": 66,
@@ -3020,7 +3020,7 @@
         "view": 220,
         "like": 0,
         "comment": 1,
-        "age_days": 20.37
+        "age_days": 20.83
       },
       "1d": {
         "view": 192,
@@ -3039,7 +3039,7 @@
       }
     },
     "retention": {
-      "views": 219,
+      "views": 220,
       "avg_pct": 57.8,
       "avg_sec": 12
     }
@@ -3119,7 +3119,7 @@
         "view": 115,
         "like": 0,
         "comment": 1,
-        "age_days": 20.12
+        "age_days": 20.57
       },
       "1d": {
         "view": 93,
@@ -3217,7 +3217,7 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 19.87
+        "age_days": 20.32
       },
       "1d": {
         "view": 14,
@@ -3315,7 +3315,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 19.37
+        "age_days": 19.82
       },
       "1d": {
         "view": 43,
@@ -3414,7 +3414,7 @@
         "view": 944,
         "like": 26,
         "comment": 7,
-        "age_days": 19.12
+        "age_days": 19.57
       },
       "1d": {
         "view": 543,
@@ -3509,7 +3509,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 18.87
+        "age_days": 19.32
       },
       "1d": {
         "view": 17,
@@ -3607,7 +3607,7 @@
         "view": 108,
         "like": 0,
         "comment": 1,
-        "age_days": 18.37
+        "age_days": 18.82
       },
       "1d": {
         "view": 67,
@@ -3705,7 +3705,7 @@
         "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 18.12
+        "age_days": 18.57
       },
       "1d": {
         "view": 37,
@@ -3804,7 +3804,7 @@
         "view": 72,
         "like": 1,
         "comment": 1,
-        "age_days": 17.87
+        "age_days": 18.32
       },
       "1d": {
         "view": 68,
@@ -3900,7 +3900,7 @@
         "view": 21,
         "like": 0,
         "comment": 1,
-        "age_days": 17.37
+        "age_days": 17.82
       },
       "1d": {
         "view": 13,
@@ -4000,7 +4000,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 17.12
+        "age_days": 17.57
       },
       "1d": {
         "view": 13,
@@ -4091,7 +4091,7 @@
         "view": 66,
         "like": 0,
         "comment": 1,
-        "age_days": 16.87
+        "age_days": 17.32
       },
       "1d": {
         "view": 57,
@@ -4186,7 +4186,7 @@
         "view": 29,
         "like": 0,
         "comment": 1,
-        "age_days": 16.37
+        "age_days": 16.82
       },
       "1d": {
         "view": 30,
@@ -4285,7 +4285,7 @@
         "view": 92,
         "like": 0,
         "comment": 1,
-        "age_days": 16.12
+        "age_days": 16.57
       },
       "1d": {
         "view": 52,
@@ -4380,7 +4380,7 @@
         "view": 173,
         "like": 0,
         "comment": 1,
-        "age_days": 15.87
+        "age_days": 16.32
       },
       "1d": {
         "view": 139,
@@ -4475,7 +4475,7 @@
         "view": 444,
         "like": 2,
         "comment": 1,
-        "age_days": 15.37
+        "age_days": 15.82
       },
       "1d": {
         "view": 321,
@@ -4574,7 +4574,7 @@
         "view": 153,
         "like": 0,
         "comment": 1,
-        "age_days": 15.12
+        "age_days": 15.57
       },
       "1d": {
         "view": 103,
@@ -4669,7 +4669,7 @@
         "view": 62,
         "like": 0,
         "comment": 1,
-        "age_days": 14.87
+        "age_days": 15.32
       },
       "1d": {
         "view": 61,
@@ -4764,7 +4764,7 @@
         "view": 28,
         "like": 0,
         "comment": 1,
-        "age_days": 14.37
+        "age_days": 14.82
       },
       "1d": {
         "view": 24,
@@ -4863,7 +4863,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 14.12
+        "age_days": 14.57
       },
       "1d": {
         "view": 35,
@@ -4943,7 +4943,7 @@
         "view": 19,
         "like": 0,
         "comment": 1,
-        "age_days": 13.87
+        "age_days": 14.32
       },
       "1d": {
         "view": 12,
@@ -5030,7 +5030,7 @@
         "view": 53,
         "like": 0,
         "comment": 1,
-        "age_days": 13.37
+        "age_days": 13.82
       },
       "1d": {
         "view": 41,
@@ -5049,7 +5049,7 @@
       }
     },
     "retention": {
-      "views": 52,
+      "views": 53,
       "avg_pct": 42.1,
       "avg_sec": 8
     }
@@ -5122,7 +5122,7 @@
         "view": 50,
         "like": 0,
         "comment": 0,
-        "age_days": 13.12
+        "age_days": 13.57
       },
       "1d": {
         "view": 46,
@@ -5213,7 +5213,7 @@
         "view": 185,
         "like": 2,
         "comment": 1,
-        "age_days": 12.87
+        "age_days": 13.32
       },
       "1d": {
         "view": 134,
@@ -5232,8 +5232,8 @@
       }
     },
     "retention": {
-      "views": 180,
-      "avg_pct": 157.5,
+      "views": 185,
+      "avg_pct": 155.4,
       "avg_sec": 31
     }
   },
@@ -5312,7 +5312,7 @@
         "view": 261,
         "like": 0,
         "comment": 1,
-        "age_days": 12.37
+        "age_days": 12.82
       },
       "1d": {
         "view": 255,
@@ -5411,7 +5411,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 12.12
+        "age_days": 12.57
       },
       "1d": {
         "view": 25,
@@ -5510,7 +5510,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 11.87
+        "age_days": 12.32
       },
       "1d": {
         "view": 75,
@@ -5605,7 +5605,7 @@
         "view": 173,
         "like": 0,
         "comment": 1,
-        "age_days": 11.37
+        "age_days": 11.82
       },
       "1d": {
         "view": 151,
@@ -5704,7 +5704,7 @@
         "view": 105,
         "like": 0,
         "comment": 1,
-        "age_days": 11.12
+        "age_days": 11.57
       },
       "1d": {
         "view": 91,
@@ -5804,7 +5804,7 @@
         "view": 31,
         "like": 1,
         "comment": 1,
-        "age_days": 10.87
+        "age_days": 11.32
       },
       "1d": {
         "view": 29,
@@ -5900,7 +5900,7 @@
         "view": 43,
         "like": 1,
         "comment": 1,
-        "age_days": 10.37
+        "age_days": 10.82
       },
       "1d": {
         "view": 33,
@@ -6000,7 +6000,7 @@
         "view": 23,
         "like": 1,
         "comment": 1,
-        "age_days": 10.12
+        "age_days": 10.57
       },
       "1d": {
         "view": 22,
@@ -6100,7 +6100,7 @@
         "view": 46,
         "like": 0,
         "comment": 1,
-        "age_days": 9.87
+        "age_days": 10.32
       },
       "1d": {
         "view": 43,
@@ -6119,7 +6119,7 @@
       }
     },
     "retention": {
-      "views": 45,
+      "views": 46,
       "avg_pct": 72.9,
       "avg_sec": 20
     }
@@ -6200,7 +6200,7 @@
         "view": 16,
         "like": 1,
         "comment": 1,
-        "age_days": 9.37
+        "age_days": 9.82
       },
       "1d": {
         "view": 20,
@@ -6300,7 +6300,7 @@
         "view": 4,
         "like": 0,
         "comment": 1,
-        "age_days": 9.12
+        "age_days": 9.57
       },
       "1d": {
         "view": 3,
@@ -6396,7 +6396,7 @@
         "view": 8,
         "like": 0,
         "comment": 1,
-        "age_days": 8.37
+        "age_days": 8.82
       },
       "1d": {
         "view": 6,
@@ -6496,7 +6496,7 @@
         "view": 13,
         "like": 0,
         "comment": 1,
-        "age_days": 8.12
+        "age_days": 8.57
       },
       "1d": {
         "view": 17,
@@ -6596,7 +6596,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 8.32
       },
       "1d": {
         "view": 15,
@@ -6693,7 +6693,7 @@
         "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 7.37
+        "age_days": 7.82
       },
       "1d": {
         "view": 8,
@@ -6793,7 +6793,7 @@
         "view": 43,
         "like": 0,
         "comment": 1,
-        "age_days": 7.12
+        "age_days": 7.57
       },
       "1d": {
         "view": 35,
@@ -6812,7 +6812,7 @@
       }
     },
     "retention": {
-      "views": 42,
+      "views": 43,
       "avg_pct": 95.2,
       "avg_sec": 27
     }
@@ -6889,7 +6889,7 @@
         "view": 105,
         "like": 1,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 7.32
       },
       "1d": {
         "view": 80,
@@ -6900,12 +6900,17 @@
         "view": 99,
         "like": 1,
         "comment": 1
+      },
+      "7d": {
+        "view": 105,
+        "like": 1,
+        "comment": 1
       }
     },
     "retention": {
-      "views": 103,
-      "avg_pct": 62.3,
-      "avg_sec": 14
+      "views": 104,
+      "avg_pct": 60.6,
+      "avg_sec": 13
     }
   },
   {
@@ -6980,7 +6985,7 @@
         "view": 20,
         "like": 0,
         "comment": 1,
-        "age_days": 6.37
+        "age_days": 6.82
       },
       "1d": {
         "view": 18,
@@ -7075,7 +7080,7 @@
         "view": 275,
         "like": 5,
         "comment": 1,
-        "age_days": 6.12
+        "age_days": 6.57
       },
       "1d": {
         "view": 241,
@@ -7155,10 +7160,10 @@
     "style": "doc-v1",
     "stats": {
       "latest": {
-        "view": 352,
+        "view": 354,
         "like": 2,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 6.32
       },
       "1d": {
         "view": 201,
@@ -7172,9 +7177,9 @@
       }
     },
     "retention": {
-      "views": 327,
-      "avg_pct": 83.4,
-      "avg_sec": 16
+      "views": 337,
+      "avg_pct": 86.0,
+      "avg_sec": 17
     }
   },
   {
@@ -7249,7 +7254,7 @@
         "view": 78,
         "like": 0,
         "comment": 0,
-        "age_days": 5.37
+        "age_days": 5.82
       },
       "1d": {
         "view": 64,
@@ -7263,7 +7268,7 @@
       }
     },
     "retention": {
-      "views": 74,
+      "views": 75,
       "avg_pct": 82.0,
       "avg_sec": 19
     }
@@ -7344,7 +7349,7 @@
         "view": 7,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.57
       },
       "1d": {
         "view": 7,
@@ -7441,7 +7446,7 @@
         "view": 36,
         "like": 2,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.32
       },
       "1d": {
         "view": 35,
@@ -7455,7 +7460,7 @@
       }
     },
     "retention": {
-      "views": 35,
+      "views": 36,
       "avg_pct": 165.5,
       "avg_sec": 34
     }
@@ -7529,10 +7534,10 @@
     "style": "doc-v1",
     "stats": {
       "latest": {
-        "view": 145,
+        "view": 146,
         "like": 2,
         "comment": 1,
-        "age_days": 4.37
+        "age_days": 4.82
       },
       "1d": {
         "view": 90,
@@ -7546,8 +7551,8 @@
       }
     },
     "retention": {
-      "views": 137,
-      "avg_pct": 60.2,
+      "views": 144,
+      "avg_pct": 58.9,
       "avg_sec": 15
     }
   },
@@ -7627,7 +7632,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.57
       },
       "1d": {
         "view": 12,
@@ -7641,7 +7646,7 @@
       }
     },
     "retention": {
-      "views": 14,
+      "views": 15,
       "avg_pct": 106.8,
       "avg_sec": 20
     }
@@ -7718,7 +7723,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.32
       },
       "1d": {
         "view": 16,
@@ -7803,10 +7808,10 @@
     "style": "doc-v1",
     "stats": {
       "latest": {
-        "view": 8,
+        "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 3.37
+        "age_days": 3.82
       },
       "1d": {
         "view": 2,
@@ -7820,9 +7825,9 @@
       }
     },
     "retention": {
-      "views": 2,
-      "avg_pct": 0,
-      "avg_sec": 0
+      "views": 7,
+      "avg_pct": 412.0,
+      "avg_sec": 82
     }
   },
   {
@@ -7886,7 +7891,7 @@
         "view": 8,
         "like": 0,
         "comment": 1,
-        "age_days": 3.12
+        "age_days": 3.57
       },
       "1d": {
         "view": 6,
@@ -7900,7 +7905,7 @@
       }
     },
     "retention": {
-      "views": 5,
+      "views": 8,
       "avg_pct": 0,
       "avg_sec": 0
     }
@@ -7977,7 +7982,7 @@
         "view": 66,
         "like": 1,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.32
       },
       "1d": {
         "view": 58,
@@ -7991,9 +7996,9 @@
       }
     },
     "retention": {
-      "views": 43,
-      "avg_pct": 107.6,
-      "avg_sec": 19
+      "views": 61,
+      "avg_pct": 93.3,
+      "avg_sec": 16
     }
   },
   {
@@ -8073,7 +8078,7 @@
         "view": 25,
         "like": 0,
         "comment": 1,
-        "age_days": 2.37
+        "age_days": 2.82
       },
       "1d": {
         "view": 22,
@@ -8087,9 +8092,9 @@
       }
     },
     "retention": {
-      "views": 3,
-      "avg_pct": 0,
-      "avg_sec": 0
+      "views": 21,
+      "avg_pct": 22.8,
+      "avg_sec": 5
     }
   },
   {
@@ -8166,7 +8171,7 @@
         "view": 24,
         "like": 0,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 2.57
       },
       "1d": {
         "view": 18,
@@ -8178,6 +8183,11 @@
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 15,
+      "avg_pct": 120.8,
+      "avg_sec": 21
     }
   },
   {
@@ -8255,16 +8265,26 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 21,
+        "view": 22,
         "like": 0,
         "comment": 1,
-        "age_days": 1.87
+        "age_days": 2.32
       },
       "1d": {
         "view": 21,
         "like": 0,
         "comment": 1
+      },
+      "2d": {
+        "view": 22,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 18,
+      "avg_pct": 36.1,
+      "avg_sec": 7
     }
   },
   {
@@ -8338,16 +8358,21 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 34,
+        "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 1.37
+        "age_days": 1.82
       },
       "1d": {
         "view": 35,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 12,
+      "avg_pct": 22.1,
+      "avg_sec": 6
     }
   },
   {
@@ -8425,10 +8450,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 13,
+        "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.57
       },
       "1d": {
         "view": 13,
@@ -8516,7 +8541,12 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 0.87
+        "age_days": 1.32
+      },
+      "1d": {
+        "view": 15,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -8592,10 +8622,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 39,
+        "view": 75,
         "like": 0,
-        "comment": 1,
-        "age_days": 0.37
+        "comment": 2,
+        "age_days": 0.82
       }
     }
   },
@@ -8674,10 +8704,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 1,
+        "view": 13,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.57
       }
     }
   },
@@ -8708,6 +8738,84 @@
     "mood": "wonder",
     "cover": "SNOW IN SUMMER",
     "cover_color": "pink",
+    "style": "drawn-v1",
+    "stats": {
+      "latest": {
+        "view": 3,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.32
+      }
+    }
+  },
+  {
+    "date": "2026-12-26T01:50",
+    "title": "Christmas Snow in Australia's Summer?",
+    "links": [
+      "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
+    ],
+    "video_id": "p59CepSgxFI",
+    "publish_at": "2026-12-26T06:00:00Z",
+    "slot": "2026-12-26T06:00:00Z",
+    "category": "nature",
+    "hook": "Temperatures plunged fifteen degrees below average as snow hit Australia on Christmas.",
+    "words": 67,
+    "seconds": 26.2,
+    "demand": {
+      "query": "australia summer snow",
+      "videos": 10,
+      "views": 504128,
+      "top": 316450
+    },
+    "editor_rank": 1,
+    "contest": {
+      "titles": [
+        [
+          27.0,
+          "Christmas snow in Australia's summer?"
+        ],
+        [
+          26.0,
+          "Australia summer snow shocks mainland ❄️"
+        ],
+        [
+          25.5,
+          "Rare Christmas snow hits Australia in summer"
+        ],
+        [
+          25.0,
+          "Australia Just Got Rare Christmas Snow in Summer ❄️"
+        ],
+        [
+          24.5,
+          "Australia summer snow: Rare Christmas event"
+        ],
+        [
+          24.5,
+          "Australia summer snow brings freezing weather"
+        ]
+      ],
+      "hooks": [
+        [
+          28.47,
+          "Temperatures plunged fifteen degrees below average as snow hit Australia on Christmas."
+        ],
+        [
+          27.63,
+          "Sub-zero temperatures brought rare Christmas snow to mainland Australia in summer."
+        ],
+        [
+          26.58,
+          "Mainland Australia just saw rare Christmas snow right in the middle of summer."
+        ]
+      ]
+    },
+    "hook_score": 49.2,
+    "voice": "gemini:Despina",
+    "music": "Nouvelle Noel",
+    "mood": "wonder",
+    "cover": "CHRISTMAS SNOW?",
+    "cover_color": "green",
     "style": "drawn-v1"
   }
 ]
