@@ -1636,5 +1636,14 @@
   "link": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
   "headline": "Thieves stole 30,000 bottles from a high-end winery.",
   "media_id": "18440856562144045"
+ },
+ {
+  "slot": "2026-12-26T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-26T17:48+00:00",
+  "title": "How one family went from auto shop owners to environmental campaigners",
+  "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+  "headline": "Auto shop owners became fierce environmental water campaigners.",
+  "media_id": "17951148501371610"
  }
 ]
