@@ -21,7 +21,7 @@
     "view": 348,
     "like": 6,
     "comment": 1,
-    "age_days": 29.03
+    "age_days": 30.0
    },
    "2d": {
     "view": 348,
@@ -62,7 +62,7 @@
     "view": 24,
     "like": 0,
     "comment": 1,
-    "age_days": 28.03
+    "age_days": 29.0
    },
    "1d": {
     "view": 23,
@@ -105,10 +105,10 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 15,
+    "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 27.03
+    "age_days": 28.0
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 26.16
+    "age_days": 27.12
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 46,
     "like": 1,
     "comment": 1,
-    "age_days": 25.74
+    "age_days": 26.71
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 25.62
+    "age_days": 26.59
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 25.36
+    "age_days": 26.33
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 24.87
+    "age_days": 25.83
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 24.74
+    "age_days": 25.71
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 73,
     "like": 1,
     "comment": 1,
-    "age_days": 23.87
+    "age_days": 24.83
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 23.74
+    "age_days": 24.71
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 22.87
+    "age_days": 23.83
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 22.74
+    "age_days": 23.71
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 21.87
+    "age_days": 22.83
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 21.74
+    "age_days": 22.71
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 20.87
+    "age_days": 21.83
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 20.74
+    "age_days": 21.71
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 325,
     "like": 3,
     "comment": 1,
-    "age_days": 19.87
+    "age_days": 20.83
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 19.74
+    "age_days": 20.71
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 18.87
+    "age_days": 19.83
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 18.74
+    "age_days": 19.71
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 17.87
+    "age_days": 18.83
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 17.74
+    "age_days": 18.71
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 16.87
+    "age_days": 17.83
    },
    "1d": {
     "view": 140,
@@ -1312,10 +1312,10 @@
   "facts": "Football's first rules didn't even mention goalkeepers at all. Yet the first rules made no special provision for goalkeepers. Here's why. In 1871, the FA introduced the position to protect the goal. Why does that matter? Because handling the ball was later restricted to the penalty area. And that is not even the strangest part. They are the only compulsory position. So distinct kits ensure referees instantly spot who can use their hands.",
   "stats": {
    "latest": {
-    "view": 98,
+    "view": 99,
     "like": 1,
     "comment": 1,
-    "age_days": 16.74
+    "age_days": 17.71
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 15.87
+    "age_days": 16.83
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 15.74
+    "age_days": 16.71
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 14.87
+    "age_days": 15.83
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 14.74
+    "age_days": 15.71
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 13.87
+    "age_days": 14.83
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 13.74
+    "age_days": 14.71
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 12.87
+    "age_days": 13.83
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 12.74
+    "age_days": 13.71
    },
    "1d": {
     "view": 51,
@@ -1813,7 +1813,7 @@
     "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 11.87
+    "age_days": 12.83
    },
    "1d": {
     "view": 71,
@@ -1869,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 11.74
+    "age_days": 12.71
    },
    "1d": {
     "view": 9,
@@ -1925,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 10.87
+    "age_days": 11.83
    },
    "1d": {
     "view": 0,
@@ -1981,7 +1981,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 10.74
+    "age_days": 11.71
    },
    "1d": {
     "view": 0,
@@ -2038,7 +2038,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 9.87
+    "age_days": 10.83
    },
    "1d": {
     "view": 7,
@@ -2094,7 +2094,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 9.74
+    "age_days": 10.71
    },
    "1d": {
     "view": 6,
@@ -2150,7 +2150,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 8.87
+    "age_days": 9.83
    },
    "1d": {
     "view": 43,
@@ -2206,7 +2206,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 8.74
+    "age_days": 9.71
    },
    "1d": {
     "view": 20,
@@ -2262,7 +2262,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 7.87
+    "age_days": 8.83
    },
    "1d": {
     "view": 15,
@@ -2318,7 +2318,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 7.74
+    "age_days": 8.71
    },
    "1d": {
     "view": 15,
@@ -2371,10 +2371,10 @@
   "facts": "Did you know your muscles are stronger during lengthening contractions? Yet muscles suffer greater damage when overloaded. Here's why. Chemical energy of fat or glucose is consumed during eccentric work. Why does that matter? Because muscles are approximately forty percent stronger during eccentric contractions. And that's not even the strangest part. Myofilaments slide past each other the opposite way.",
   "stats": {
    "latest": {
-    "view": 14,
+    "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 6.87
+    "age_days": 7.83
    },
    "1d": {
     "view": 14,
@@ -2383,6 +2383,11 @@
    },
    "2d": {
     "view": 14,
+    "like": 1,
+    "comment": 1
+   },
+   "7d": {
+    "view": 15,
     "like": 1,
     "comment": 1
    }
@@ -2422,10 +2427,10 @@
   "facts": "Males fuse directly into females in extreme deep-sea sexual parasitism. Yet females can be an order of magnitude larger than males. Here's why. Why does that matter? Because males lack pelvic fins and rely on this attachment. And that's not even the strangest part. Male Photocorynus spiniceps measure just 6.2 to 7.3 millimeters. This extreme sexual dimorphism originated during the Eocene epoch.",
   "stats": {
    "latest": {
-    "view": 14,
+    "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 6.74
+    "age_days": 7.71
    },
    "1d": {
     "view": 13,
@@ -2434,6 +2439,11 @@
    },
    "2d": {
     "view": 13,
+    "like": 0,
+    "comment": 1
+   },
+   "7d": {
+    "view": 15,
     "like": 0,
     "comment": 1
    }
@@ -2474,10 +2484,10 @@
   "facts": "A clever marketing trick made Japan eat KFC for Christmas. Yet this massive holiday custom started because of a clever marketing trick. Here's why. In 1970, store manager Takeshi Okawara marketed party barrels as a substitute for turkey. Why did it work? Because Christmas lacked widespread traditions in the country back then. By 1974, the Kentucky for Christmas campaign launched nationwide across the entire region.",
   "stats": {
    "latest": {
-    "view": 20,
+    "view": 21,
     "like": 1,
     "comment": 1,
-    "age_days": 5.87
+    "age_days": 6.83
    },
    "1d": {
     "view": 16,
@@ -2528,7 +2538,7 @@
     "view": 21,
     "like": 0,
     "comment": 1,
-    "age_days": 5.74
+    "age_days": 6.71
    },
    "1d": {
     "view": 13,
@@ -2579,7 +2589,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 4.87
+    "age_days": 5.83
    },
    "1d": {
     "view": 6,
@@ -2631,7 +2641,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 4.74
+    "age_days": 5.71
    },
    "1d": {
     "view": 10,
@@ -2679,10 +2689,10 @@
   "facts": "A mother was arrested for leaving her baby outside in a stroller. Yet this practice is completely normal in Denmark. Here's why. People believe naps in fresh air bring health benefits. And that's not even the strangest part. In 1997, a Danish mother was arrested in New York for doing this. Her child was temporarily put into foster care.",
   "stats": {
    "latest": {
-    "view": 50,
+    "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 3.87
+    "age_days": 4.83
    },
    "1d": {
     "view": 43,
@@ -2732,10 +2742,10 @@
   "facts": "Two entire months of Yule were celebrated by ancient Germanic peoples. Yet some scholars once thought the name meant wheel. Here is why. Jacob Grimm proposed it referred to completing a solar cycle at midwinter. But linguists found no clear connection to the Old English word for wheel. A more plausible etymology links Yule to entertainment and public celebration.",
   "stats": {
    "latest": {
-    "view": 36,
+    "view": 37,
     "like": 0,
     "comment": 1,
-    "age_days": 2.87
+    "age_days": 3.83
    },
    "1d": {
     "view": 34,
@@ -2786,13 +2796,18 @@
   "facts": "Why do people in Japan eat fried chicken for Christmas? Yet in 1970, the holiday lacked local traditions. Here's why. Manager Takeshi Okawara marketed party barrels as a substitute for an American turkey dinner. KFC expanded the Kentucky Christmas campaign nationwide in 1974. Today, Christmas Eve sales account for nearly five percent of annual revenue.",
   "stats": {
    "latest": {
-    "view": 296,
+    "view": 317,
     "like": 0,
     "comment": 1,
-    "age_days": 1.87
+    "age_days": 2.83
    },
    "1d": {
     "view": 296,
+    "like": 0,
+    "comment": 1
+   },
+   "2d": {
+    "view": 317,
     "like": 0,
     "comment": 1
    }
@@ -2834,10 +2849,15 @@
   "facts": "Store executives initially rejected Rudolph because red noses implied chronic alcoholism. But store executives initially rejected the story. Here's what really happened. In 1939, Chicago retailer Montgomery Ward wanted to save money on holiday gifts. Why did bosses doubt it? Because back then, red noses implied chronic alcoholism. Then thick Lake Michigan fog sparked the ultimate fix. Montgomery Ward gave away 2.4 million copies.",
   "stats": {
    "latest": {
-    "view": 9,
+    "view": 11,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 1.83
+   },
+   "1d": {
+    "view": 11,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -2870,6 +2890,44 @@
   "cover": "12 MIDNIGHT GRAPES",
   "cover_color": "purple",
   "answer": "1909",
-  "facts": "In Spain, people eat a grape for every clock bell strike at midnight. Yet this custom dates back from at least 1895. Here's why. In December 1909, vine growers popularized it due to an excellent harvest. Alicantese growers wanted to encourage sales because of overproduction. Eating these grapes leads to a year of good luck and prosperity."
+  "facts": "In Spain, people eat a grape for every clock bell strike at midnight. Yet this custom dates back from at least 1895. Here's why. In December 1909, vine growers popularized it due to an excellent harvest. Alicantese growers wanted to encourage sales because of overproduction. Eating these grapes leads to a year of good luck and prosperity.",
+  "stats": {
+   "latest": {
+    "view": 11,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.83
+   }
+  }
+ },
+ {
+  "date": "2026-12-27T20:03",
+  "topic": "Why Astronauts Don't Use Pencils in Space ✏️",
+  "title": "Why Pencils Are Banned in Space",
+  "video_id": "G91qDogsnsk",
+  "publish_at": "2026-12-28T00:00:00Z",
+  "slot": "2026-12-28T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Space_Pen"
+  ],
+  "hook": "One million dollars was spent to replace simple pencils in space.",
+  "hook_score": 49.2,
+  "voice": "gemini:Despina",
+  "seconds": 23.6,
+  "demand": 69234176,
+  "music": "Fretless",
+  "theme": "space missions",
+  "category": "explained",
+  "length": "short",
+  "words": 58,
+  "seasonal": false,
+  "question": "Guess: how much did Paul Fisher's ink development cost in dollars? 👇",
+  "rubric": "space",
+  "style": "drawn-v1",
+  "mood": "mystery",
+  "cover": "1 MILLION DOLLARS",
+  "cover_color": "teal",
+  "answer": "1 million dollars",
+  "facts": "One million dollars was spent to replace simple pencils in space. Yet pencils were used on early space missions. Here's why. Broken graphite dust and wood create substantial dangers to electronics. Paul Fisher spent one million dollars inventing pressurized ink. In nineteen sixty-nine, Soviet cosmonauts purchased one hundred units. That is why astronauts avoid pencils in zero gravity."
  }
 ]
