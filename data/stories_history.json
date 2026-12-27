@@ -1672,5 +1672,14 @@
   "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
   "headline": "UK records one of its warmest Christmases in history.",
   "media_id": "18098578541285310"
+ },
+ {
+  "slot": "2026-12-27T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-27T11:48+00:00",
+  "title": "Beavers and their baby create new wetland habitat",
+  "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+  "headline": "A Beaver Family Created a New Wetland Habitat",
+  "media_id": "17904045771398971"
  }
 ]
