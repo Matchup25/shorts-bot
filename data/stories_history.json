@@ -1753,5 +1753,14 @@
   "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
   "headline": "AI-inspired impossible cakes baffle bakers",
   "media_id": "18105507824691148"
+ },
+ {
+  "slot": "2026-12-28T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-28T20:48+00:00",
+  "title": "'Fireball' meteor shower to end the year and start 2027",
+  "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+  "headline": "A meteor shower will light the sky into 2027",
+  "media_id": "18146022388715209"
  }
 ]
