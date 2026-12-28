@@ -105,10 +105,10 @@
   "music": "Destiny",
   "stats": {
    "latest": {
-    "view": 16,
+    "view": 17,
     "like": 0,
     "comment": 1,
-    "age_days": 28.0
+    "age_days": 29.03
    },
    "1d": {
     "view": 4,
@@ -168,7 +168,7 @@
     "view": 95,
     "like": 12,
     "comment": 1,
-    "age_days": 27.12
+    "age_days": 28.16
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 46,
     "like": 1,
     "comment": 1,
-    "age_days": 26.71
+    "age_days": 27.74
    },
    "1d": {
     "view": 34,
@@ -241,9 +241,9 @@
    }
   },
   "retention": {
-   "views": 45,
-   "avg_pct": 41.3,
-   "avg_sec": 26
+   "views": 46,
+   "avg_pct": 39.3,
+   "avg_sec": 25
   }
  },
  {
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 26.59
+    "age_days": 27.62
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 26.33
+    "age_days": 27.36
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 25.83
+    "age_days": 26.87
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 25.71
+    "age_days": 26.74
    },
    "1d": {
     "view": 98,
@@ -490,10 +490,10 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 73,
+    "view": 74,
     "like": 1,
     "comment": 1,
-    "age_days": 24.83
+    "age_days": 25.87
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 24.71
+    "age_days": 25.74
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 23.83
+    "age_days": 24.87
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 23.71
+    "age_days": 24.74
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 22.83
+    "age_days": 23.87
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 22.71
+    "age_days": 23.74
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 21.83
+    "age_days": 22.87
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 21.71
+    "age_days": 22.74
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 325,
     "like": 3,
     "comment": 1,
-    "age_days": 20.83
+    "age_days": 21.87
    },
    "1d": {
     "view": 298,
@@ -951,7 +951,7 @@
    }
   },
   "retention": {
-   "views": 324,
+   "views": 325,
    "avg_pct": 67.6,
    "avg_sec": 20
   }
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 20.71
+    "age_days": 21.74
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 19.83
+    "age_days": 20.87
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 19.71
+    "age_days": 20.74
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 18.83
+    "age_days": 19.87
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 18.71
+    "age_days": 19.74
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 17.83
+    "age_days": 18.87
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 99,
     "like": 1,
     "comment": 1,
-    "age_days": 17.71
+    "age_days": 18.74
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 16.83
+    "age_days": 17.87
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 16.71
+    "age_days": 17.74
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 15.83
+    "age_days": 16.87
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 15.71
+    "age_days": 16.74
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 14.83
+    "age_days": 15.87
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 14.71
+    "age_days": 15.74
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 13.83
+    "age_days": 14.87
    },
    "1d": {
     "view": 219,
@@ -1754,10 +1754,10 @@
   "facts": "Flamingos actually hatch grey, not pink. Yet adults range from light pink to bright red. Here's why. They get their colour from beta-carotene obtained from food. Liver enzymes break down these carotenoids into pigments. A pale flamingo is usually malnourished, bringing back our grey chicks.",
   "stats": {
    "latest": {
-    "view": 51,
+    "view": 52,
     "like": 0,
     "comment": 1,
-    "age_days": 13.71
+    "age_days": 14.74
    },
    "1d": {
     "view": 51,
@@ -1813,7 +1813,7 @@
     "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 12.83
+    "age_days": 13.87
    },
    "1d": {
     "view": 71,
@@ -1869,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 12.71
+    "age_days": 13.74
    },
    "1d": {
     "view": 9,
@@ -1925,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 11.83
+    "age_days": 12.87
    },
    "1d": {
     "view": 0,
@@ -1981,7 +1981,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 11.71
+    "age_days": 12.74
    },
    "1d": {
     "view": 0,
@@ -2038,7 +2038,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 10.83
+    "age_days": 11.87
    },
    "1d": {
     "view": 7,
@@ -2094,7 +2094,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 10.71
+    "age_days": 11.74
    },
    "1d": {
     "view": 6,
@@ -2150,7 +2150,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 9.83
+    "age_days": 10.87
    },
    "1d": {
     "view": 43,
@@ -2206,7 +2206,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 9.71
+    "age_days": 10.74
    },
    "1d": {
     "view": 20,
@@ -2262,7 +2262,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 8.83
+    "age_days": 9.87
    },
    "1d": {
     "view": 15,
@@ -2318,7 +2318,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 8.71
+    "age_days": 9.74
    },
    "1d": {
     "view": 15,
@@ -2374,7 +2374,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 7.83
+    "age_days": 8.87
    },
    "1d": {
     "view": 14,
@@ -2393,7 +2393,7 @@
    }
   },
   "retention": {
-   "views": 14,
+   "views": 15,
    "avg_pct": 58.2,
    "avg_sec": 13
   }
@@ -2427,10 +2427,10 @@
   "facts": "Males fuse directly into females in extreme deep-sea sexual parasitism. Yet females can be an order of magnitude larger than males. Here's why. Why does that matter? Because males lack pelvic fins and rely on this attachment. And that's not even the strangest part. Male Photocorynus spiniceps measure just 6.2 to 7.3 millimeters. This extreme sexual dimorphism originated during the Eocene epoch.",
   "stats": {
    "latest": {
-    "view": 15,
+    "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 7.71
+    "age_days": 8.74
    },
    "1d": {
     "view": 13,
@@ -2487,7 +2487,7 @@
     "view": 21,
     "like": 1,
     "comment": 1,
-    "age_days": 6.83
+    "age_days": 7.87
    },
    "1d": {
     "view": 16,
@@ -2498,12 +2498,17 @@
     "view": 18,
     "like": 1,
     "comment": 1
+   },
+   "7d": {
+    "view": 21,
+    "like": 1,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 19,
-   "avg_pct": 49.9,
-   "avg_sec": 11
+   "views": 21,
+   "avg_pct": 55.7,
+   "avg_sec": 13
   }
  },
  {
@@ -2538,7 +2543,7 @@
     "view": 21,
     "like": 0,
     "comment": 1,
-    "age_days": 6.71
+    "age_days": 7.74
    },
    "1d": {
     "view": 13,
@@ -2549,10 +2554,15 @@
     "view": 19,
     "like": 0,
     "comment": 1
+   },
+   "7d": {
+    "view": 21,
+    "like": 0,
+    "comment": 1
    }
   },
   "retention": {
-   "views": 20,
+   "views": 21,
    "avg_pct": 44.6,
    "avg_sec": 12
   }
@@ -2589,7 +2599,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 5.83
+    "age_days": 6.87
    },
    "1d": {
     "view": 6,
@@ -2641,7 +2651,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 5.71
+    "age_days": 6.74
    },
    "1d": {
     "view": 10,
@@ -2655,7 +2665,7 @@
    }
   },
   "retention": {
-   "views": 10,
+   "views": 12,
    "avg_pct": 56.3,
    "avg_sec": 11
   }
@@ -2692,7 +2702,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 4.83
+    "age_days": 5.87
    },
    "1d": {
     "view": 43,
@@ -2742,10 +2752,10 @@
   "facts": "Two entire months of Yule were celebrated by ancient Germanic peoples. Yet some scholars once thought the name meant wheel. Here is why. Jacob Grimm proposed it referred to completing a solar cycle at midwinter. But linguists found no clear connection to the Old English word for wheel. A more plausible etymology links Yule to entertainment and public celebration.",
   "stats": {
    "latest": {
-    "view": 37,
+    "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 3.83
+    "age_days": 4.87
    },
    "1d": {
     "view": 34,
@@ -2759,9 +2769,9 @@
    }
   },
   "retention": {
-   "views": 34,
-   "avg_pct": 86.9,
-   "avg_sec": 19
+   "views": 36,
+   "avg_pct": 81.4,
+   "avg_sec": 18
   }
  },
  {
@@ -2796,10 +2806,10 @@
   "facts": "Why do people in Japan eat fried chicken for Christmas? Yet in 1970, the holiday lacked local traditions. Here's why. Manager Takeshi Okawara marketed party barrels as a substitute for an American turkey dinner. KFC expanded the Kentucky Christmas campaign nationwide in 1974. Today, Christmas Eve sales account for nearly five percent of annual revenue.",
   "stats": {
    "latest": {
-    "view": 317,
+    "view": 318,
     "like": 0,
     "comment": 1,
-    "age_days": 2.83
+    "age_days": 3.87
    },
    "1d": {
     "view": 296,
@@ -2813,8 +2823,8 @@
    }
   },
   "retention": {
-   "views": 85,
-   "avg_pct": 44,
+   "views": 319,
+   "avg_pct": 42.7,
    "avg_sec": 9
   }
  },
@@ -2849,16 +2859,26 @@
   "facts": "Store executives initially rejected Rudolph because red noses implied chronic alcoholism. But store executives initially rejected the story. Here's what really happened. In 1939, Chicago retailer Montgomery Ward wanted to save money on holiday gifts. Why did bosses doubt it? Because back then, red noses implied chronic alcoholism. Then thick Lake Michigan fog sparked the ultimate fix. Montgomery Ward gave away 2.4 million copies.",
   "stats": {
    "latest": {
-    "view": 11,
+    "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 1.83
+    "age_days": 2.87
    },
    "1d": {
     "view": 11,
     "like": 0,
     "comment": 1
+   },
+   "2d": {
+    "view": 14,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 13,
+   "avg_pct": 32.9,
+   "avg_sec": 10
   }
  },
  {
@@ -2893,11 +2913,21 @@
   "facts": "In Spain, people eat a grape for every clock bell strike at midnight. Yet this custom dates back from at least 1895. Here's why. In December 1909, vine growers popularized it due to an excellent harvest. Alicantese growers wanted to encourage sales because of overproduction. Eating these grapes leads to a year of good luck and prosperity.",
   "stats": {
    "latest": {
-    "view": 11,
+    "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 0.83
+    "age_days": 1.87
+   },
+   "1d": {
+    "view": 12,
+    "like": 0,
+    "comment": 1
    }
+  },
+  "retention": {
+   "views": 11,
+   "avg_pct": 29.4,
+   "avg_sec": 8
   }
  },
  {
@@ -2928,6 +2958,44 @@
   "cover": "1 MILLION DOLLARS",
   "cover_color": "teal",
   "answer": "1 million dollars",
-  "facts": "One million dollars was spent to replace simple pencils in space. Yet pencils were used on early space missions. Here's why. Broken graphite dust and wood create substantial dangers to electronics. Paul Fisher spent one million dollars inventing pressurized ink. In nineteen sixty-nine, Soviet cosmonauts purchased one hundred units. That is why astronauts avoid pencils in zero gravity."
+  "facts": "One million dollars was spent to replace simple pencils in space. Yet pencils were used on early space missions. Here's why. Broken graphite dust and wood create substantial dangers to electronics. Paul Fisher spent one million dollars inventing pressurized ink. In nineteen sixty-nine, Soviet cosmonauts purchased one hundred units. That is why astronauts avoid pencils in zero gravity.",
+  "stats": {
+   "latest": {
+    "view": 1,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.87
+   }
+  }
+ },
+ {
+  "date": "2026-12-28T20:52",
+  "topic": "Why Do Astronauts Return from Space Two Inches Taller?",
+  "title": "What Happens in a Vacuum Chamber? 🚀",
+  "video_id": "js-sssxRePQ",
+  "publish_at": "2026-12-29T00:00:00Z",
+  "slot": "2026-12-29T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body"
+  ],
+  "hook": "What happens when a space suit loses pressure in a vacuum?",
+  "hook_score": 30.0,
+  "voice": "gemini:Despina",
+  "seconds": 23.1,
+  "demand": 2300665,
+  "music": "Almost New",
+  "theme": "astronauts",
+  "category": "explained",
+  "length": "short",
+  "words": 61,
+  "seasonal": false,
+  "question": "Guess: in what year did engineer Jim LeBlanc test the space suit in a vacuum chamber? 👇",
+  "rubric": "space",
+  "style": "drawn-v1",
+  "mood": "tension",
+  "cover": "WHAT HAPPENS IN A VACUUM CHAMBER?",
+  "cover_color": "blue",
+  "answer": "1966",
+  "facts": "What happens when a space suit loses pressure in a vacuum? Yet the suit pressure dropped fast. Here's what really happened. In December 1966, engineer Jim LeBlanc tested a suit when his hose detached. Why did he pass out? Because deoxygenated blood reached his brain in seconds. Then someone opened the chamber. Saliva bubbled on his tongue before he blacked out."
  }
 ]
