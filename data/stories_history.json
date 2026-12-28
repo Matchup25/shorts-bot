@@ -1726,5 +1726,14 @@
   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
   "headline": "Astronauts complete six-hour spacewalk to fix ISS pump",
   "media_id": "17998584255091365"
+ },
+ {
+  "slot": "2026-12-28T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-28T11:48+00:00",
+  "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+  "link": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
+  "headline": "Jupiter and Mars flank bright star Regulus this week.",
+  "media_id": "17908131114374302"
  }
 ]
