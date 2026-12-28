@@ -1640,7 +1640,7 @@
         "view": 72,
         "like": 0,
         "comment": 1,
-        "age_days": 29.62
+        "age_days": 29.77
       },
       "1d": {
         "view": 68,
@@ -1730,7 +1730,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 29.12
+        "age_days": 29.27
       },
       "1d": {
         "view": 81,
@@ -1824,7 +1824,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 28.87
+        "age_days": 29.02
       },
       "2d": {
         "view": 49,
@@ -1913,7 +1913,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 28.62
+        "age_days": 28.77
       },
       "2d": {
         "view": 96,
@@ -1982,7 +1982,7 @@
         "view": 82,
         "like": 0,
         "comment": 1,
-        "age_days": 28.12
+        "age_days": 28.27
       },
       "2d": {
         "view": 62,
@@ -2075,7 +2075,7 @@
         "view": 250,
         "like": 2,
         "comment": 3,
-        "age_days": 27.87
+        "age_days": 28.02
       },
       "1d": {
         "view": 207,
@@ -2174,7 +2174,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 25.99
+        "age_days": 26.14
       },
       "1d": {
         "view": 32,
@@ -2264,7 +2264,7 @@
         "view": 52,
         "like": 1,
         "comment": 1,
-        "age_days": 25.75
+        "age_days": 25.9
       },
       "1d": {
         "view": 47,
@@ -2354,7 +2354,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 25.63
+        "age_days": 25.78
       },
       "1d": {
         "view": 116,
@@ -2449,7 +2449,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 25.12
+        "age_days": 25.27
       },
       "1d": {
         "view": 33,
@@ -2545,7 +2545,7 @@
         "view": 24,
         "like": 1,
         "comment": 1,
-        "age_days": 24.87
+        "age_days": 25.02
       },
       "1d": {
         "view": 16,
@@ -2643,7 +2643,7 @@
         "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 24.62
+        "age_days": 24.77
       },
       "1d": {
         "view": 12,
@@ -2737,7 +2737,7 @@
         "view": 175,
         "like": 1,
         "comment": 1,
-        "age_days": 24.12
+        "age_days": 24.27
       },
       "1d": {
         "view": 85,
@@ -2836,7 +2836,7 @@
         "view": 56,
         "like": 0,
         "comment": 1,
-        "age_days": 23.87
+        "age_days": 24.02
       },
       "1d": {
         "view": 44,
@@ -2926,7 +2926,7 @@
         "view": 111,
         "like": 0,
         "comment": 1,
-        "age_days": 23.62
+        "age_days": 23.77
       },
       "1d": {
         "view": 66,
@@ -3020,7 +3020,7 @@
         "view": 220,
         "like": 0,
         "comment": 1,
-        "age_days": 23.13
+        "age_days": 23.28
       },
       "1d": {
         "view": 192,
@@ -3119,7 +3119,7 @@
         "view": 115,
         "like": 0,
         "comment": 1,
-        "age_days": 22.87
+        "age_days": 23.02
       },
       "1d": {
         "view": 93,
@@ -3217,7 +3217,7 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 22.62
+        "age_days": 22.77
       },
       "1d": {
         "view": 14,
@@ -3315,7 +3315,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 22.12
+        "age_days": 22.27
       },
       "1d": {
         "view": 43,
@@ -3414,7 +3414,7 @@
         "view": 944,
         "like": 26,
         "comment": 7,
-        "age_days": 21.87
+        "age_days": 22.02
       },
       "1d": {
         "view": 543,
@@ -3509,7 +3509,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 21.62
+        "age_days": 21.77
       },
       "1d": {
         "view": 17,
@@ -3607,7 +3607,7 @@
         "view": 108,
         "like": 0,
         "comment": 1,
-        "age_days": 21.12
+        "age_days": 21.27
       },
       "1d": {
         "view": 67,
@@ -3705,7 +3705,7 @@
         "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 20.87
+        "age_days": 21.02
       },
       "1d": {
         "view": 37,
@@ -3804,7 +3804,7 @@
         "view": 73,
         "like": 1,
         "comment": 1,
-        "age_days": 20.62
+        "age_days": 20.77
       },
       "1d": {
         "view": 68,
@@ -3900,7 +3900,7 @@
         "view": 21,
         "like": 0,
         "comment": 1,
-        "age_days": 20.12
+        "age_days": 20.27
       },
       "1d": {
         "view": 13,
@@ -4000,7 +4000,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 19.87
+        "age_days": 20.02
       },
       "1d": {
         "view": 13,
@@ -4091,7 +4091,7 @@
         "view": 66,
         "like": 0,
         "comment": 1,
-        "age_days": 19.62
+        "age_days": 19.77
       },
       "1d": {
         "view": 57,
@@ -4186,7 +4186,7 @@
         "view": 29,
         "like": 0,
         "comment": 1,
-        "age_days": 19.12
+        "age_days": 19.27
       },
       "1d": {
         "view": 30,
@@ -4285,7 +4285,7 @@
         "view": 92,
         "like": 0,
         "comment": 1,
-        "age_days": 18.87
+        "age_days": 19.02
       },
       "1d": {
         "view": 52,
@@ -4380,7 +4380,7 @@
         "view": 173,
         "like": 0,
         "comment": 1,
-        "age_days": 18.62
+        "age_days": 18.77
       },
       "1d": {
         "view": 139,
@@ -4475,7 +4475,7 @@
         "view": 444,
         "like": 2,
         "comment": 1,
-        "age_days": 18.12
+        "age_days": 18.27
       },
       "1d": {
         "view": 321,
@@ -4574,7 +4574,7 @@
         "view": 153,
         "like": 0,
         "comment": 1,
-        "age_days": 17.87
+        "age_days": 18.02
       },
       "1d": {
         "view": 103,
@@ -4669,7 +4669,7 @@
         "view": 62,
         "like": 0,
         "comment": 1,
-        "age_days": 17.62
+        "age_days": 17.77
       },
       "1d": {
         "view": 61,
@@ -4764,7 +4764,7 @@
         "view": 28,
         "like": 0,
         "comment": 1,
-        "age_days": 17.12
+        "age_days": 17.27
       },
       "1d": {
         "view": 24,
@@ -4863,7 +4863,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 16.87
+        "age_days": 17.02
       },
       "1d": {
         "view": 35,
@@ -4943,7 +4943,7 @@
         "view": 19,
         "like": 0,
         "comment": 1,
-        "age_days": 16.62
+        "age_days": 16.77
       },
       "1d": {
         "view": 12,
@@ -5030,7 +5030,7 @@
         "view": 53,
         "like": 0,
         "comment": 1,
-        "age_days": 16.12
+        "age_days": 16.27
       },
       "1d": {
         "view": 41,
@@ -5122,7 +5122,7 @@
         "view": 50,
         "like": 0,
         "comment": 0,
-        "age_days": 15.87
+        "age_days": 16.02
       },
       "1d": {
         "view": 46,
@@ -5213,7 +5213,7 @@
         "view": 186,
         "like": 2,
         "comment": 1,
-        "age_days": 15.62
+        "age_days": 15.77
       },
       "1d": {
         "view": 134,
@@ -5312,7 +5312,7 @@
         "view": 261,
         "like": 0,
         "comment": 1,
-        "age_days": 15.12
+        "age_days": 15.27
       },
       "1d": {
         "view": 255,
@@ -5411,7 +5411,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 14.87
+        "age_days": 15.02
       },
       "1d": {
         "view": 25,
@@ -5510,7 +5510,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 14.62
+        "age_days": 14.77
       },
       "1d": {
         "view": 75,
@@ -5605,7 +5605,7 @@
         "view": 173,
         "like": 0,
         "comment": 1,
-        "age_days": 14.12
+        "age_days": 14.27
       },
       "1d": {
         "view": 151,
@@ -5704,7 +5704,7 @@
         "view": 106,
         "like": 0,
         "comment": 1,
-        "age_days": 13.87
+        "age_days": 14.02
       },
       "1d": {
         "view": 91,
@@ -5804,7 +5804,7 @@
         "view": 31,
         "like": 1,
         "comment": 1,
-        "age_days": 13.62
+        "age_days": 13.77
       },
       "1d": {
         "view": 29,
@@ -5900,7 +5900,7 @@
         "view": 43,
         "like": 1,
         "comment": 1,
-        "age_days": 13.12
+        "age_days": 13.27
       },
       "1d": {
         "view": 33,
@@ -6000,7 +6000,7 @@
         "view": 23,
         "like": 1,
         "comment": 1,
-        "age_days": 12.87
+        "age_days": 13.02
       },
       "1d": {
         "view": 22,
@@ -6100,7 +6100,7 @@
         "view": 46,
         "like": 0,
         "comment": 1,
-        "age_days": 12.62
+        "age_days": 12.77
       },
       "1d": {
         "view": 43,
@@ -6200,7 +6200,7 @@
         "view": 16,
         "like": 1,
         "comment": 1,
-        "age_days": 12.12
+        "age_days": 12.27
       },
       "1d": {
         "view": 20,
@@ -6300,7 +6300,7 @@
         "view": 4,
         "like": 0,
         "comment": 1,
-        "age_days": 11.87
+        "age_days": 12.02
       },
       "1d": {
         "view": 3,
@@ -6396,7 +6396,7 @@
         "view": 8,
         "like": 0,
         "comment": 1,
-        "age_days": 11.12
+        "age_days": 11.27
       },
       "1d": {
         "view": 6,
@@ -6496,7 +6496,7 @@
         "view": 13,
         "like": 0,
         "comment": 1,
-        "age_days": 10.87
+        "age_days": 11.02
       },
       "1d": {
         "view": 17,
@@ -6596,7 +6596,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 10.62
+        "age_days": 10.77
       },
       "1d": {
         "view": 15,
@@ -6693,7 +6693,7 @@
         "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 10.12
+        "age_days": 10.27
       },
       "1d": {
         "view": 8,
@@ -6793,7 +6793,7 @@
         "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 9.87
+        "age_days": 10.02
       },
       "1d": {
         "view": 35,
@@ -6889,7 +6889,7 @@
         "view": 111,
         "like": 1,
         "comment": 1,
-        "age_days": 9.62
+        "age_days": 9.77
       },
       "1d": {
         "view": 80,
@@ -6985,7 +6985,7 @@
         "view": 20,
         "like": 0,
         "comment": 1,
-        "age_days": 9.12
+        "age_days": 9.27
       },
       "1d": {
         "view": 18,
@@ -7085,7 +7085,7 @@
         "view": 277,
         "like": 5,
         "comment": 1,
-        "age_days": 8.87
+        "age_days": 9.02
       },
       "1d": {
         "view": 241,
@@ -7173,7 +7173,7 @@
         "view": 370,
         "like": 2,
         "comment": 1,
-        "age_days": 8.62
+        "age_days": 8.77
       },
       "1d": {
         "view": 201,
@@ -7269,7 +7269,7 @@
         "view": 78,
         "like": 0,
         "comment": 0,
-        "age_days": 8.12
+        "age_days": 8.27
       },
       "1d": {
         "view": 64,
@@ -7369,7 +7369,7 @@
         "view": 7,
         "like": 0,
         "comment": 1,
-        "age_days": 7.87
+        "age_days": 8.02
       },
       "1d": {
         "view": 7,
@@ -7471,7 +7471,7 @@
         "view": 36,
         "like": 2,
         "comment": 1,
-        "age_days": 7.62
+        "age_days": 7.77
       },
       "1d": {
         "view": 35,
@@ -7567,7 +7567,7 @@
         "view": 150,
         "like": 2,
         "comment": 1,
-        "age_days": 7.12
+        "age_days": 7.27
       },
       "1d": {
         "view": 90,
@@ -7667,7 +7667,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 6.87
+        "age_days": 7.02
       },
       "1d": {
         "view": 12,
@@ -7676,6 +7676,11 @@
       },
       "2d": {
         "view": 14,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
+        "view": 15,
         "like": 0,
         "comment": 1
       }
@@ -7758,7 +7763,7 @@
         "view": 18,
         "like": 0,
         "comment": 1,
-        "age_days": 6.62
+        "age_days": 6.77
       },
       "1d": {
         "view": 16,
@@ -7846,7 +7851,7 @@
         "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 6.12
+        "age_days": 6.27
       },
       "1d": {
         "view": 2,
@@ -7926,7 +7931,7 @@
         "view": 8,
         "like": 0,
         "comment": 1,
-        "age_days": 5.87
+        "age_days": 6.02
       },
       "1d": {
         "view": 6,
@@ -8017,7 +8022,7 @@
         "view": 67,
         "like": 1,
         "comment": 1,
-        "age_days": 5.62
+        "age_days": 5.77
       },
       "1d": {
         "view": 58,
@@ -8113,7 +8118,7 @@
         "view": 26,
         "like": 0,
         "comment": 1,
-        "age_days": 5.12
+        "age_days": 5.27
       },
       "1d": {
         "view": 22,
@@ -8206,7 +8211,7 @@
         "view": 24,
         "like": 0,
         "comment": 1,
-        "age_days": 4.87
+        "age_days": 5.02
       },
       "1d": {
         "view": 18,
@@ -8303,7 +8308,7 @@
         "view": 22,
         "like": 0,
         "comment": 1,
-        "age_days": 4.62
+        "age_days": 4.77
       },
       "1d": {
         "view": 21,
@@ -8396,7 +8401,7 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 4.12
+        "age_days": 4.27
       },
       "1d": {
         "view": 35,
@@ -8493,7 +8498,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 3.87
+        "age_days": 4.02
       },
       "1d": {
         "view": 13,
@@ -8591,7 +8596,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 3.62
+        "age_days": 3.77
       },
       "1d": {
         "view": 15,
@@ -8685,7 +8690,7 @@
         "view": 124,
         "like": 0,
         "comment": 2,
-        "age_days": 3.12
+        "age_days": 3.27
       },
       "1d": {
         "view": 87,
@@ -8782,7 +8787,7 @@
         "view": 16,
         "like": 0,
         "comment": 1,
-        "age_days": 2.87
+        "age_days": 3.02
       },
       "1d": {
         "view": 14,
@@ -8834,7 +8839,7 @@
         "view": 4,
         "like": 0,
         "comment": 1,
-        "age_days": 2.62
+        "age_days": 2.77
       },
       "1d": {
         "view": 3,
@@ -8924,10 +8929,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 16,
+        "view": 18,
         "like": 0,
         "comment": 1,
-        "age_days": 2.12
+        "age_days": 2.27
       },
       "1d": {
         "view": 15,
@@ -9021,13 +9026,18 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 13,
+        "view": 14,
         "like": 0,
         "comment": 1,
-        "age_days": 1.87
+        "age_days": 2.02
       },
       "1d": {
         "view": 10,
+        "like": 0,
+        "comment": 1
+      },
+      "2d": {
+        "view": 14,
         "like": 0,
         "comment": 1
       }
@@ -9104,10 +9114,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 15,
+        "view": 16,
         "like": 0,
         "comment": 1,
-        "age_days": 1.62
+        "age_days": 1.77
       },
       "1d": {
         "view": 14,
@@ -9190,7 +9200,7 @@
         "view": 7,
         "like": 0,
         "comment": 1,
-        "age_days": 1.12
+        "age_days": 1.27
       },
       "1d": {
         "view": 7,
@@ -9270,10 +9280,15 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 17,
+        "view": 18,
         "like": 0,
         "comment": 2,
-        "age_days": 0.87
+        "age_days": 1.02
+      },
+      "1d": {
+        "view": 18,
+        "like": 0,
+        "comment": 2
       }
     }
   },
@@ -9352,10 +9367,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 5,
+        "view": 6,
         "like": 0,
         "comment": 1,
-        "age_days": 0.62
+        "age_days": 0.77
       }
     }
   },
@@ -9434,10 +9449,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 0,
+        "view": 4,
         "like": 0,
         "comment": 1,
-        "age_days": 0.12
+        "age_days": 0.27
       }
     }
   },
@@ -9509,6 +9524,84 @@
     "mood": "dramatic",
     "cover": "WILL EU BAN PIG CAGES?",
     "cover_color": "blue",
+    "style": "drawn-v1",
+    "stats": {
+      "latest": {
+        "view": 0,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.02
+      }
+    }
+  },
+  {
+    "date": "2026-12-28T12:38",
+    "title": "Why Astronauts Did a Six-Hour Spacewalk 🛰️",
+    "links": [
+      "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
+    ],
+    "video_id": "fHWbT7Ec8kI",
+    "publish_at": "2026-12-28T18:00:00Z",
+    "slot": "2026-12-28T18:00:00Z",
+    "category": "space",
+    "hook": "Astronauts completed a six-hour spacewalk at the International Space Station.",
+    "words": 56,
+    "seconds": 21.0,
+    "demand": {
+      "query": "ISS astronaut spacewalk repair",
+      "videos": 10,
+      "views": 84979,
+      "top": 35054
+    },
+    "editor_rank": 1,
+    "contest": {
+      "titles": [
+        [
+          24.0,
+          "Why this ISS spacewalk repair took 6 hours"
+        ],
+        [
+          24.0,
+          "NASA's 6-hour ISS spacewalk pump repair 🛰️"
+        ],
+        [
+          22.0,
+          "Fixing an ISS pump on a spacewalk 🛰️"
+        ],
+        [
+          21.5,
+          "Why Astronauts Did a Six-Hour Spacewalk 🛰️"
+        ],
+        [
+          21.5,
+          "Inside the ISS astronaut spacewalk repair"
+        ],
+        [
+          21.5,
+          "ISS astronaut spacewalk repair mission"
+        ]
+      ],
+      "hooks": [
+        [
+          26.29,
+          "Six hours outside the space station was needed to fix a faulty pump."
+        ],
+        [
+          25.7,
+          "A faulty pump forced astronauts into a six-hour spacewalk."
+        ],
+        [
+          24.13,
+          "Astronauts completed a six-hour spacewalk at the International Space Station."
+        ]
+      ]
+    },
+    "hook_score": 40.8,
+    "voice": "gemini:Despina",
+    "music": "Inspired",
+    "mood": "tech",
+    "cover": "6-HOUR SPACEWALK",
+    "cover_color": "purple",
     "style": "drawn-v1"
   }
 ]
