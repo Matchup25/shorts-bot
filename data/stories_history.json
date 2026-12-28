@@ -1762,5 +1762,14 @@
   "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
   "headline": "A meteor shower will light the sky into 2027",
   "media_id": "18146022388715209"
+ },
+ {
+  "slot": "2026-12-28T23:47Z",
+  "kind": "fact",
+  "date": "2026-12-28T23:48+00:00",
+  "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+  "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+  "headline": "Ex-minister builds AI-powered app for disaster stockpiling.",
+  "media_id": "18043440629856248"
  }
 ]
