@@ -1789,5 +1789,14 @@
   "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
   "headline": "Millions of UK Televisions Could Stop Working in 2038",
   "media_id": "18089123198720246"
+ },
+ {
+  "slot": "2026-12-29T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-29T20:48+00:00",
+  "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+  "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+  "headline": "Hawaii volcano sets record with 59th eruption since 2024",
+  "media_id": "17997142601863851"
  }
 ]
