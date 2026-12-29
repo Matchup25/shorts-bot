@@ -96,18 +96,32 @@ class Brain:
         self._exhausted = set(self._daily_out)
         return self._ask_gemini(prompt, temperature, prefer, patience=900, slow=True)
 
+    def ask_best(self, prompt: str, temperature: float = 0.7) -> dict:
+        """For the work that needs talent (writing, jokes, directing): the strongest free models first, each has its own
+        daily allowance; then the usual ones."""
+        return self.ask(prompt, temperature, prefer=self.cfg.get("writer_models"))
+
     def _ask_gemini(self, prompt: str, temperature: float, prefer: list | None = None,
                     patience: int = 300, slow: bool = False) -> dict:
         from google.genai import types
         cfg = types.GenerateContentConfig(temperature=temperature, response_mime_type="application/json")
         started = time.time()
         for model in prefer or []:
-            try:
-                resp = self.client.models.generate_content(model=model, contents=prompt, config=cfg)
-                time.sleep(float(self.cfg.get("gemini_pause_seconds", 2)))
-                return _parse_json(resp.text)
-            except Exception as exc:
-                log(f"  {model} not usable now ({str(exc)[:70]}), using the normal model")
+            for attempt in range(2):
+                if model in self._daily_out:
+                    break
+                try:
+                    resp = self.client.models.generate_content(model=model, contents=prompt, config=cfg)
+                    time.sleep(float(self.cfg.get("gemini_pause_seconds", 2)))
+                    return _parse_json(resp.text)
+                except Exception as exc:
+                    msg = str(exc)
+                    if any(x in msg for x in ("PerDay", "404", "NOT_FOUND", "limit: 0")) or "per day" in msg.lower():
+                        self._daily_out.add(model)       # gone for today: don't ask it again in this run
+                        self._exhausted.add(model)
+                    log(f"  {model} not usable now ({msg[:70]})")
+                    if model not in self._daily_out and attempt == 0:
+                        time.sleep(8)
         candidates = ([self._working_model] if self._working_model else []) + self.models
         last_error = None
         for round_ in range(2):

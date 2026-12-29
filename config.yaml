@@ -88,10 +88,14 @@ ai_disclosure: true
 max_story_age_hours: 36
 
 # Gemini models to try, in order (the bot falls back automatically)
+# Dec 29 2026: the light model does the small jobs, so that the daily allowance of the strong ones is left for writing.
 gemini_models:
+  - gemini-3.5-flash-lite
   - gemini-3.5-flash
   - gemini-flash-latest
-  - gemini-3.5-flash-lite
+# writing, jokes and directing (bot/story.py, bot/cartoon.py); a name that does not exist or is used up is skipped
+writer_models: [gemini-3.8-flash, gemini-flash-latest, gemini-3.5-flash]
+checker_models: [gemini-3.5-flash, gemini-flash-latest]     # the fact-check of the cartoon stories
 
 # Topics the bot must avoid (keeps videos advertiser-friendly)
 avoid_topics:

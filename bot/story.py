@@ -35,7 +35,8 @@ rising trouble and a last-second joke, where every fact is true.
 THE STRANGER TEST: somebody anywhere in the world, who knows nothing about it, reads the title and thinks "wait, HOW?".
 - Everybody already knows the thing (the Pope, an astronaut, a king, a submarine, a passport, a pizza, sleep, a shark),
   nobody knows the steps. Status, power, danger, money, survival, secret rules and absurd jobs work best.
-- The story must have at least 6 stages that can be DRAWN and a clear end.
+- The story must have at least 6 stages that can be DRAWN, in at least 4 DIFFERENT places, with people (or an animal hero) doing things, and a
+  clear end. No abstract physics, no story that stays in one place.
 - Specific beats broad: "What a Roman soldier did all day" beats "Life in ancient Rome".
 Every idea must be explainable from one English Wikipedia article with plenty of concrete facts: name its exact title.
 Never: breaking news, politicians or celebrities who are alive, current wars, terrorism, sexual content, suicide, drugs, crimes
@@ -47,7 +48,7 @@ Order them from the most to the least likely to stop a thumb.
 Return JSON: {{"topics": [{{"topic": "<the working title>", "format": "<one of {list(FORMATS)}>", "theme": "<one or two words>",
  "seasonal": false, "wikipedia": "<exact English Wikipedia article title>", "query": "<2-4 words people type on YouTube>",
  "why": "<why nobody can scroll past it, max 12 words>"}}]}}"""
-    res = brain.ask(prompt, temperature=0.95)
+    res = brain.ask_best(prompt, temperature=0.95)
     out = [t for t in res.get("topics", []) if isinstance(t, dict) and t.get("topic")]
     for t in out:
         t["format"] = t.get("format") if t.get("format") in FORMATS else "path"
@@ -121,7 +122,7 @@ Return JSON:
 {{"title": "...", "category": "explained", "mood": "...", "counter": "...",
  "scenes": [{{"narration": "...", "headline": "...", "counter": "...", "role": "...", "punch": "", "visual": {{}}}}],
  "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "answer": "", "claims": ["..."]}}"""
-    raw = punch_up(brain, brain.ask(prompt, temperature=0.85), source_block, words, feedback)
+    raw = punch_up(brain, brain.ask_best(prompt, temperature=0.85), source_block, words, feedback)
     script = _normalise_script(raw)
     kept = [s for s in raw.get("scenes", [])[:8] if str(s.get("narration", "")).strip()]
     for sc, src in zip(script["scenes"], kept):
@@ -140,9 +141,25 @@ def punch_up(brain, raw: dict, source_block: str, words: tuple, feedback: str = 
     scenes = [s for s in (raw.get("scenes") or []) if isinstance(s, dict) and str(s.get("narration") or "").strip()][:8]
     if len(scenes) < 6:
         return raw
-    draft = "\n".join(f"{i + 1}. ({len(str(s['narration']).split())} words) {s['narration']}" for i, s in enumerate(scenes))
+    count = lambda texts: sum(len(str(t).split()) for t in texts)
+    best = [str(s["narration"]) for s in scenes]
+    first = count(best)
+    for attempt in range(3):
+        short = attempt and count(best) < words[0] - 8
+        if attempt and not short:
+            break
+        res = _rewrite(brain, raw, best, source_block, words, feedback)
+        new = [str(x.get("narration") if isinstance(x, dict) else x).strip() for x in res.get("scenes") or []]
+        if len(new) == len(best) and all(new) and count(best) - 12 <= count(new) <= words[1] + 25:
+            best, raw = new, {**raw, "claims": res.get("claims") or raw.get("claims") or []}
+    log(f"  comedy editor: {first} -> {count(best)} words")
+    return {**raw, "scenes": [{**s, "narration": t} for s, t in zip(scenes, best)]}
+
+
+def _rewrite(brain, raw: dict, scenes: list, source_block: str, words: tuple, feedback: str) -> dict:
+    draft = "\n".join(f"{i + 1}. ({len(s.split())} words{', TOO SHORT' if i and len(s.split()) < 16 else ''}) {s}" for i, s in enumerate(scenes))
     prompt = f"""You are the comedy editor of a cartoon channel. Here is the first draft of the narration of a 50-second animated story called
-"{raw.get('title')}". It is too dry and too short. Rewrite it so that a friend would send it to a friend.
+"{raw.get('title')}". It has {sum(len(s.split()) for s in scenes)} words: it is too dry and too short. Rewrite it so that a friend would send it to a friend.
 
 DRAFT
 {draft}
@@ -166,20 +183,10 @@ SOURCES
 
 Return JSON: {{"scenes": ["<narration of scene 1>", "..."], "claims": ["<every factual claim now in the text>"]}}"""
     try:
-        res = brain.ask(prompt, temperature=0.9)
-        new = [str(x.get("narration") if isinstance(x, dict) else x).strip() for x in res.get("scenes") or []]
-        count = lambda texts: sum(len(t.split()) for t in texts)
-        was, now = count(str(s["narration"]) for s in scenes), count(new)
-        if len(new) != len(scenes) or not all(new) or now < min(was, words[0] - 15) or now > words[1] + 25:
-            log(f"  comedy editor: not used ({len(new)} scenes, {now} words)")
-            return raw
-        for s, text in zip(scenes, new):
-            s["narration"] = text
-        log(f"  comedy editor: {was} -> {now} words")
-        return {**raw, "scenes": scenes, "claims": res.get("claims") or raw.get("claims") or []}
+        return brain.ask_best(prompt, temperature=0.9)
     except Exception as exc:
         log(f"  comedy editor skipped: {str(exc)[:120]}")
-        return raw
+        return {}
 
 
 CHECK_NOTE = """

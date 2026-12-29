@@ -374,6 +374,10 @@ def _shot(raw: dict, cast: dict, lib: dict, missing: list, prev_place: str, said
     if isinstance(w, dict) and _text(w.get("value"), 26) and (said is None or honest(_text(w.get("value"), 26), said)):
         s["words"] = {"value": _text(w.get("value"), 26), "style": w.get("style") if w.get("style") in ("stamp", "sign") else "title",
                       "color": w.get("color") if w.get("color") in ("yellow", "red", "green", "blue", "white", "dark") else "yellow", "cue": str(w.get("cue") or "")}
+    if s.get("words"):
+        for t in s["things"]:
+            if t["level"] == "air":
+                t["label"] = ""      # it would sit under the big sign
     if raw.get("role"):
         s["role"] = _text(raw["role"], 16)
     # the special kinds need their data; without it the shot becomes a normal one
@@ -424,6 +428,8 @@ def _shot(raw: dict, cast: dict, lib: dict, missing: list, prev_place: str, said
     if s["kind"] == "burst":
         for t in s["things"]:
             t["count"] = min(t["count"], 3) if len(s["things"]) == 1 else 1
+            if t.get("motion") in ("flyaway", "shrink", "cross"):
+                t["motion"] = "slam"          # alone on the screen it must stay
     if s["kind"] == "burst" and not s["things"]:
         s["kind"] = "close" if uniq else "scene"
     if s["kind"] == "close":
@@ -543,7 +549,7 @@ def storyboard(brain, script: dict) -> dict:
     lib, feedback, best = things(), "", None
     for attempt in range(2):
         try:
-            data = brain.ask(_prompt(script, lib, feedback), temperature=0.75)
+            data = brain.ask_best(_prompt(script, lib, feedback), temperature=0.75)
             cast, scenes, problems, missing = _parse(data, script, lib)
         except Exception as exc:
             log(f"  director: no usable plan ({str(exc)[:160]})")

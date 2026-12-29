@@ -314,6 +314,9 @@ def main() -> None:
                                       extra=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history + [{}] * 3)   # shifted, so it rarely matches the 19:00 news voice
         if doc or toon:
+            if toon:      # a natural pace, only as fast as 45-60 seconds need
+                n = sum(len(sc["narration"].split()) for sc in script["scenes"])
+                cfg = {**cfg, "tts": {**(cfg.get("tts") or {}), "words_per_second": min(2.75, max(2.25, n / 51.0))}}
             audio, timings, words = voice.narrate_best(script["scenes"], voice_name, cfg["voice_speed"], cfg,
                                                        mood, n=len(history) + 3)
             voice_name = voice.voice_label() or voice_name
