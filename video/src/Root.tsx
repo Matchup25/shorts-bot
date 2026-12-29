@@ -1,11 +1,13 @@
 import React from "react";
 import { CalculateMetadataFunction, Composition, Still } from "remotion";
 import demo from "./demo-props.json";
+import cartoonDemo from "./cartoon/demo.json";
 import weeklyDemo from "./weekly/demo-weekly.json";
 import illustratedDemo from "./illustrated/demo.json";
 import { Cover, type CoverProps } from "./illustrated/Cover";
 import { IllustratedShort } from "./illustrated/IllustratedShort";
 import type { IllustratedProps } from "./illustrated/types";
+import { CartoonCover, CartoonShort, type CartoonCoverProps, type CartoonProps } from "./cartoon/CartoonShort";
 import { NewsShort } from "./NewsShort";
 import type { ShortProps } from "./types";
 import type { ThumbProps, WeeklyProps } from "./weekly/types";
@@ -20,6 +22,10 @@ const shortMeta: CalculateMetadataFunction<ShortProps> = ({ props }) => ({
 });
 
 const illustratedMeta: CalculateMetadataFunction<IllustratedProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.duration * FPS)),
+});
+
+const cartoonMeta: CalculateMetadataFunction<CartoonProps> = ({ props }) => ({
   durationInFrames: Math.max(30, Math.ceil(props.duration * FPS)),
 });
 
@@ -63,6 +69,25 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={illustratedDemo as IllustratedProps}
       calculateMetadata={illustratedMeta}
+    />
+    <Composition
+      id="CartoonShort"
+      component={CartoonShort}
+      durationInFrames={1500}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={cartoonDemo as CartoonProps}
+      calculateMetadata={cartoonMeta}
+    />
+    <Composition
+      id="CartoonCover"
+      component={CartoonCover}
+      durationInFrames={1}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={{ color: "orange", lines: ["10 OF", "8,000"], hot: 1, sprites: {} } as CartoonCoverProps}
     />
     <Composition
       id="WeeklyShow"

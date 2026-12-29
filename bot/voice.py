@@ -72,6 +72,85 @@ def _word_times(text: str, start: float, end: float) -> list:
     return out
 
 
+_ALIGN: dict = {}
+IPA = {"iː": "IY", "i": "IY", "ɪ": "IH", "ᵻ": "IH", "eɪ": "EY", "ɛ": "EH", "e": "EH", "æ": "AE", "ɑː": "AA", "ɑ": "AA", "ɒ": "AA", "ɔː": "AO", "ɔ": "AO", "oʊ": "OW", "əʊ": "OW",
+       "ʊ": "UH", "uː": "UW", "u": "UW", "ʌ": "AH", "ə": "AH", "ɐ": "AH", "ɚ": "ER", "ɜː": "ER", "ɝ": "ER", "aɪ": "AY", "aʊ": "AW", "ɔɪ": "OY", "p": "P", "b": "B", "t": "T", "d": "D",
+       "k": "K", "ɡ": "G", "g": "G", "tʃ": "CH", "dʒ": "JH", "f": "F", "v": "V", "θ": "TH", "ð": "DH", "s": "S", "z": "Z", "ʃ": "SH", "ʒ": "ZH", "h": "HH", "m": "M", "n": "N", "ŋ": "NG",
+       "l": "L", "ɹ": "R", "r": "R", "ɾ": "T", "j": "Y", "w": "W", "ʔ": "T", "x": "K"}
+
+
+def _phones(word: str) -> str:
+    """How an unusual word or a number sounds, in the symbols the aligner knows."""
+    from kokoro_onnx.tokenizer import Tokenizer
+    tok = _ALIGN.setdefault("tok", Tokenizer())
+    ipa, out, i = re.sub(r"[ˈˌ ]", "", tok.phonemize(word, "en-us")), [], 0
+    while i < len(ipa):
+        for n in (2, 1):
+            if ipa[i:i + n] in IPA:
+                out.append(IPA[ipa[i:i + n]])
+                i += n
+                break
+        else:
+            i += 1
+    return " ".join(out)
+
+
+def align(clip: np.ndarray, text: str) -> list | None:
+    """Where every word really is in the recording (seconds), so that captions and cuts fall on the word. None = unknown."""
+    try:
+        from pocketsphinx import Decoder
+        dec = _ALIGN.get("dec") or _ALIGN.setdefault("dec", Decoder(samprate=16000, bestpath=False, loglevel="FATAL"))
+        words, spoken = text.split(), []
+        for w in words:
+            k = re.sub(r"[^a-z']", "", w.lower()) if not re.search(r"\d", w) else ""
+            if not k or dec.lookup_word(k) is None:
+                name = "x" + "".join(chr(97 + ord(c) % 26) for c in w.lower())
+                if dec.lookup_word(name) is None:
+                    ph = _phones(re.sub(r"[^\w%$€£.,'-]", "", w).strip(".,"))
+                    if not ph:
+                        return None
+                    dec.add_word(name, ph, True)
+                k = name
+            spoken.append(k)
+        n = int(len(clip) * 16000 / SR)
+        pcm = np.interp(np.linspace(0, len(clip) - 1, n), np.arange(len(clip)), clip)
+        pcm = (np.clip(pcm / (np.max(np.abs(pcm)) + 1e-6) * 0.9, -1, 1) * 32767).astype(np.int16).tobytes()
+        dec.set_align_text(" ".join(spoken))
+        dec.start_utt()
+        dec.process_raw(pcm, full_utt=True)
+        dec.end_utt()
+        seg = [s for s in dec.seg() if not s.word.startswith(("<", "[", "+"))]
+        if len(seg) != len(words):
+            return None
+        return [{"word": w, "start": s.start_frame / 100, "end": (s.end_frame + 1) / 100} for w, s in zip(words, seg)]
+    except Exception as exc:
+        log(f"    word timing estimated ({str(exc)[:90]})")
+        return None
+
+
+def place_words(clip: np.ndarray, text: str, cursor: float) -> list:
+    dur = len(clip) / SR
+    real = align(clip, text)
+    if real:
+        return [{"word": w["word"], "start": cursor + w["start"], "end": cursor + w["end"]} for w in real]
+    return _word_times(text, cursor + 0.03, cursor + dur - 0.05)
+
+
+def fit_length(audio: np.ndarray, timings: list, words: list, low: float, high: float) -> tuple:
+    """A slightly slower or faster reading (same pitch, at most 12%) so that the Short lasts between low and high seconds."""
+    now = len(audio) / SR
+    f = now / high if now > high else now / low if now < low else 1.0
+    f = min(1.12, max(0.9, f))
+    if abs(f - 1) < 0.005:
+        return audio, timings, words
+    res = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-filter:a", f"atempo={f:.4f}",
+                          "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"], input=audio.astype(np.float32).tobytes(), capture_output=True, check=True)
+    out = np.frombuffer(res.stdout, np.float32).copy()
+    log(f"  length: {now:.1f}s -> {len(out) / SR:.1f}s")
+    move = lambda d: {**d, "start": d["start"] / f, "end": d["end"] / f}
+    return out, [move(t) for t in timings], [[move(w) for w in ws] for ws in words]
+
+
 def narrate(scenes: list, voice: str, speed: float, gap: float = GAP, tail: float = TAIL) -> tuple:
     """Return (audio samples, scene timings, word timings)."""
     from kokoro_onnx import Kokoro
@@ -87,7 +166,7 @@ def narrate(scenes: list, voice: str, speed: float, gap: float = GAP, tail: floa
         clip = samples[a:b].astype(np.float32)
         dur = len(clip) / SR
         timings.append({"start": cursor, "end": cursor + dur})
-        words.append(_word_times(scene["narration"], cursor + 0.03, cursor + dur - 0.05))
+        words.append(place_words(clip, scene["narration"], cursor))
         pieces.append(clip)
         pause = gap if i < len(scenes) - 1 else tail
         pieces.append(np.zeros(int(SR * pause), dtype=np.float32))
@@ -291,7 +370,7 @@ def narrate_gemini(scenes: list, voice: str, mood: str, cfg: dict, gap: float = 
                     log(f"    {model}: scene {i + 1} came out empty, not used")
                     return None
                 timings.append({"start": cursor, "end": cursor + dur})
-                words.append(_word_times(scene["narration"], cursor + 0.03, cursor + dur - 0.05))
+                words.append(place_words(clip, scene["narration"], cursor))
                 pieces.append(clip)
                 pause = gap if i < len(scenes) - 1 else tail
                 pieces.append(np.zeros(int(SR * pause), dtype=np.float32))

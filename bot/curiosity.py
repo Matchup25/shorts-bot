@@ -36,6 +36,12 @@ def load_history() -> list:
     return json.loads(HISTORY.read_text()) if HISTORY.exists() else []
 
 
+def _news() -> list:
+    """The news Shorts (until Dec 29 2026) used the same times: a slot they filled is taken."""
+    from .util import load_history as news_history
+    return news_history()
+
+
 def rubric_for(cfg: dict, when: dt.datetime | str | None = None) -> dict | None:
     """The weekly rubric (football, biology...) of the week (Monday-Sunday, Zurich time) a video goes live in."""
     from zoneinfo import ZoneInfo
@@ -96,7 +102,7 @@ def due_check() -> None:
     enabled = cur.get("enabled", True) and dt.date.today().isoformat() >= str(cur.get("start_date", "2000-01-01"))
     slot_cfg = _slot_cfg(cfg)
     due = test or (enabled and slots.uses_slots(slot_cfg)
-                   and bool(slots.choose(slot_cfg, load_history(), slots.is_manual())[0]))
+                   and bool(slots.choose(slot_cfg, load_history() + _news(), slots.is_manual())[0]))
     log(f"World Explained video due: {due}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
@@ -111,7 +117,12 @@ def listed_topics() -> list:
             if ln.strip() and not ln.strip().startswith("#")]
 
 
-def candidates(brain, history: list, yt, rubric: dict | None = None) -> list:
+def cartoon_style() -> bool:
+    """Cartoon stories (config: style) are the only kind of Short since Dec 29 2026."""
+    return str(load_config().get("style", "cartoon")).lower() == "cartoon"
+
+
+def candidates(brain, history: list, yt, rubric: dict | None = None, refused: list | None = None) -> list:
     """Topics to try, best first: the list file in order, otherwise proposals ranked by the AI."""
     from . import youtube
     done = {_norm(h["topic"]) for h in history}
@@ -126,9 +137,14 @@ def candidates(brain, history: list, yt, rubric: dict | None = None) -> list:
                    and not any(h.get("seasonal") for h in history[-1:]))
     themes = (rubric or {}).get("themes") or cur.get("themes")
     from .learn import top_examples
-    ideas = [t for t in brain.curiosity_topics([h["topic"] for h in history], themes, recent_themes,
-                                               occasions.upcoming(), seasonal_ok, rubric, top_examples(history))
-             if _norm(t["topic"]) not in done]
+    from . import story
+    if cartoon_style():
+        found = story.topics(brain, [h["topic"] for h in history], rubric, occasions.upcoming(), seasonal_ok, top_examples(history),
+                             [h["format"] for h in history[-3:] if h.get("format")], refused)
+    else:
+        found = brain.curiosity_topics([h["topic"] for h in history], themes, recent_themes, occasions.upcoming(), seasonal_ok, rubric,
+                                       top_examples(history))
+    ideas = [t for t in found if _norm(t["topic"]) not in done]
     for t in ideas:
         t["seasonal"] = seasonal_ok and str(t.get("seasonal")).lower() in {"true", "1", "yes"}
     for i, t in enumerate(ideas):
@@ -152,7 +168,7 @@ def candidates(brain, history: list, yt, rubric: dict | None = None) -> list:
 
 
 def main() -> None:
-    from . import assemble, instagram, media, polish, render, research, voice, youtube
+    from . import assemble, cartoon, instagram, story, media, polish, render, research, voice, youtube
     from .brain import Brain
     from .main import pick_voice
 
@@ -163,7 +179,7 @@ def main() -> None:
     OUTPUT.mkdir(exist_ok=True)
     slot, publish_slot = None, None
     if slots.uses_slots(_slot_cfg(cfg)):
-        slot, publish_slot = slots.choose(_slot_cfg(cfg), history, slots.is_manual())
+        slot, publish_slot = slots.choose(_slot_cfg(cfg), history + _news(), slots.is_manual())
         if not slot:
             log("No World Explained video is due right now.")
             return
@@ -190,8 +206,18 @@ def main() -> None:
     picks = ([{"topic": forced, "wikipedia": "", "query": forced}] if forced
              else candidates(brain, history, yt, rubric))
 
-    for pick in picks:
+    toon = cartoon_style()
+    queue, tried, rounds = list(picks), [], 1
+    while queue or (toon and not forced and rounds < 3):
+        if not queue:      # nothing passed the checks: new ideas, never another style
+            rounds += 1
+            log("None of these ideas worked, asking for new ones")
+            queue = [t for t in candidates(brain, history, yt, rubric if rounds == 2 else None, tried) if t["topic"] not in tried]
+            if not queue:
+                break
+        pick = queue.pop(0)
         topic = pick["topic"]
+        tried.append(topic)
         log(f"Topic: {topic}")
         sources = research.sources_for(topic, pick.get("wikipedia", ""))
         if not sources:
@@ -203,7 +229,8 @@ def main() -> None:
         script, feedback = None, ""
         for attempt in range(3):
             try:
-                draft = brain.write_curiosity(pick, sources, feedback, words=(lo, hi))
+                draft = (story.write(brain, pick, sources, feedback, words=(lo, hi)) if toon else
+                         brain.write_curiosity(pick, sources, feedback, words=(lo, hi)))
             except Exception as exc:
                 log(f"  could not write it: {exc}")
                 break
@@ -219,7 +246,7 @@ def main() -> None:
                             "Cut the least important details; keep the hook and the key dates.")
                 log(f"  draft {attempt + 1} too long ({n_words} words), asking for a shorter one")
                 continue
-            check = brain.verify(draft, sources, compare_headline=False)
+            check = brain.verify(draft, sources, compare_headline=False, note=story.CHECK_NOTE if toon else "")
             if str(check.get("approved")).lower() in {"true", "yes", "1"}:
                 script = draft
                 break
@@ -229,11 +256,13 @@ def main() -> None:
             log("  skipping this topic (could not pass the fact-check)")
             continue
         sharp = brain.sharpen(script, pick.get("query", topic), topic)
+        if toon:           # the first line belongs to the story: the contest may only change the title
+            sharp["scenes"][0]["narration"] = script["scenes"][0]["narration"]
         if _overlap(sharp["scenes"][0]["narration"], script["scenes"][1]["narration"]) > 0.4:
             # the new opening line would just repeat scene 2: keep the original opening, take only the title
             sharp["scenes"][0]["narration"] = script["scenes"][0]["narration"]
         if (sharp["title"], sharp["scenes"][0]["narration"]) != (script["title"], script["scenes"][0]["narration"]):
-            if str(brain.verify(sharp, sources, compare_headline=False).get("approved")).lower() in {"true", "yes", "1"}:
+            if str(brain.verify(sharp, sources, compare_headline=False, note=story.CHECK_NOTE if toon else "").get("approved")).lower() in {"true", "yes", "1"}:
                 script = sharp
                 log("  the contest winner passed the fact-check")
         script = polish.clean_script(script)
@@ -254,16 +283,21 @@ def main() -> None:
         video_style = cfg.get("video_style", "dynamic")
         dyn = video_style == "dynamic"
         doc = video_style in ("documentary", "dynamic")
-        mood = (script.get("mood") or "mystery") if doc else ""
+        mood = (script.get("mood") or ("playful" if toon else "mystery")) if doc or toon else ""
         scenes = None   # drawn style: marker drawings instead of clips; None = the usual style
         made = len([h for h in history if h.get("video_id")])
         from . import drawn
-        if drawn.wanted(cfg, made):
+        plan = None
+        if toon:
+            script.update(drawn.recent(history))
+            story.tidy(script)
+            plan = cartoon.storyboard(brain, script)      # never fails
+        elif drawn.wanted(cfg, made):
             script.update(drawn.recent(history))
             scenes = drawn.storyboard(brain, script)
             if not scenes:
                 log("  drawn style not possible for this one, using clips and photos")
-        if scenes:
+        if scenes or plan:
             media_list = []
         elif doc:
             # Dec 14 2026 (channel owner's choice): one cinematic AI picture per scene, in the same moody look;
@@ -277,23 +311,28 @@ def main() -> None:
             media_list = media.gather(script, run_dir, second=True, place=pick.get("place"), editorial=False,
                                       extra=True, motion3d=True, best_first=True)
         voice_name = pick_voice(cfg, history + [{}] * 3)   # shifted, so it rarely matches the 19:00 news voice
-        if doc:
+        if doc or toon:
             audio, timings, words = voice.narrate_best(script["scenes"], voice_name, cfg["voice_speed"], cfg,
                                                        mood, n=len(history) + 3)
             voice_name = voice.voice_label() or voice_name
         else:
             log(f"  voice: {voice_name}")
             audio, timings, words = voice.narrate(script["scenes"], voice_name, cfg["voice_speed"])
-        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn, words=words,
+        if toon:
+            audio, timings, words = voice.fit_length(audio, timings, words, 46.0, 59.0)
+        duration = assemble.build_mix(audio, timings, f"{run_dir}/mix.wav", mood=mood, hit=dyn and not toon, words=words,
                                       track=script.get("music", ""), avoid=tuple(script.get("avoid_music") or ()))
-        if scenes:
+        if plan:
+            props = cartoon.build_props(cfg, script, plan, timings, words, "run/mix.wav", duration)
+        elif scenes:
             props = drawn.build_props(cfg, script, scenes, timings, words, "run/mix.wav", duration)
         else:
             props = assemble.build_props(script, timings, words, media_list, cfg["channel_name"], "run/mix.wav", duration,
                                          doc=doc and not dyn, bright=dyn)
         out = str(OUTPUT / f"explained_{dt.datetime.utcnow():%Y%m%d_%H%M}.mp4")
-        render.render(props, out, "IllustratedShort" if scenes else "NewsShort")
-        art = drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history), brain) if scenes else None
+        render.render(props, out, "CartoonShort" if plan else "IllustratedShort" if scenes else "NewsShort")
+        art = (cartoon.cover(cfg, script, plan, str(OUTPUT / "cover.jpg"), len(history), brain) if plan else
+               drawn.cover(cfg, script, scenes, str(OUTPUT / "cover.jpg"), len(history), brain) if scenes else None)
 
         # free-archive pictures need author, licence and link (CC BY / CC BY-SA)
         shown = [x for m in media_list if m for x in [m, m.get("alt")] if x]
@@ -308,15 +347,15 @@ def main() -> None:
                 return "AI-generated images (FLUX)"
             return "Openverse" if " via " in credit else ""
         visuals = sorted({_source(x.get("credit", "")) for x in shown} - {""})
-        intro = (f"{rubric['emoji']} {rubric['name']} Week on World Explained: a new curiosity every evening."
-                 if rubric else "🌍 World Explained: a new curiosity about our world every evening.")
+        intro = (f"{rubric['emoji']} {rubric['name']} Week on World in a Shot: new cartoon stories every day."
+                 if rubric else "🌍 World in a Shot: true stories, told as tiny cartoons. New ones every day.")
         description = (
             f"{intro}\n\n"
             f"{script['description']}\n\n"
             + (f"💬 {script['question']}\n\n" if script.get("question") else "")
             + "Sources (Wikipedia, CC BY-SA):\n" + "\n".join(f"• {s['title']}: {s['link']}" for s in sources)
             + "\n\nNarration voice is AI-generated. "
-            + (drawn.CREDIT if scenes else "Maps: Natural Earth.")
+            + (cartoon.CREDIT if plan else drawn.CREDIT if scenes else "Maps: Natural Earth.")
             + (" Visuals: " + "; ".join(visuals) + "." if visuals else "")
             + ("\nPhotos and clips (free licences):\n" + "\n".join(credits) if credits else "")
             + (f"\n{assemble.music_credit()}" if assemble.music_credit() else "") + "\n\n" + " ".join(tags)
@@ -352,7 +391,7 @@ def main() -> None:
                         "theme": pick.get("theme"), "category": "explained", "length": variant,
                         "words": sum(len(sc["narration"].split()) for sc in script["scenes"]),
                         "seasonal": bool(pick.get("seasonal")), "question": script.get("question", ""),
-                        "rubric": (rubric or {}).get("key"), "style": drawn.STYLE_TAG if scenes else "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
+                        "rubric": (rubric or {}).get("key"), "format": script.get("format"), "style": cartoon.STYLE_TAG if plan else drawn.STYLE_TAG if scenes else "dyn-v1" if dyn else "doc-v1" if doc else "reel-v1", "mood": mood or None,
                         "cover": (art or {}).get("text"), "cover_color": (art or {}).get("color"),
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})

@@ -158,7 +158,7 @@ class Brain:
             for attempt in range(2):
                 try:
                     r = requests.post(url, timeout=180, headers={"Authorization": f"Bearer {token}"}, json={
-                        "model": model, "temperature": temperature, "max_tokens": 4000,
+                        "model": model, "temperature": temperature, "max_tokens": 12000 if len(prompt) > 15000 else 4000,
                         "messages": [{"role": "system", "content": "You answer with one valid JSON object only, no other text."},
                                      {"role": "user", "content": prompt}]})
                     if not r.ok:
@@ -368,7 +368,7 @@ Return JSON:
         script = self.ask(prompt, temperature=0.8)
         return _normalise_script(script)
 
-    def verify(self, script: dict, sources: list, headline: str = "", compare_headline: bool = True) -> dict:
+    def verify(self, script: dict, sources: list, headline: str = "", compare_headline: bool = True, note: str = "") -> dict:
         source_block = "\n\n".join(f"SOURCE {i+1} ({s['source']}): {s['title']}\n{s['text']}" for i, s in enumerate(sources))
         narration = "\n".join(f"- {sc['narration']}" for sc in script["scenes"])
         outlet = headline or (sources[0]["title"] if sources else "")
@@ -391,6 +391,7 @@ the correction itself must be supported by the sources. Phrases that only announ
             extra = """
 6. SAFETY: reject (approved false) if the video works as step-by-step instructions for dangerous work (electricity,
    gas, chemicals, heights, weapons, medicine) or presents a rule of one country as true everywhere."""
+        extra += note
         prompt = f"""{intro}
 OUR TITLE: {script['title']}
 OUR FIRST SENTENCE: {script['scenes'][0]['narration']}
