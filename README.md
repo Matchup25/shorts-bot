@@ -1,6 +1,17 @@
 # Shorts bot
 
-Every day this repository makes one English YouTube Short from real news and publishes it automatically.
+**Since Dec 29 2026 all Shorts are cartoon stories** (45-60 s, four a day, also posted as Reels): a hero, clear stages, a counter in the
+corner and a joke at the end, with facts from Wikipedia and a strict fact-check.
+
+- `bot/curiosity.py` runs the whole job (`.github/workflows/curiosity.yml`; times in `config.yaml` -> `curiosity.publish_times`)
+- `bot/story.py` ideas, script, comedy editor; `bot/cartoon.py` the director: chooses place, characters, costumes, faces and things for every shot
+- `video/src/cartoon/` the library, all drawn by code: `people.ts` (hair, beards, hats, 123 costumes, 38 poses, 27 faces), `places.ts` (65 places),
+  `own.ts` (our own things, next to 900+ from the emoji library), `shots.ts` (kinds of shot, captions, cover).
+  Added something? Run `node scripts/cartoon-catalog.mjs` inside `video/`, then the AI can use it.
+- To go back: in `config.yaml` set `style: classic`, `news_shorts: true`, `weekly_show: true`.
+
+## Before (news Shorts, now switched off)
+Every day this repository made one English YouTube Short from real news and published it automatically.
 
 1. **Researcher** – reads fresh stories from BBC, Sky News, CNN, The Guardian, NPR, Al Jazeera and CBS (`bot/news.py`)
 2. **Editor + writer** – Gemini picks the most surprising story and writes a 45-second script (`bot/brain.py`)

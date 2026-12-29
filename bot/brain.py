@@ -43,7 +43,8 @@ class Brain:
     def __init__(self, cfg: dict):
         from google import genai
         self.genai = genai
-        self.client = genai.Client(api_key=env("GEMINI_API_KEY"))
+        # an answer that takes more than 4 minutes never comes: ask somebody else
+        self.client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=genai.types.HttpOptions(timeout=240_000))
         self.models = list(cfg.get("gemini_models") or ["gemini-flash-latest"])
         self.cfg = cfg
         self._working_model = None
@@ -96,18 +97,54 @@ class Brain:
         self._exhausted = set(self._daily_out)
         return self._ask_gemini(prompt, temperature, prefer, patience=900, slow=True)
 
+    def ask_best(self, prompt: str, temperature: float = 0.7) -> dict:
+        """For the work that needs talent (writing, jokes, directing): the strongest free models first, each has its own
+        daily allowance; then the usual ones."""
+        import os
+        if os.environ.get("LLM_FORCE", "").lower() != "cloudflare":
+            res = self._prefer(prompt, temperature, self.cfg.get("writer_models"))
+            if res is not None:
+                return res
+        if not self._cloudflare_down:      # a big open model writes better than Gemini's light one
+            try:
+                return self._ask_cloudflare(prompt, temperature)
+            except Exception as exc:
+                self._cloudflare_down = "429" in str(exc) or "neurons" in str(exc) or "not set up" in str(exc)
+        return self.ask(prompt, temperature)
+
+    def _prefer(self, prompt: str, temperature: float, models: list | None) -> dict | None:
+        """The answer of the first of these models that works now, or None."""
+        from google.genai import types
+        cfg = types.GenerateContentConfig(temperature=temperature, response_mime_type="application/json", max_output_tokens=32000)
+        for model in models or []:
+            for attempt in range(2):
+                if model in self._daily_out:
+                    break
+                try:
+                    resp = self.client.models.generate_content(model=model, contents=prompt, config=cfg)
+                    time.sleep(float(self.cfg.get("gemini_pause_seconds", 2)))
+                    data = _parse_json(resp.text)
+                    log(f"  (answered by {model})")
+                    return data
+                except Exception as exc:
+                    msg = str(exc)
+                    if any(x in msg for x in ("PerDay", "404", "NOT_FOUND", "limit: 0")) or "per day" in msg.lower():
+                        self._daily_out.add(model)       # gone for today: don't ask it again in this run
+                        self._exhausted.add(model)
+                    log(f"  {model} not usable now ({msg[:70]})")
+                    if model not in self._daily_out and attempt == 0:
+                        time.sleep(8)
+        return None
+
     def _ask_gemini(self, prompt: str, temperature: float, prefer: list | None = None,
                     patience: int = 300, slow: bool = False) -> dict:
         from google.genai import types
         cfg = types.GenerateContentConfig(temperature=temperature, response_mime_type="application/json")
         started = time.time()
-        for model in prefer or []:
-            try:
-                resp = self.client.models.generate_content(model=model, contents=prompt, config=cfg)
-                time.sleep(float(self.cfg.get("gemini_pause_seconds", 2)))
-                return _parse_json(resp.text)
-            except Exception as exc:
-                log(f"  {model} not usable now ({str(exc)[:70]}), using the normal model")
+        if prefer:
+            res = self._prefer(prompt, temperature, prefer)
+            if res is not None:
+                return res
         candidates = ([self._working_model] if self._working_model else []) + self.models
         last_error = None
         for round_ in range(2):
@@ -158,7 +195,7 @@ class Brain:
             for attempt in range(2):
                 try:
                     r = requests.post(url, timeout=180, headers={"Authorization": f"Bearer {token}"}, json={
-                        "model": model, "temperature": temperature, "max_tokens": 4000,
+                        "model": model, "temperature": temperature, "max_tokens": 12000 if len(prompt) > 15000 else 4000,
                         "messages": [{"role": "system", "content": "You answer with one valid JSON object only, no other text."},
                                      {"role": "user", "content": prompt}]})
                     if not r.ok:
@@ -368,7 +405,7 @@ Return JSON:
         script = self.ask(prompt, temperature=0.8)
         return _normalise_script(script)
 
-    def verify(self, script: dict, sources: list, headline: str = "", compare_headline: bool = True) -> dict:
+    def verify(self, script: dict, sources: list, headline: str = "", compare_headline: bool = True, note: str = "") -> dict:
         source_block = "\n\n".join(f"SOURCE {i+1} ({s['source']}): {s['title']}\n{s['text']}" for i, s in enumerate(sources))
         narration = "\n".join(f"- {sc['narration']}" for sc in script["scenes"])
         outlet = headline or (sources[0]["title"] if sources else "")
@@ -391,6 +428,7 @@ the correction itself must be supported by the sources. Phrases that only announ
             extra = """
 6. SAFETY: reject (approved false) if the video works as step-by-step instructions for dangerous work (electricity,
    gas, chemicals, heights, weapons, medicine) or presents a rule of one country as true everywhere."""
+        extra += note
         prompt = f"""{intro}
 OUR TITLE: {script['title']}
 OUR FIRST SENTENCE: {script['scenes'][0]['narration']}
@@ -842,9 +880,16 @@ def _parse_json(text: str) -> dict:
         return data
     except json.JSONDecodeError:
         match = re.search(r"\{.*\}", text, flags=re.DOTALL)
-        if match:
-            return json.loads(match.group(0))
-        raise
+        try:
+            if match:
+                return json.loads(match.group(0))
+            raise
+        except json.JSONDecodeError:
+            from json_repair import repair_json      # a missing comma or bracket in a long answer
+            data = repair_json(text, return_objects=True)
+            if isinstance(data, dict) and data:
+                return data
+            raise
 
 
 def _normalise_script(script: dict) -> dict:

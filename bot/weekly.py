@@ -70,6 +70,12 @@ def prepare(count: int, test: bool) -> None:
     date_short, date_spoken = _labels(now)
 
     out = os.environ.get("GITHUB_OUTPUT")
+    if not test and cfg.get("weekly_show", True) is False:
+        log("The Sunday news show is switched off (config: weekly_show).")
+        if out:
+            with open(out, "a") as fh:
+                fh.write("skip=true\nframes=0\n")
+        return
     if not test:
         slot = _sunday_slot(cfg, now)
         hist_path = DATA / "weekly_history.json"

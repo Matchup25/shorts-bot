@@ -26,6 +26,7 @@ story_times: ["12:47", "15:47", "18:47", "21:47", "00:47", "03:47"]   # Zurich t
 
 # Weekly show (every Sunday): number of stories and time it goes live
 weekly_stories: 15
+weekly_show: false    # Dec 29 2026: off, the channel shows only cartoon stories (true = back on)
 weekly_publish_time: "19:00"
 
 # How many Shorts to make each time the bot runs (1 is recommended)
@@ -47,6 +48,10 @@ voice_speed: 1.08
 #   dynamic: (Dec 22 2026) checked real footage like documentary, but a new shot about every 2 s and bright pictures.
 #            Why: the documentary videos got a median of 15 views, the earlier fast ones 92 in the same two weeks.
 video_style: dynamic
+# Dec 29 2026 (channel owner's choice): ALL Shorts are cartoon stories of 45-60 seconds: round characters, costumes, places,
+# a counter in the corner, a joke at the end (bot/story.py writes them, bot/cartoon.py directs, video/src/cartoon draws).
+# Any other word brings back the earlier styles (drawn / video_style).
+style: cartoon
 # Drawn style (Dec 22 2026, the channel owner's choice for ALL Shorts): marker drawings on white paper that move
 # (bot/drawn.py). When a story cannot be drawn, that one video uses video_style above, so nothing is lost.
 #   always = every news Short and curiosity;  alternate = every other one;  off = never
@@ -83,10 +88,14 @@ ai_disclosure: true
 max_story_age_hours: 36
 
 # Gemini models to try, in order (the bot falls back automatically)
+# Dec 29 2026: the light model does the small jobs, so that the daily allowance of the strong ones is left for writing.
 gemini_models:
+  - gemini-3.5-flash-lite
   - gemini-3.5-flash
   - gemini-flash-latest
-  - gemini-3.5-flash-lite
+# writing, jokes and directing (bot/story.py, bot/cartoon.py); a name that does not exist or is used up is skipped
+writer_models: [gemini-3.8-flash, gemini-3.5-flash]
+checker_models: [gemini-3.5-flash]     # the fact-check of the cartoon stories
 
 # Topics the bot must avoid (keeps videos advertiser-friendly)
 avoid_topics:
@@ -143,8 +152,10 @@ curiosity:
   # US evening prime time (37% of viewers are in the US): 19:00 and 22:00 New York = 01:00 and 04:00 in Zurich,
   # so they never clash with the news Shorts (07:00, 13:00, 19:00 Zurich). Times below are New York time.
   # Dec 22 2026: one a day, the best topic only (the 22:00 one got a median of 40 views, the 19:00 one 60).
-  publish_times: ["19:00"]
-  timezone: America/New_York
+  # Dec 29 2026: cartoon stories take over the news Shorts' times too: 07:00, 13:00, 19:00 and 01:00 Zurich
+  # (01:00 = 19:00 in New York).
+  publish_times: ["01:00", "07:00", "13:00", "19:00"]
+  timezone: Europe/Zurich
   instagram_tags: ["#didyouknow", "#facts"]
   # themes for weeks without a rubric (and the mix before Dec 7)
   themes: [geography and borders, geopolitics, history, science and nature, space, economics and money,
@@ -152,7 +163,7 @@ curiosity:
   # Dec 7: the length test is over: 7 videos of ~25-30 s got a median of 84 views, 7 of ~35-40 s only 39.
   # All curiosities are now ~25-30 s.
   lengths:
-    short: {words: [60, 72], min: 55, max: 82}       # ~25-30 s
+    story: {words: [130, 148], min: 118, max: 162}   # Dec 29: cartoon stories, 45-60 s (was ~25-30 s)
   # Dec 14 2026 (channel owner's choice): cinematic AI pictures for every scene (video_style: documentary).
   # false = real archive photos and stock clips first, as before.
   # Dec 22 2026: false again: one dark AI still per scene held for 4-5 s, median 14 views against 96 with real clips.
@@ -251,6 +262,6 @@ compilation:
   playlist: "World Explained: the week in curiosities"
 
 # Dec 2: news Shorts are back (3 a day at publish_times above): they got ~4x more views than curiosities.
-news_shorts: true
+news_shorts: false    # Dec 29 2026: only cartoon stories now; their times are in curiosity.publish_times
 # Instagram stories: only "DID YOU KNOW?" cards (no more "LAST MINUTE" news flashes)
 story_kinds: ["fact"]

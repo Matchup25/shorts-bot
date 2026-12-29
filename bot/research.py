@@ -29,6 +29,9 @@ def _extract(title: str) -> dict | None:
     return {"source": "Wikipedia", "title": page["title"], "link": page.get("fullurl", ""), "text": text[:12000]}
 
 
+# legends and fiction must never be told as history (Dec 29 2026: a knight's "day" came out of a 14th-century poem)
+FICTION = re.compile(r"\b(romance|poem|epic|legend|legendary|myth|mythology|mythological|mythical|fictional|folklore|folk tale|fairy tale|play by|tragedy)\b", re.I)
+
 STOP = {"how", "a", "an", "the", "is", "are", "does", "do", "work", "works", "really", "made", "why", "what"}
 
 
@@ -61,6 +64,8 @@ def relevant(art: dict, topic: str) -> bool:
         return False
     first = re.split(r"(?<=[.!?])\s", art["text"][:600], maxsplit=1)[0]
     if MEDIA.search(first) and not MEDIA.search(topic):
+        return False
+    if FICTION.search(first) and not FICTION.search(topic):
         return False
     return bool(_words(title) & _words(topic))
 
