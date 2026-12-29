@@ -196,7 +196,8 @@ Return JSON: {{"scenes": ["<narration of scene 1>", "..."], "claims": ["<every f
 
 CHECK_NOTE = """
 7. This is a comic cartoon story. NOT claims of ours, never list them as impressions and never reject them: obvious jokes and asides,
-   the premise that "you" are the hero, the hero's feelings, and the hero's illustrative age or hour. But anything a viewer would
+   the premise that "you" are the hero, the hero's feelings, and the hero's illustrative age or hour, and the
+   thought experiment of a "what happens if you..." story (it does not claim that anybody can really go there or survive it). But anything a viewer would
    take home as a fact (numbers, requirements, order of events, who did what, "NASA picked ten") must be in the sources.
    Reject events from a legend, poem, novel or film told as if they had happened, and anything gory.
    Reject a joke that could be mistaken for a fact, or that laughs at victims, a religion, a people or an illness."""

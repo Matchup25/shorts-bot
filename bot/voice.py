@@ -99,7 +99,7 @@ def align(clip: np.ndarray, text: str) -> list | None:
     """Where every word really is in the recording (seconds), so that captions and cuts fall on the word. None = unknown."""
     try:
         from pocketsphinx import Decoder
-        dec = _ALIGN.get("dec") or _ALIGN.setdefault("dec", Decoder(samprate=16000, bestpath=False, loglevel="FATAL"))
+        dec = _ALIGN.get("dec") or _ALIGN.setdefault("dec", Decoder(samprate=16000, bestpath=False, loglevel="FATAL", beam=1e-100, wbeam=1e-80, pbeam=1e-100))
         words, spoken = text.split(), []
         for w in words:
             k = re.sub(r"[^a-z']", "", w.lower()) if not re.search(r"\d", w) else ""
@@ -119,7 +119,7 @@ def align(clip: np.ndarray, text: str) -> list | None:
         dec.start_utt()
         dec.process_raw(pcm, full_utt=True)
         dec.end_utt()
-        seg = [s for s in dec.seg() if not s.word.startswith(("<", "[", "+"))]
+        seg = [s for s in dec.seg() or [] if not s.word.startswith(("<", "[", "+"))]
         if len(seg) != len(words):
             return None
         return [{"word": w, "start": s.start_frame / 100, "end": (s.end_frame + 1) / 100} for w, s in zip(words, seg)]

@@ -59,7 +59,7 @@ const air = (shot, u, len) => {
   const TS = { S: 170, M: 240, L: 330, XL: 420 };
   const all = list.flatMap((q) => Array.from({ length: Math.min(6, q.count || 1) }, (_, j) => ({ ...q, at0: (q.at0 || 0) + j * 0.1 })));
   const n = all.length, slot = 980 / n;
-  all.forEach((q, i) => { const busy = (shot.people || []).length > 0, z = Math.min(busy ? 250 : 420, TS[q.size] || 240, slot * 0.92); thing({ ...q, motion: q.motion || "float" }, 50 + slot * (n === 1 && busy ? { left: 0.22, right: 0.8 }[q.at] ?? 0.72 : i + 0.5), (busy ? 690 : 800) + (i % 2 ? 46 : 0), z, u, len); });
+  all.forEach((q, i) => { const busy = (shot.people || []).length > 0, z = Math.min(busy ? 250 : 420, TS[q.size] || 240, slot * 0.92); thing({ ...q, label: n > 1 && i === 0 ? "" : q.label, motion: q.motion || "float" }, 50 + slot * (n === 1 && busy ? { left: 0.22, right: 0.8 }[q.at] ?? 0.72 : i + 0.5), (busy ? 690 : 800) + (i % 2 ? 46 : 0), z, u, len); });
 };
 const falling = (shot, u) => { (shot.things || []).filter((q) => q.level === "rain").forEach((q) => { for (let i = 0; i < 16; i++) { const p = (u * 0.55 + i * 0.0625 * 1.0) % 1; at(((i * 233) % 1060) + 10, p * 2300 - 200, 1, u * 2 + i, () => sprite(q.name, 0, 60, 120)); } }); };
 
