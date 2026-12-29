@@ -223,6 +223,9 @@ def main() -> None:
         if not sources:
             log("  no encyclopedia article found, next topic")
             continue
+        if toon and sum(len(s["text"]) for s in sources) < 5000:
+            log("  not enough facts for a whole story, next topic")
+            continue
         variant, size = length_variant(cfg, history)
         lo, hi = size["words"]
         log(f"  length: {variant} ({lo}-{hi} words)")

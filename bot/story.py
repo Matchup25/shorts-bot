@@ -97,6 +97,9 @@ TRUTH
 - A joke is allowed only when nobody could take it for a fact (an obvious exaggeration, a reaction, an aside). It must never
   change what happened, and never laugh at victims, illness, a religion, a people, a body or a poor person.
 - If only one country does it that way, name the country. If the sources are not sure, say "probably" or "legend says".
+- A legend, a poem, a novel or a film is NOT history: leave it out, or say clearly that it is a legend.
+- Family friendly: no beheadings, blood, torture, wounds or dead bodies. If the history was cruel, say it lightly and from a distance, or choose
+  another fact.
 - Never give instructions somebody could copy to hurt themselves or others.
 
 ALSO
@@ -104,7 +107,7 @@ ALSO
   Roman Soldier"). A number in the title or in scene 1 must appear in the sources as it is.
 - "counter": what the little calendar in the corner counts in this story: AGE, YEAR, DAY, HOUR, TIME, STEP or RULE.
 - Each scene has "counter": the value at that point ("24", "1912", "6 AM", "3"), true or clearly part of the game (for "you" stories
-  a plausible age is fine), never going backwards. YEAR only for calendar years that the sources give; when in doubt use STEP; and "role": 1-2 words, what the hero is NOW ("NOBODY", "TRAINEE", "KING").
+  a plausible age is fine), never going backwards. YEAR only for calendar years that the sources give; when in doubt use STEP; and "role": 1-2 plain modern English words, what the hero is NOW ("NOBODY", "TRAINEE", "KING").
 - "headline": 2-4 words that sum up the scene.
 - "punch": "" for every scene. "visual": {{}} for every scene.
 - "emphasis": 3-8 single key words copied from the narration.
@@ -127,7 +130,8 @@ Return JSON:
     kept = [s for s in raw.get("scenes", [])[:8] if str(s.get("narration", "")).strip()]
     for sc, src in zip(script["scenes"], kept):
         sc["counter"] = re.sub(r"\s+", " ", str(src.get("counter") or "")).strip()[:8]
-        sc["role"] = re.sub(r"[^\w &'/-]", "", str(src.get("role") or "")).strip()[:16]
+        role = str(src.get("role") or "")
+        sc["role"] = "" if re.search(r"[^\x00-\x7f]", role) else re.sub(r"[^\w &'/-]", "", role).strip()[:16]
     script["counter"] = re.sub(r"[^A-Za-z ]", "", str(raw.get("counter") or "STEP")).strip().upper()[:8] or "STEP"
     script["category"] = "explained"
     script["format"] = kind or "path"
@@ -174,6 +178,7 @@ RULES
   "Great for your hair. Less great for your head."). Each aside is different, comes out of this very story, and is understood at once.
 - To make a scene longer add a concrete, picturable detail from the sources, never filler and never a repetition.
 - The last scene ends on the best joke of all, in its final 3-6 words: a true detail that makes the whole effort look silly, or a call-back to the beginning.
+- Leave out blood, beheadings and torture, and anything that comes from a legend, a poem or a novel.
 - Every fact stays exactly as certain as in the sources: no new numbers, reasons, feelings of real people or events that are not in them. No jokes about
   death, victims, bodies, religions or peoples. No "but wait", "imagine", "you won't believe", "fun fact", em dashes or emojis.
 {"- These problems were found in an earlier version, do not bring them back:" + chr(10) + feedback if feedback else ""}
@@ -193,6 +198,7 @@ CHECK_NOTE = """
 7. This is a comic cartoon story. NOT claims of ours, never list them as impressions and never reject them: obvious jokes and asides,
    the premise that "you" are the hero, the hero's feelings, and the hero's illustrative age or hour. But anything a viewer would
    take home as a fact (numbers, requirements, order of events, who did what, "NASA picked ten") must be in the sources.
+   Reject events from a legend, poem, novel or film told as if they had happened, and anything gory.
    Reject a joke that could be mistaken for a fact, or that laughs at victims, a religion, a people or an illness."""
 
 

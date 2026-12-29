@@ -13,3 +13,4 @@ cryptography
 opencv-python-headless<5   # face check for archive photos (Haar cascades)
 cairosvg                   # drawn style: a quick picture of an AI drawing, to check it
 pocketsphinx               # finds every spoken word in the recording: captions and cuts exactly on the word
+json-repair                # a long AI answer with one missing comma is still usable

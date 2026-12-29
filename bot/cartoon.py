@@ -467,6 +467,27 @@ def _split(shots: list, words: list, cast: dict) -> list:
     return out
 
 
+LIVELY = {"shock": "panic", "scared": "cower", "happy": "cheer", "laugh": "clap", "smug": "hips", "proud": "hips", "think": "think", "talk": "point", "shout": "pointup",
+          "flat": "shrug", "bored": "hips", "dizzy": "panic", "pain": "panic", "love": "hug", "evil": "clap", "smile": "wave", "crazy": "dance", "cry": "facepalm", "sad": "facepalm"}
+CROWDED = {"street", "city", "market", "castlehall", "school", "office", "restaurant", "stadium", "airport", "trainstation", "rome", "colosseum", "medieval", "village",
+           "throneroom", "church", "museum", "shop", "beach", "park", "factory", "gym", "battlefield", "ship", "courtroom", "greece", "egypt"}
+
+
+def _enliven(scenes: list, cast: dict) -> None:
+    """Nobody just stands there, and busy places are not empty (the light AI model forgets both)."""
+    hero_wears = next(iter(cast.values()))["costume"]
+    for n, s in enumerate(s for x in scenes for s in x):
+        if s["kind"] != "scene":
+            continue
+        for p in s["people"]:
+            if p["pose"] == "stand":
+                p["pose"] = LIVELY.get(p["face"], "stand")
+        if len(s["people"]) == 1 and not s["things"] and not s.get("extras") and s["place"] in CROWDED and n % 2 == 0:
+            s["extras"] = 3 + n % 3
+            if hero_wears in PAST and not s.get("extrasCostume"):
+                s["extrasCostume"] = "peasant" if hero_wears in ("servant", "king", "queen", "knight", "nobleman", "lady", "prince", "princess", "monk") else hero_wears
+
+
 def _dress(shots: list, cast: dict) -> list:
     """Within a scene everybody keeps the clothes they were given, also in the close-ups; in space they wear a space suit."""
     wears, place = {}, None
@@ -505,6 +526,7 @@ def _parse(data: dict, script: dict, lib: dict) -> tuple:
             shots = [({}, s) for s in simple_scene(sc, cast, lib, place, i)]
             problems.append(f"Scene {i + 1} had no shots.")
         scenes.append(_dress(_split(shots, words, cast), cast))
+    _enliven(scenes, cast)
     flat = [s for x in scenes for s in x]
     if len({s["kind"] for s in flat}) < 3:
         problems.append("Almost every shot is of the same kind: use at least 4 kinds.")
@@ -514,6 +536,9 @@ def _parse(data: dict, script: dict, lib: dict) -> tuple:
         problems.append(f"{same} shots are identical to the one before: change pose, face, place or kind.")
     if len(flat) < 2 * len(scenes) - 2:
         problems.append(f"Only {len(flat)} shots: give 2-4 per scene.")
+    alone = sum(1 for s in flat if len(s["people"]) == 1 and s["kind"] == "scene" and not s.get("extras"))
+    if len(cast) < 2 or alone > 0.75 * max(1, sum(1 for s in flat if s["kind"] == "scene")):
+        problems.append("The hero is almost always alone: put other characters in the cast (2-4) and in the shots; they react, laugh, give orders.")
     if missing:
         problems.append(f"These things are not in the library, use other names: {sorted(set(missing))}.")
     return cast, scenes, problems, missing
