@@ -1730,7 +1730,7 @@
         "view": 94,
         "like": 0,
         "comment": 1,
-        "age_days": 29.27
+        "age_days": 29.87
       },
       "1d": {
         "view": 81,
@@ -1744,9 +1744,9 @@
       }
     },
     "retention": {
-      "views": 94,
-      "avg_pct": 55.4,
-      "avg_sec": 9
+      "views": 64,
+      "avg_pct": 66.4,
+      "avg_sec": 11
     }
   },
   {
@@ -1824,7 +1824,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 29.02
+        "age_days": 29.62
       },
       "2d": {
         "view": 49,
@@ -1913,7 +1913,7 @@
         "view": 96,
         "like": 0,
         "comment": 1,
-        "age_days": 28.77
+        "age_days": 29.37
       },
       "2d": {
         "view": 96,
@@ -1982,7 +1982,7 @@
         "view": 82,
         "like": 0,
         "comment": 1,
-        "age_days": 28.27
+        "age_days": 28.87
       },
       "2d": {
         "view": 62,
@@ -2075,7 +2075,7 @@
         "view": 250,
         "like": 2,
         "comment": 3,
-        "age_days": 28.02
+        "age_days": 28.62
       },
       "1d": {
         "view": 207,
@@ -2174,7 +2174,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 26.14
+        "age_days": 26.74
       },
       "1d": {
         "view": 32,
@@ -2264,7 +2264,7 @@
         "view": 52,
         "like": 1,
         "comment": 1,
-        "age_days": 25.9
+        "age_days": 26.49
       },
       "1d": {
         "view": 47,
@@ -2354,7 +2354,7 @@
         "view": 109,
         "like": 0,
         "comment": 1,
-        "age_days": 25.78
+        "age_days": 26.37
       },
       "1d": {
         "view": 116,
@@ -2449,7 +2449,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 25.27
+        "age_days": 25.87
       },
       "1d": {
         "view": 33,
@@ -2545,7 +2545,7 @@
         "view": 24,
         "like": 1,
         "comment": 1,
-        "age_days": 25.02
+        "age_days": 25.62
       },
       "1d": {
         "view": 16,
@@ -2643,7 +2643,7 @@
         "view": 14,
         "like": 1,
         "comment": 1,
-        "age_days": 24.77
+        "age_days": 25.37
       },
       "1d": {
         "view": 12,
@@ -2737,7 +2737,7 @@
         "view": 175,
         "like": 1,
         "comment": 1,
-        "age_days": 24.27
+        "age_days": 24.87
       },
       "1d": {
         "view": 85,
@@ -2833,10 +2833,10 @@
     "music": "Destiny",
     "stats": {
       "latest": {
-        "view": 56,
+        "view": 58,
         "like": 0,
         "comment": 1,
-        "age_days": 24.02
+        "age_days": 24.62
       },
       "1d": {
         "view": 44,
@@ -2926,7 +2926,7 @@
         "view": 111,
         "like": 0,
         "comment": 1,
-        "age_days": 23.77
+        "age_days": 24.37
       },
       "1d": {
         "view": 66,
@@ -3020,7 +3020,7 @@
         "view": 220,
         "like": 0,
         "comment": 1,
-        "age_days": 23.28
+        "age_days": 23.87
       },
       "1d": {
         "view": 192,
@@ -3119,7 +3119,7 @@
         "view": 115,
         "like": 0,
         "comment": 1,
-        "age_days": 23.02
+        "age_days": 23.62
       },
       "1d": {
         "view": 93,
@@ -3217,7 +3217,7 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 22.77
+        "age_days": 23.37
       },
       "1d": {
         "view": 14,
@@ -3315,7 +3315,7 @@
         "view": 49,
         "like": 0,
         "comment": 1,
-        "age_days": 22.27
+        "age_days": 22.87
       },
       "1d": {
         "view": 43,
@@ -3414,7 +3414,7 @@
         "view": 944,
         "like": 26,
         "comment": 7,
-        "age_days": 22.02
+        "age_days": 22.62
       },
       "1d": {
         "view": 543,
@@ -3509,7 +3509,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 21.77
+        "age_days": 22.37
       },
       "1d": {
         "view": 17,
@@ -3607,7 +3607,7 @@
         "view": 108,
         "like": 0,
         "comment": 1,
-        "age_days": 21.27
+        "age_days": 21.87
       },
       "1d": {
         "view": 67,
@@ -3705,7 +3705,7 @@
         "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 21.02
+        "age_days": 21.62
       },
       "1d": {
         "view": 37,
@@ -3804,7 +3804,7 @@
         "view": 73,
         "like": 1,
         "comment": 1,
-        "age_days": 20.77
+        "age_days": 21.37
       },
       "1d": {
         "view": 68,
@@ -3900,7 +3900,7 @@
         "view": 21,
         "like": 0,
         "comment": 1,
-        "age_days": 20.27
+        "age_days": 20.87
       },
       "1d": {
         "view": 13,
@@ -4000,7 +4000,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 20.02
+        "age_days": 20.62
       },
       "1d": {
         "view": 13,
@@ -4091,7 +4091,7 @@
         "view": 66,
         "like": 0,
         "comment": 1,
-        "age_days": 19.77
+        "age_days": 20.37
       },
       "1d": {
         "view": 57,
@@ -4186,7 +4186,7 @@
         "view": 29,
         "like": 0,
         "comment": 1,
-        "age_days": 19.27
+        "age_days": 19.87
       },
       "1d": {
         "view": 30,
@@ -4282,10 +4282,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 92,
+        "view": 93,
         "like": 0,
         "comment": 1,
-        "age_days": 19.02
+        "age_days": 19.62
       },
       "1d": {
         "view": 52,
@@ -4380,7 +4380,7 @@
         "view": 173,
         "like": 0,
         "comment": 1,
-        "age_days": 18.77
+        "age_days": 19.37
       },
       "1d": {
         "view": 139,
@@ -4475,7 +4475,7 @@
         "view": 444,
         "like": 2,
         "comment": 1,
-        "age_days": 18.27
+        "age_days": 18.87
       },
       "1d": {
         "view": 321,
@@ -4574,7 +4574,7 @@
         "view": 153,
         "like": 0,
         "comment": 1,
-        "age_days": 18.02
+        "age_days": 18.62
       },
       "1d": {
         "view": 103,
@@ -4666,10 +4666,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 62,
+        "view": 63,
         "like": 0,
         "comment": 1,
-        "age_days": 17.77
+        "age_days": 18.37
       },
       "1d": {
         "view": 61,
@@ -4764,7 +4764,7 @@
         "view": 28,
         "like": 0,
         "comment": 1,
-        "age_days": 17.27
+        "age_days": 17.87
       },
       "1d": {
         "view": 24,
@@ -4863,7 +4863,7 @@
         "view": 47,
         "like": 0,
         "comment": 1,
-        "age_days": 17.02
+        "age_days": 17.62
       },
       "1d": {
         "view": 35,
@@ -4943,7 +4943,7 @@
         "view": 19,
         "like": 0,
         "comment": 1,
-        "age_days": 16.77
+        "age_days": 17.37
       },
       "1d": {
         "view": 12,
@@ -5027,10 +5027,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 53,
+        "view": 54,
         "like": 0,
         "comment": 1,
-        "age_days": 16.27
+        "age_days": 16.87
       },
       "1d": {
         "view": 41,
@@ -5122,7 +5122,7 @@
         "view": 50,
         "like": 0,
         "comment": 0,
-        "age_days": 16.02
+        "age_days": 16.62
       },
       "1d": {
         "view": 46,
@@ -5210,10 +5210,10 @@
     "style": "reel-v1",
     "stats": {
       "latest": {
-        "view": 186,
+        "view": 185,
         "like": 2,
         "comment": 1,
-        "age_days": 15.77
+        "age_days": 16.37
       },
       "1d": {
         "view": 134,
@@ -5312,7 +5312,7 @@
         "view": 261,
         "like": 0,
         "comment": 1,
-        "age_days": 15.27
+        "age_days": 15.87
       },
       "1d": {
         "view": 255,
@@ -5411,7 +5411,7 @@
         "view": 27,
         "like": 0,
         "comment": 1,
-        "age_days": 15.02
+        "age_days": 15.62
       },
       "1d": {
         "view": 25,
@@ -5510,7 +5510,7 @@
         "view": 95,
         "like": 0,
         "comment": 1,
-        "age_days": 14.77
+        "age_days": 15.37
       },
       "1d": {
         "view": 75,
@@ -5605,7 +5605,7 @@
         "view": 173,
         "like": 0,
         "comment": 1,
-        "age_days": 14.27
+        "age_days": 14.87
       },
       "1d": {
         "view": 151,
@@ -5704,7 +5704,7 @@
         "view": 106,
         "like": 0,
         "comment": 1,
-        "age_days": 14.02
+        "age_days": 14.62
       },
       "1d": {
         "view": 91,
@@ -5723,7 +5723,7 @@
       }
     },
     "retention": {
-      "views": 105,
+      "views": 106,
       "avg_pct": 44.3,
       "avg_sec": 8
     }
@@ -5804,7 +5804,7 @@
         "view": 31,
         "like": 1,
         "comment": 1,
-        "age_days": 13.77
+        "age_days": 14.37
       },
       "1d": {
         "view": 29,
@@ -5900,7 +5900,7 @@
         "view": 43,
         "like": 1,
         "comment": 1,
-        "age_days": 13.27
+        "age_days": 13.87
       },
       "1d": {
         "view": 33,
@@ -6000,7 +6000,7 @@
         "view": 23,
         "like": 1,
         "comment": 1,
-        "age_days": 13.02
+        "age_days": 13.62
       },
       "1d": {
         "view": 22,
@@ -6100,7 +6100,7 @@
         "view": 46,
         "like": 0,
         "comment": 1,
-        "age_days": 12.77
+        "age_days": 13.37
       },
       "1d": {
         "view": 43,
@@ -6200,7 +6200,7 @@
         "view": 16,
         "like": 1,
         "comment": 1,
-        "age_days": 12.27
+        "age_days": 12.87
       },
       "1d": {
         "view": 20,
@@ -6300,7 +6300,7 @@
         "view": 4,
         "like": 0,
         "comment": 1,
-        "age_days": 12.02
+        "age_days": 12.62
       },
       "1d": {
         "view": 3,
@@ -6396,7 +6396,7 @@
         "view": 8,
         "like": 0,
         "comment": 1,
-        "age_days": 11.27
+        "age_days": 11.87
       },
       "1d": {
         "view": 6,
@@ -6496,7 +6496,7 @@
         "view": 13,
         "like": 0,
         "comment": 1,
-        "age_days": 11.02
+        "age_days": 11.62
       },
       "1d": {
         "view": 17,
@@ -6596,7 +6596,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 10.77
+        "age_days": 11.37
       },
       "1d": {
         "view": 15,
@@ -6693,7 +6693,7 @@
         "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 10.27
+        "age_days": 10.87
       },
       "1d": {
         "view": 8,
@@ -6793,7 +6793,7 @@
         "view": 44,
         "like": 0,
         "comment": 1,
-        "age_days": 10.02
+        "age_days": 10.62
       },
       "1d": {
         "view": 35,
@@ -6812,7 +6812,7 @@
       }
     },
     "retention": {
-      "views": 43,
+      "views": 44,
       "avg_pct": 95.2,
       "avg_sec": 27
     }
@@ -6889,7 +6889,7 @@
         "view": 111,
         "like": 1,
         "comment": 1,
-        "age_days": 9.77
+        "age_days": 10.37
       },
       "1d": {
         "view": 80,
@@ -6908,7 +6908,7 @@
       }
     },
     "retention": {
-      "views": 105,
+      "views": 107,
       "avg_pct": 60.6,
       "avg_sec": 13
     }
@@ -6985,7 +6985,7 @@
         "view": 20,
         "like": 0,
         "comment": 1,
-        "age_days": 9.27
+        "age_days": 9.87
       },
       "1d": {
         "view": 18,
@@ -7085,7 +7085,7 @@
         "view": 277,
         "like": 5,
         "comment": 1,
-        "age_days": 9.02
+        "age_days": 9.62
       },
       "1d": {
         "view": 241,
@@ -7170,10 +7170,10 @@
     "style": "doc-v1",
     "stats": {
       "latest": {
-        "view": 370,
+        "view": 374,
         "like": 2,
         "comment": 1,
-        "age_days": 8.77
+        "age_days": 9.37
       },
       "1d": {
         "view": 201,
@@ -7192,8 +7192,8 @@
       }
     },
     "retention": {
-      "views": 360,
-      "avg_pct": 84.2,
+      "views": 364,
+      "avg_pct": 84.3,
       "avg_sec": 16
     }
   },
@@ -7269,7 +7269,7 @@
         "view": 78,
         "like": 0,
         "comment": 0,
-        "age_days": 8.27
+        "age_days": 8.87
       },
       "1d": {
         "view": 64,
@@ -7369,7 +7369,7 @@
         "view": 7,
         "like": 0,
         "comment": 1,
-        "age_days": 8.02
+        "age_days": 8.62
       },
       "1d": {
         "view": 7,
@@ -7471,7 +7471,7 @@
         "view": 36,
         "like": 2,
         "comment": 1,
-        "age_days": 7.77
+        "age_days": 8.37
       },
       "1d": {
         "view": 35,
@@ -7567,7 +7567,7 @@
         "view": 150,
         "like": 2,
         "comment": 1,
-        "age_days": 7.27
+        "age_days": 7.87
       },
       "1d": {
         "view": 90,
@@ -7586,8 +7586,8 @@
       }
     },
     "retention": {
-      "views": 146,
-      "avg_pct": 59.3,
+      "views": 149,
+      "avg_pct": 60.0,
       "avg_sec": 15
     }
   },
@@ -7667,7 +7667,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 7.02
+        "age_days": 7.62
       },
       "1d": {
         "view": 12,
@@ -7763,7 +7763,7 @@
         "view": 18,
         "like": 0,
         "comment": 1,
-        "age_days": 6.77
+        "age_days": 7.37
       },
       "1d": {
         "view": 16,
@@ -7772,6 +7772,11 @@
       },
       "2d": {
         "view": 16,
+        "like": 0,
+        "comment": 1
+      },
+      "7d": {
+        "view": 18,
         "like": 0,
         "comment": 1
       }
@@ -7851,7 +7856,7 @@
         "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 6.27
+        "age_days": 6.87
       },
       "1d": {
         "view": 2,
@@ -7928,10 +7933,10 @@
     "style": "doc-v1",
     "stats": {
       "latest": {
-        "view": 8,
+        "view": 9,
         "like": 0,
         "comment": 1,
-        "age_days": 6.02
+        "age_days": 6.62
       },
       "1d": {
         "view": 6,
@@ -8022,7 +8027,7 @@
         "view": 67,
         "like": 1,
         "comment": 1,
-        "age_days": 5.77
+        "age_days": 6.37
       },
       "1d": {
         "view": 58,
@@ -8118,7 +8123,7 @@
         "view": 26,
         "like": 0,
         "comment": 1,
-        "age_days": 5.27
+        "age_days": 5.87
       },
       "1d": {
         "view": 22,
@@ -8211,7 +8216,7 @@
         "view": 24,
         "like": 0,
         "comment": 1,
-        "age_days": 5.02
+        "age_days": 5.62
       },
       "1d": {
         "view": 18,
@@ -8308,7 +8313,7 @@
         "view": 22,
         "like": 0,
         "comment": 1,
-        "age_days": 4.77
+        "age_days": 5.37
       },
       "1d": {
         "view": 21,
@@ -8401,7 +8406,7 @@
         "view": 35,
         "like": 0,
         "comment": 1,
-        "age_days": 4.27
+        "age_days": 4.87
       },
       "1d": {
         "view": 35,
@@ -8415,7 +8420,7 @@
       }
     },
     "retention": {
-      "views": 36,
+      "views": 35,
       "avg_pct": 44.7,
       "avg_sec": 12
     }
@@ -8498,7 +8503,7 @@
         "view": 15,
         "like": 0,
         "comment": 1,
-        "age_days": 4.02
+        "age_days": 4.62
       },
       "1d": {
         "view": 13,
@@ -8596,7 +8601,7 @@
         "view": 17,
         "like": 0,
         "comment": 1,
-        "age_days": 3.77
+        "age_days": 4.37
       },
       "1d": {
         "view": 15,
@@ -8610,9 +8615,9 @@
       }
     },
     "retention": {
-      "views": 15,
-      "avg_pct": 91.0,
-      "avg_sec": 21
+      "views": 17,
+      "avg_pct": 78.7,
+      "avg_sec": 18
     }
   },
   {
@@ -8690,7 +8695,7 @@
         "view": 124,
         "like": 0,
         "comment": 2,
-        "age_days": 3.27
+        "age_days": 3.87
       },
       "1d": {
         "view": 87,
@@ -8704,9 +8709,9 @@
       }
     },
     "retention": {
-      "views": 93,
-      "avg_pct": 156.8,
-      "avg_sec": 32
+      "views": 121,
+      "avg_pct": 183.7,
+      "avg_sec": 38
     }
   },
   {
@@ -8787,7 +8792,7 @@
         "view": 16,
         "like": 0,
         "comment": 1,
-        "age_days": 3.02
+        "age_days": 3.62
       },
       "1d": {
         "view": 14,
@@ -8801,9 +8806,9 @@
       }
     },
     "retention": {
-      "views": 13,
-      "avg_pct": 25.2,
-      "avg_sec": 5
+      "views": 15,
+      "avg_pct": 39.0,
+      "avg_sec": 8
     }
   },
   {
@@ -8836,10 +8841,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 4,
+        "view": 3,
         "like": 0,
         "comment": 1,
-        "age_days": 2.77
+        "age_days": 3.37
       },
       "1d": {
         "view": 3,
@@ -8932,7 +8937,7 @@
         "view": 18,
         "like": 0,
         "comment": 1,
-        "age_days": 2.27
+        "age_days": 2.87
       },
       "1d": {
         "view": 15,
@@ -8946,9 +8951,9 @@
       }
     },
     "retention": {
-      "views": 3,
-      "avg_pct": 21.9,
-      "avg_sec": 5
+      "views": 15,
+      "avg_pct": 25.3,
+      "avg_sec": 6
     }
   },
   {
@@ -9029,7 +9034,7 @@
         "view": 14,
         "like": 0,
         "comment": 1,
-        "age_days": 2.02
+        "age_days": 2.62
       },
       "1d": {
         "view": 10,
@@ -9041,6 +9046,11 @@
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 9,
+      "avg_pct": 6.7,
+      "avg_sec": 1
     }
   },
   {
@@ -9117,13 +9127,23 @@
         "view": 16,
         "like": 0,
         "comment": 1,
-        "age_days": 1.77
+        "age_days": 2.37
       },
       "1d": {
         "view": 14,
         "like": 0,
         "comment": 1
+      },
+      "2d": {
+        "view": 16,
+        "like": 0,
+        "comment": 1
       }
+    },
+    "retention": {
+      "views": 10,
+      "avg_pct": 27.0,
+      "avg_sec": 6
     }
   },
   {
@@ -9197,16 +9217,21 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 7,
+        "view": 6,
         "like": 0,
         "comment": 1,
-        "age_days": 1.27
+        "age_days": 1.87
       },
       "1d": {
         "view": 7,
         "like": 0,
         "comment": 1
       }
+    },
+    "retention": {
+      "views": 1,
+      "avg_pct": 0,
+      "avg_sec": 0
     }
   },
   {
@@ -9280,10 +9305,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 18,
+        "view": 21,
         "like": 0,
         "comment": 2,
-        "age_days": 1.02
+        "age_days": 1.62
       },
       "1d": {
         "view": 18,
@@ -9370,7 +9395,12 @@
         "view": 6,
         "like": 0,
         "comment": 1,
-        "age_days": 0.77
+        "age_days": 1.37
+      },
+      "1d": {
+        "view": 6,
+        "like": 0,
+        "comment": 1
       }
     }
   },
@@ -9449,10 +9479,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 4,
+        "view": 6,
         "like": 0,
         "comment": 1,
-        "age_days": 0.27
+        "age_days": 0.87
       }
     }
   },
@@ -9527,10 +9557,10 @@
     "style": "drawn-v1",
     "stats": {
       "latest": {
-        "view": 0,
+        "view": 2,
         "like": 0,
         "comment": 1,
-        "age_days": 0.02
+        "age_days": 0.62
       }
     }
   },
@@ -9602,6 +9632,81 @@
     "mood": "tech",
     "cover": "6-HOUR SPACEWALK",
     "cover_color": "purple",
+    "style": "drawn-v1",
+    "stats": {
+      "latest": {
+        "view": 2,
+        "like": 0,
+        "comment": 1,
+        "age_days": 0.37
+      }
+    }
+  },
+  {
+    "date": "2026-12-29T02:52",
+    "title": "Russian Missile Crossed Into Finland",
+    "links": [
+      "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+      "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+    ],
+    "video_id": "YAk2e2XGt7U",
+    "publish_at": "2026-12-29T06:00:00Z",
+    "slot": "2026-12-29T06:00:00Z",
+    "category": "world",
+    "hook": "Vladimir Putin admitted a Russian cruise missile unintentionally crossed into Finland.",
+    "words": 56,
+    "seconds": 20.7,
+    "demand": {
+      "query": "russian missile finland airspace",
+      "videos": 10,
+      "views": 363333,
+      "top": 153915
+    },
+    "editor_rank": 1,
+    "contest": {
+      "titles": [
+        [
+          25.5,
+          "Russian Missile Crossed Into Finland"
+        ],
+        [
+          25.5,
+          "Putin Admits Russian Missile in Finland"
+        ],
+        [
+          25.0,
+          "Russian Missile Hit Finland By Accident?"
+        ],
+        [
+          24.0,
+          "Putin Admits Russian Missile Crossed"
+        ],
+        [
+          18.5,
+          "russian missile finland airspace crossed"
+        ]
+      ],
+      "hooks": [
+        [
+          27.63,
+          "Vladimir Putin admitted a Russian cruise missile unintentionally crossed into Finland."
+        ],
+        [
+          27.46,
+          "Finnish fighter jets shot down a Russian cruise missile over a forested area."
+        ],
+        [
+          26.63,
+          "A technical malfunction caused a Russian cruise missile to cross into Finland."
+        ]
+      ]
+    },
+    "hook_score": 40.8,
+    "voice": "gemini:Despina",
+    "music": "Rising Tide",
+    "mood": "tension",
+    "cover": "RUSSIAN MISSILE CROSSED INTO FINLAND",
+    "cover_color": "green",
     "style": "drawn-v1"
   }
 ]
