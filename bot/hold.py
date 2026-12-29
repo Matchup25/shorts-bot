@@ -17,7 +17,9 @@ def main() -> None:
         sys.exit("No such video on the channel.")
     old = items[0]["status"]
     keep = {k: old[k] for k in ("license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in old}
-    yt.videos().update(part="status", body={"id": vid, "status": {**keep, "privacyStatus": "private"}}).execute()
+    # YouTube keeps the planned time while a video stays private: a moment as "unlisted" (only with the link) clears it
+    for privacy in ("unlisted", "private"):
+        yt.videos().update(part="status", body={"id": vid, "status": {**keep, "privacyStatus": privacy}}).execute()
     now = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
     log(f"{items[0]['snippet']['title']}: {now['privacyStatus']}, scheduled: {now.get('publishAt', 'no')}")
     if now["privacyStatus"] != "private" or now.get("publishAt"):
