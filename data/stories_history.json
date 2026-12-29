@@ -1771,5 +1771,14 @@
   "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
   "headline": "Ex-minister builds AI-powered app for disaster stockpiling.",
   "media_id": "18043440629856248"
+ },
+ {
+  "slot": "2026-12-29T02:47Z",
+  "kind": "fact",
+  "date": "2026-12-29T02:48+00:00",
+  "title": "London has had biggest exodus of residents among global capitals, says OECD",
+  "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+  "headline": "London records the world's largest capital city exodus",
+  "media_id": "18026827523951056"
  }
 ]
