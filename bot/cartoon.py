@@ -36,6 +36,10 @@ ALIAS = {"car": "automobile", "plane": "airplane", "football": "soccer-ball", "s
          "boat": "sailboat", "warship": "ship", "cannon": "bomb", "explosion": "collision", "fight": "collision", "idea": "light-bulb", "bulb": "light-bulb",
          "train": "locomotive", "bone-skeleton": "bone", "dinosaur": "t-rex", "stone": "rock", "meteor": "comet", "asteroid": "comet", "mask": "performing-arts",
          "horseshoe": "horse", "pigeon": "dove", "seagull": "bird", "wheat": "sheaf-of-rice", "corn": "ear-of-corn", "steak": "cut-of-meat"}
+# every scene gets one special shot, so that no two videos and no two scenes look the same
+MUST = ["one spectacular \"scene\" with \"words\", then a \"close\"", "one shot must be \"compare\"", "one shot must be \"board\" or \"map\"", "one shot must be \"burst\"",
+        "one shot must be \"stack\" or \"compare\"", "one shot must be \"burst\" or \"number\"", "one shot must be \"compare\" or \"board\"", "ends with a \"close\" or a silly \"scene\""]
+SUITED = {"space", "orbit", "moon", "mars"}
 KINDS = ["scene", "close", "burst", "compare", "crowd", "stack", "board", "number", "chart", "map"]
 MOTIONS = ["pop", "slam", "left", "right", "cross", "float", "spin", "shake", "grow", "shrink", "bounce", "rise", "flyaway", "pulse", "swing"]
 COLORS = ["orange", "blue", "purple", "red", "green", "yellow", "pink", "navy", "teal", "dark"]
@@ -158,7 +162,7 @@ def _num(value):
 
 # ---------------------------------------------------------------------------------------------------- the director
 def _prompt(script: dict, lib: dict, feedback: str) -> str:
-    lines = "\n".join(f'SCENE {i + 1} [{script.get("counter", "STEP")} {s.get("counter", "")}, hero is: {s.get("role") or "-"}]: "{s["narration"]}"'
+    lines = "\n".join(f'SCENE {i + 1} [{script.get("counter", "STEP")} {s.get("counter", "")}, hero is: {s.get("role") or "-"}; {MUST[i % len(MUST)]}]: "{s["narration"]}"'
                       for i, s in enumerate(script["scenes"]))
     c = CATALOG
     return f"""You are the director of a funny animated Short: round cartoon characters, bright places, a cut every 2-3 seconds. You decide what
@@ -374,7 +378,7 @@ def _shot(raw: dict, cast: dict, lib: dict, missing: list, prev_place: str, said
         s["role"] = _text(raw["role"], 16)
     # the special kinds need their data; without it the shot becomes a normal one
     if kind in ("number", "crowd"):
-        a, b = _num(raw.get("from_n")), _num(raw.get("to_n"))
+        a, b = _num(raw.get("from_n")), _num(raw.get("to_n") or raw.get("to") or raw.get("value"))
         if b is None or abs(b) > 1e13 or (said is not None and (b not in said or (a or 0) not in said | {0.0})):
             log(f"    (a number nobody says was left out: {b})")
             s["kind"] = "scene"
@@ -427,6 +431,8 @@ def _shot(raw: dict, cast: dict, lib: dict, missing: list, prev_place: str, said
         s.pop("camera", None)
         if s["people"][0]["pose"] in ("lie", "fall", "swim", "jump", "float", "run", "walk", "sneak", "push", "pull", "sit"):
             s["people"][0]["pose"] = "stand"
+    if s["kind"] == "scene" and not s["people"] and s["things"] and not s.get("extras") and all(t["level"] != "rain" for t in s["things"]):
+        s["kind"] = "burst"        # a lonely thing in an empty room looks like a mistake
     if s["kind"] == "scene" and not s["people"] and not s["things"]:
         s["people"] = [{"id": next(iter(cast)), "pose": "stand", "face": "smile"}]
     return s
@@ -455,6 +461,24 @@ def _split(shots: list, words: list, cast: dict) -> list:
     return out
 
 
+def _dress(shots: list, cast: dict) -> list:
+    """Within a scene everybody keeps the clothes they were given, also in the close-ups; in space they wear a space suit."""
+    wears, place = {}, None
+    for s in shots:
+        if s["kind"] in ("scene", "stack"):
+            if s["place"] != place:
+                place = s["place"]
+        for p in s["people"]:
+            free = p.get("costume") or cast[p["id"]]["costume"]
+            if place in SUITED and free not in ("robot", "ghost", "angel", "superhero", "flightsuit"):
+                p["costume"] = "astronaut"
+            elif p.get("costume"):
+                wears[p["id"]] = p["costume"]
+            elif p["id"] in wears:
+                p["costume"] = wears[p["id"]]
+    return shots
+
+
 def _parse(data: dict, script: dict, lib: dict) -> tuple:
     cast, missing, scenes, problems = _cast(data.get("cast"), script), [], [], []
     said = said_numbers(" . ".join([script["title"]] + [s["narration"] for s in script["scenes"]]))
@@ -474,7 +498,7 @@ def _parse(data: dict, script: dict, lib: dict) -> tuple:
         if not shots:
             shots = [({}, s) for s in simple_scene(sc, cast, lib, place, i)]
             problems.append(f"Scene {i + 1} had no shots.")
-        scenes.append(_split(shots, words, cast))
+        scenes.append(_dress(_split(shots, words, cast), cast))
     flat = [s for x in scenes for s in x]
     if len({s["kind"] for s in flat}) < 3:
         problems.append("Almost every shot is of the same kind: use at least 4 kinds.")

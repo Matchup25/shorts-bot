@@ -121,7 +121,7 @@ Return JSON:
 {{"title": "...", "category": "explained", "mood": "...", "counter": "...",
  "scenes": [{{"narration": "...", "headline": "...", "counter": "...", "role": "...", "punch": "", "visual": {{}}}}],
  "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "answer": "", "claims": ["..."]}}"""
-    raw = brain.ask(prompt, temperature=0.85)
+    raw = punch_up(brain, brain.ask(prompt, temperature=0.85), source_block, words, feedback)
     script = _normalise_script(raw)
     kept = [s for s in raw.get("scenes", [])[:8] if str(s.get("narration", "")).strip()]
     for sc, src in zip(script["scenes"], kept):
@@ -133,6 +133,53 @@ Return JSON:
     if len(script["scenes"]) < 6:
         raise ValueError(f"only {len(script['scenes'])} scenes")
     return script
+
+
+def punch_up(brain, raw: dict, source_block: str, words: tuple, feedback: str = "") -> dict:
+    """A second pair of eyes (Dec 29 2026: first drafts came out dry and 40% too short): right length, better jokes, same facts."""
+    scenes = [s for s in (raw.get("scenes") or []) if isinstance(s, dict) and str(s.get("narration") or "").strip()][:8]
+    if len(scenes) < 6:
+        return raw
+    draft = "\n".join(f"{i + 1}. ({len(str(s['narration']).split())} words) {s['narration']}" for i, s in enumerate(scenes))
+    prompt = f"""You are the comedy editor of a cartoon channel. Here is the first draft of the narration of a 50-second animated story called
+"{raw.get('title')}". It is too dry and too short. Rewrite it so that a friend would send it to a friend.
+
+DRAFT
+{draft}
+
+THIS IS THE TONE (another subject; do not copy its sentences or jokes)
+{EXAMPLE}
+
+RULES
+- Exactly {len(scenes)} scenes, same order, same events. Scene 1: 10-14 words. Every other scene: 17-21 words. In all {words[0]}-{words[1]} words: count them.
+- Talk to one person, out loud: short sentences (3-10 words), contractions, present tense. Cut names, dates and technical words that nobody needs.
+- At least 5 scenes end with, or contain, a dry aside of 1-6 words that reacts to the absurd fact just told ("Yes. Math.", "Nobody checks.", "Rude.",
+  "Great for your hair. Less great for your head."). Each aside is different, comes out of this very story, and is understood at once.
+- To make a scene longer add a concrete, picturable detail from the sources, never filler and never a repetition.
+- The last scene ends on the best joke of all, in its final 3-6 words: a true detail that makes the whole effort look silly, or a call-back to the beginning.
+- Every fact stays exactly as certain as in the sources: no new numbers, reasons, feelings of real people or events that are not in them. No jokes about
+  death, victims, bodies, religions or peoples. No "but wait", "imagine", "you won't believe", "fun fact", em dashes or emojis.
+{"- These problems were found in an earlier version, do not bring them back:" + chr(10) + feedback if feedback else ""}
+
+SOURCES
+{source_block[:14000]}
+
+Return JSON: {{"scenes": ["<narration of scene 1>", "..."], "claims": ["<every factual claim now in the text>"]}}"""
+    try:
+        res = brain.ask(prompt, temperature=0.9)
+        new = [str(x.get("narration") if isinstance(x, dict) else x).strip() for x in res.get("scenes") or []]
+        count = lambda texts: sum(len(t.split()) for t in texts)
+        was, now = count(str(s["narration"]) for s in scenes), count(new)
+        if len(new) != len(scenes) or not all(new) or now < min(was, words[0] - 15) or now > words[1] + 25:
+            log(f"  comedy editor: not used ({len(new)} scenes, {now} words)")
+            return raw
+        for s, text in zip(scenes, new):
+            s["narration"] = text
+        log(f"  comedy editor: {was} -> {now} words")
+        return {**raw, "scenes": scenes, "claims": res.get("claims") or raw.get("claims") or []}
+    except Exception as exc:
+        log(f"  comedy editor skipped: {str(exc)[:120]}")
+        return raw
 
 
 CHECK_NOTE = """
