@@ -168,7 +168,7 @@
     "view": 97,
     "like": 12,
     "comment": 1,
-    "age_days": 29.2
+    "age_days": 29.23
    },
    "1d": {
     "view": 46,
@@ -222,7 +222,7 @@
     "view": 46,
     "like": 1,
     "comment": 1,
-    "age_days": 28.79
+    "age_days": 28.82
    },
    "1d": {
     "view": 34,
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 28.66
+    "age_days": 28.7
    },
    "1d": {
     "view": 55,
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 28.41
+    "age_days": 28.44
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 27.91
+    "age_days": 27.94
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 27.79
+    "age_days": 27.82
    },
    "1d": {
     "view": 98,
@@ -493,7 +493,7 @@
     "view": 74,
     "like": 1,
     "comment": 1,
-    "age_days": 26.91
+    "age_days": 26.94
    },
    "1d": {
     "view": 70,
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 26.79
+    "age_days": 26.82
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 25.91
+    "age_days": 25.94
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 25.79
+    "age_days": 25.82
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 24.91
+    "age_days": 24.94
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 24.79
+    "age_days": 24.82
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 23.91
+    "age_days": 23.94
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 23.79
+    "age_days": 23.82
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 325,
     "like": 3,
     "comment": 1,
-    "age_days": 22.91
+    "age_days": 22.94
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 22.79
+    "age_days": 22.82
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 21.91
+    "age_days": 21.94
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 21.79
+    "age_days": 21.82
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 20.91
+    "age_days": 20.94
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 20.79
+    "age_days": 20.82
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 19.91
+    "age_days": 19.94
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 99,
     "like": 1,
     "comment": 1,
-    "age_days": 19.79
+    "age_days": 19.82
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 18.91
+    "age_days": 18.94
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 18.79
+    "age_days": 18.82
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 17.91
+    "age_days": 17.94
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 17.79
+    "age_days": 17.82
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 16.91
+    "age_days": 16.94
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 16.79
+    "age_days": 16.82
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 15.91
+    "age_days": 15.94
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 52,
     "like": 0,
     "comment": 1,
-    "age_days": 15.79
+    "age_days": 15.82
    },
    "1d": {
     "view": 51,
@@ -1813,7 +1813,7 @@
     "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 14.91
+    "age_days": 14.94
    },
    "1d": {
     "view": 71,
@@ -1869,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 14.79
+    "age_days": 14.82
    },
    "1d": {
     "view": 9,
@@ -1925,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 13.91
+    "age_days": 13.94
    },
    "1d": {
     "view": 0,
@@ -1981,7 +1981,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 13.79
+    "age_days": 13.82
    },
    "1d": {
     "view": 0,
@@ -2038,7 +2038,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 12.91
+    "age_days": 12.94
    },
    "1d": {
     "view": 7,
@@ -2094,7 +2094,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 12.79
+    "age_days": 12.82
    },
    "1d": {
     "view": 6,
@@ -2150,7 +2150,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 11.91
+    "age_days": 11.94
    },
    "1d": {
     "view": 43,
@@ -2206,7 +2206,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 11.79
+    "age_days": 11.82
    },
    "1d": {
     "view": 20,
@@ -2262,7 +2262,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 10.91
+    "age_days": 10.94
    },
    "1d": {
     "view": 15,
@@ -2318,7 +2318,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 10.79
+    "age_days": 10.82
    },
    "1d": {
     "view": 15,
@@ -2374,7 +2374,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 9.91
+    "age_days": 9.94
    },
    "1d": {
     "view": 14,
@@ -2430,7 +2430,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 9.79
+    "age_days": 9.82
    },
    "1d": {
     "view": 13,
@@ -2487,7 +2487,7 @@
     "view": 21,
     "like": 1,
     "comment": 1,
-    "age_days": 8.91
+    "age_days": 8.94
    },
    "1d": {
     "view": 16,
@@ -2543,7 +2543,7 @@
     "view": 21,
     "like": 0,
     "comment": 1,
-    "age_days": 8.79
+    "age_days": 8.82
    },
    "1d": {
     "view": 13,
@@ -2599,7 +2599,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 7.91
+    "age_days": 7.94
    },
    "1d": {
     "view": 6,
@@ -2656,7 +2656,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 7.79
+    "age_days": 7.82
    },
    "1d": {
     "view": 10,
@@ -2712,7 +2712,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 6.91
+    "age_days": 6.94
    },
    "1d": {
     "view": 43,
@@ -2765,7 +2765,7 @@
     "view": 40,
     "like": 0,
     "comment": 1,
-    "age_days": 5.91
+    "age_days": 5.94
    },
    "1d": {
     "view": 34,
@@ -2819,7 +2819,7 @@
     "view": 320,
     "like": 0,
     "comment": 1,
-    "age_days": 4.91
+    "age_days": 4.94
    },
    "1d": {
     "view": 296,
@@ -2872,7 +2872,7 @@
     "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 3.91
+    "age_days": 3.94
    },
    "1d": {
     "view": 11,
@@ -2926,7 +2926,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 2.91
+    "age_days": 2.94
    },
    "1d": {
     "view": 12,
@@ -2979,7 +2979,7 @@
     "view": 1,
     "like": 0,
     "comment": 1,
-    "age_days": 1.91
+    "age_days": 1.94
    },
    "1d": {
     "view": 1,
@@ -3019,10 +3019,10 @@
   "facts": "What happens when a space suit loses pressure in a vacuum? Yet the suit pressure dropped fast. Here's what really happened. In December 1966, engineer Jim LeBlanc tested a suit when his hose detached. Why did he pass out? Because deoxygenated blood reached his brain in seconds. Then someone opened the chamber. Saliva bubbled on his tongue before he blacked out.",
   "stats": {
    "latest": {
-    "view": 5,
+    "view": 8,
     "like": 0,
     "comment": 1,
-    "age_days": 0.91
+    "age_days": 0.94
    }
   }
  },
@@ -3088,5 +3088,36 @@
   "facts": "You hear how a rock‑loving geologist ends up buried on the Moon. You enroll Caltech at sixteen, graduate three years later as the youngest in your class, with honors. You join USGS in 1950, map Arizona's Meteor Crater, find shocked quartz, prove impact not volcano. Finally, evidence. NASA picks you for Apollo geology, but Addison's disease stops you walking on the Moon, you still train astronauts. Unlucky, right? In 1993 you co‑discover comet Shoemaker‑Levy 9, then watch it smash Jupiter in 1994, televised worldwide. Spectacular fireworks. In July 1997 you crash head‑on on Australia's remote Tanami Track while chasing a crater, wife injured, dust swirling around. Bad luck. In July 1999 Lunar Prospector drops your ashes in a brass foil capsule onto the Moon, first private burial. Cosmic souvenir. Now you're the only person resting on another world, no Wi‑Fi up there, talk about rocky retirement indeed.",
   "held_id": "NpSZQDdfMIo",
   "held": "jokes about a real person's death"
+ },
+ {
+  "date": "2026-12-29T22:42",
+  "topic": "The Strange Rules of Going to the Toilet in Space",
+  "title": "Space Toilet Rules Are Stranger Than You Think",
+  "video_id": "vMbVBQmc800",
+  "publish_at": "2026-12-30T06:00:00Z",
+  "slot": "2026-12-30T06:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Space_toilet"
+  ],
+  "hook": "The strange rules of going to the toilet in space, one worse than the other.",
+  "hook_score": 24.6,
+  "voice": "gemini:Despina",
+  "seconds": 47.9,
+  "demand": null,
+  "music": "Jellyfish in Space",
+  "theme": "space hygiene",
+  "category": "explained",
+  "length": "story",
+  "words": 130,
+  "seasonal": false,
+  "question": "Which space toilet rule sounds the hardest to follow? 👇",
+  "rubric": "space",
+  "format": "rules",
+  "style": "cartoon-v1",
+  "mood": "playful",
+  "cover": "SPACE TOILET SECRETS",
+  "cover_color": "purple",
+  "answer": "",
+  "facts": "The strange rules of going to the toilet in space, one worse than the other. Rule one. Sit down fast. Weightlessness makes fluids rush right to your head instantly. Rule two. Aim carefully. You use a rubber hose for urine and a tiny seat for solid waste. Rule three. Practice on Earth. NASA built a simulator with a video camera inside the hole. Rule four. Strap down tight. You need foot restraints and handholds so you never float away. Rule five. Trust the fan. Airflow pulls everything away from your body because gravity is totally gone. Rule six. Pack it up. You twist solid waste inside water-tight bags and store it in a drawer. Rule seven. Fix the plumbing. Your very important mission today is repairing the broken Zvezda toilet."
  }
 ]
