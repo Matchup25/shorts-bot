@@ -139,6 +139,10 @@ def candidates(brain, history: list, yt, rubric: dict | None = None, refused: li
     from .learn import top_examples
     from . import story
     if cartoon_style():
+        saved = story.bank_take((rubric or {}).get("key") or "", done)
+        if saved and not refused:
+            log(f"  {len(saved)} ideas left from earlier: " + "; ".join(t["topic"] for t in saved[:4]))
+            return saved[:4]
         found = story.topics(brain, [h["topic"] for h in history], rubric, occasions.upcoming(), seasonal_ok, top_examples(history),
                              [h["format"] for h in history[-3:] if h.get("format")], refused)
     else:
@@ -161,6 +165,9 @@ def candidates(brain, history: list, yt, rubric: dict | None = None, refused: li
         for t in ideas:
             log(f"    #{t['ai_rank'] + 1:<2} {t.get('demand', 0):>10} views  [{t.get('theme', '?')}]"
                 f"{' (seasonal)' if t.get('seasonal') else ''} {t['topic']}")
+    if cartoon_style():
+        story.bank_keep((rubric or {}).get("key") or "", ideas)
+        return ideas[:4]
     # variety: a theme used in the last two videos goes after the others (YouTube dislikes repetitive channels)
     last2 = {h.get("theme") for h in history[-2:] if h.get("theme")}
     ideas.sort(key=lambda t: t.get("theme") in last2)
@@ -248,6 +255,12 @@ def main() -> None:
                 feedback = (f"- The narration has {n_words} words; it must have {lo}-{hi}. "
                             "Cut the least important details; keep the hook and the key dates.")
                 log(f"  draft {attempt + 1} too long ({n_words} words), asking for a shorter one")
+                continue
+            grim = story.bad_taste(draft) if toon else []
+            if grim:
+                feedback = (f"- This is a funny channel for everybody: leave out {', '.join(grim)} and the whole event behind it. No jokes about death, "
+                            "accidents or illness. Use another fact from the sources.")
+                log(f"  draft {attempt + 1} is not cheerful enough: {', '.join(grim)}")
                 continue
             check = brain.verify(draft, sources, compare_headline=False, note=story.CHECK_NOTE if toon else "")
             if toon and not check.get("impressions"):      # the checker forgot half of its job: ask it again, the draft may be fine
@@ -404,6 +417,8 @@ def main() -> None:
                         "answer": script.get("answer", ""),
                         "facts": " ".join(sc["narration"] for sc in script["scenes"])})
         HISTORY.write_text(json.dumps(history[-500:], indent=1, ensure_ascii=False))
+        if toon:
+            story.bank_drop(tried)
         if art:
             youtube.set_cover(yt, video_id, art["path"])
         (OUTPUT / "ig.json").write_text(json.dumps({

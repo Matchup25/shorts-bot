@@ -186,17 +186,17 @@ jobs:
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
           mkdir -p /tmp/keep
-          for f in curiosity_history.json playbook.md ig_history.json replies.json compilation_history.json; do
+          for f in curiosity_history.json playbook.md ig_history.json replies.json story_ideas.json compilation_history.json; do
             [ -f "data/$f" ] && cp "data/$f" /tmp/keep/
           done
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
-            for f in curiosity_history.json playbook.md replies.json; do [ -f "/tmp/keep/$f" ] && cp "/tmp/keep/$f" data/; done
+            for f in curiosity_history.json playbook.md replies.json story_ideas.json; do [ -f "/tmp/keep/$f" ] && cp "/tmp/keep/$f" data/; done
             # merged, not copied: the Sunday compilation may have added its record in the meantime
             for f in ig_history.json compilation_history.json; do
               [ -f "/tmp/keep/$f" ] && python -m bot.savestate merge "/tmp/keep/$f" "data/$f"
             done
-            for f in curiosity_history.json playbook.md ig_history.json replies.json compilation_history.json; do
+            for f in curiosity_history.json playbook.md ig_history.json replies.json story_ideas.json compilation_history.json; do
               [ -f "data/$f" ] && git add "data/$f"
             done
             git commit -q -m "Published a World Explained Short" || exit 0

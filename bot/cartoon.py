@@ -583,7 +583,7 @@ def storyboard(brain, script: dict) -> dict:
         log(f"  director: {n} shots, cast {', '.join(cast)}; " + (" ".join(problems)[:400] or "no problems"))
         if best is None or len(problems) < best[0]:
             best = (len(problems), cast, scenes, data)
-        if not problems or (len(problems) == 1 and missing and len(set(missing)) <= 2):
+        if len(problems) <= 1 and "scenes instead" not in " ".join(problems):      # one small flaw is not worth a second long answer
             break
         feedback = "YOUR LAST PLAN HAD PROBLEMS, make a better one:\n- " + "\n- ".join(problems) + "\n"
     if best:

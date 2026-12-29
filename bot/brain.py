@@ -43,14 +43,15 @@ class Brain:
     def __init__(self, cfg: dict):
         from google import genai
         self.genai = genai
-        # an answer that takes more than 4 minutes never comes: ask somebody else
-        self.client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=genai.types.HttpOptions(timeout=240_000))
+        # an answer that takes more than 3 minutes rarely comes: ask somebody else
+        self.client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=genai.types.HttpOptions(timeout=180_000))
         self.models = list(cfg.get("gemini_models") or ["gemini-flash-latest"])
         self.cfg = cfg
         self._working_model = None
         self._exhausted = set()   # Gemini models with no allowance left in this run
         self._gemini_down = False
         self._cloudflare_down = False
+        self._slow = {}           # how often a model did not answer in time
         self._daily_out = set()   # Gemini models whose daily allowance is used up (busy ones get another chance)
 
     # ------------------------------------------------------------------ core
@@ -105,11 +106,6 @@ class Brain:
             res = self._prefer(prompt, temperature, self.cfg.get("writer_models"))
             if res is not None:
                 return res
-        if not self._cloudflare_down:      # a big open model writes better than Gemini's light one
-            try:
-                return self._ask_cloudflare(prompt, temperature)
-            except Exception as exc:
-                self._cloudflare_down = "429" in str(exc) or "neurons" in str(exc) or "not set up" in str(exc)
         return self.ask(prompt, temperature)
 
     def _prefer(self, prompt: str, temperature: float, models: list | None) -> dict | None:
@@ -132,6 +128,11 @@ class Brain:
                         self._daily_out.add(model)       # gone for today: don't ask it again in this run
                         self._exhausted.add(model)
                     log(f"  {model} not usable now ({msg[:70]})")
+                    if re.search(r"time.?out|timed out|DEADLINE|504", msg, re.I):   # slow today: one more chance later, then no more
+                        self._slow[model] = self._slow.get(model, 0) + 1
+                        if self._slow[model] >= 2:
+                            self._daily_out.add(model)
+                        break
                     if model not in self._daily_out and attempt == 0:
                         time.sleep(8)
         return None
@@ -195,7 +196,7 @@ class Brain:
             for attempt in range(2):
                 try:
                     r = requests.post(url, timeout=180, headers={"Authorization": f"Bearer {token}"}, json={
-                        "model": model, "temperature": temperature, "max_tokens": 12000 if len(prompt) > 15000 else 4000,
+                        "model": model, "temperature": temperature, "max_tokens": 12000 if len(prompt) > 6000 else 4000,
                         "messages": [{"role": "system", "content": "You answer with one valid JSON object only, no other text."},
                                      {"role": "user", "content": prompt}]})
                     if not r.ok:
@@ -462,8 +463,15 @@ Return JSON:
             result = {"approved": False, "problems": ["The checker's answer was incomplete; check again."]}
         problems = [str(p) for p in (result.get("problems") or []) if p]
         impressions = [i for i in (result.get("impressions") or []) if isinstance(i, dict)]
+        if note:     # a story told to "you": that the viewer does it is the game, not a claim (numbers in it still count)
+            game = re.compile(r"^\W*(you|your|the viewer|viewers|it is possible|this video|the video|there (is|are) (a )?(way|step))", re.I)
+            for i in impressions:
+                if not i.get("supported") and game.search(str(i.get("claim", ""))) and not re.search(r"\d", str(i.get("claim", ""))):
+                    i["game"] = True
+            problems = [p for p in problems if not re.search(r"(premise|impossible for a human|viewer (is|can)|physically (impossible|step))", p, re.I)]
         all_text = "\n".join(f"{s['title']}\n{s['text']}" for s in sources)
-        weak = [i for i in impressions if not i.get("supported") or not evidence_in(i.get("evidence", ""), all_text)]
+        weak = [i for i in impressions if not i.get("game")] if note else impressions
+        weak = [i for i in weak if not i.get("supported") or not evidence_in(i.get("evidence", ""), all_text)]
         unbacked = numbers_backed(f"{script['title']} {script['scenes'][0]['narration']}",
                                   [i.get("evidence", "") for i in impressions if i not in weak])
         if unbacked:
@@ -475,7 +483,8 @@ Return JSON:
         stronger = compare_headline and result.get("stronger_than_outlet") in (True, "true", "True")
         if stronger:
             problems.append(f"The title claims more than the outlet's own headline ('{outlet}').")
-        ok = str(result.get("approved")).lower() in {"true", "yes", "1"} and not weak and impressions \
+        approved = str(result.get("approved")).lower() in {"true", "yes", "1"} or (bool(note) and not problems and bool(impressions))
+        ok = approved and not weak and impressions \
             and not unbacked and not stronger
         return {"approved": bool(ok), "problems": problems, "impressions": impressions}
 

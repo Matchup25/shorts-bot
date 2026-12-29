@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-30",
+ "rubric": "space",
+ "ideas": [
+  {
+   "topic": "The Strange Rules of Going to the Toilet in Space",
+   "format": "rules",
+   "theme": "space hygiene",
+   "seasonal": false,
+   "wikipedia": "Space toilet",
+   "query": "space toilet"
+  },
+  {
+   "topic": "How Two Scientists Mistook the Big Bang for Pigeon Poop",
+   "format": "person",
+   "theme": "cosmic echo",
+   "seasonal": false,
+   "wikipedia": "Discovery of cosmic microwave background radiation",
+   "query": "big bang pigeon poop"
+  },
+  {
+   "topic": "The First Men on the Moon Came Home and Got Locked in a Trailer",
+   "format": "path",
+   "theme": "Apollo quarantine",
+   "seasonal": false,
+   "wikipedia": "Mobile quarantine facility",
+   "query": "apollo 11 quarantine"
+  },
+  {
+   "topic": "The Journey of a Golden Record Sent to Aliens",
+   "format": "journey",
+   "theme": "Voyager",
+   "seasonal": false,
+   "wikipedia": "Voyager Golden Record",
+   "query": "voyager golden record"
+  }
+ ]
+}

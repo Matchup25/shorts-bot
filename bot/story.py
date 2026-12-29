@@ -3,10 +3,11 @@ steps, a counter (age, year, hour...) and a joke at the end. This module propose
 bot/cartoon.py turns it into pictures. Facts come from encyclopedia articles and pass the same fact-check as before.
 """
 import datetime as dt
+import json
 import re
 
 from .brain import MOOD_RULE, _normalise_script
-from .util import log
+from .util import DATA, log
 
 FORMATS = {
     "path": ("How to become X: the whole climb, step by step, told to \"you\" as if it were a recipe", "STEP or AGE"),
@@ -39,6 +40,7 @@ THE STRANGER TEST: somebody anywhere in the world, who knows nothing about it, r
   clear end. No abstract physics, no story that stays in one place.
 - Specific beats broad: "What a Roman soldier did all day" beats "Life in ancient Rome".
 Every idea must be explainable from one English Wikipedia article with plenty of concrete facts: name its exact title.
+Never a story built around somebody's death, accident, illness, grave or suffering, and never slavery, executions or disasters: this is a funny channel.
 Never: breaking news, politicians or celebrities who are alive, current wars, terrorism, sexual content, suicide, drugs, crimes
 against real private people, medical advice, anything dangerous that children could copy, jokes about a religion or a people.
 {"Use formats other than these, just used, for most ideas: " + ", ".join(recent_formats) + "." if recent_formats else "Mix the formats."}
@@ -53,6 +55,35 @@ Return JSON: {{"topics": [{{"topic": "<the working title>", "format": "<one of {
     for t in out:
         t["format"] = t.get("format") if t.get("format") in FORMATS else "path"
     return out
+
+
+# ideas not used yet: one list of ten lasts two or three days, which saves the daily allowance of the strong AI models
+BANK = DATA / "story_ideas.json"
+
+
+def _bank() -> dict:
+    try:
+        return json.loads(BANK.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def bank_take(rubric: str, done: set) -> list:
+    b = _bank()
+    fresh = b.get("date", "") >= (dt.date.today() - dt.timedelta(days=4)).isoformat()
+    left = [t for t in b.get("ideas", []) if re.sub(r"[^a-z0-9]+", " ", t["topic"].lower()).strip() not in done]
+    return left if fresh and b.get("rubric") == rubric else []
+
+
+def bank_keep(rubric: str, ideas: list) -> None:
+    BANK.write_text(json.dumps({"date": dt.date.today().isoformat(), "rubric": rubric, "ideas": ideas}, indent=1, ensure_ascii=False))
+
+
+def bank_drop(used: list) -> None:
+    b = _bank()
+    if b:
+        b["ideas"] = [t for t in b.get("ideas", []) if t["topic"] not in used]
+        BANK.write_text(json.dumps(b, indent=1, ensure_ascii=False))
 
 
 # Written for this channel: it shows the tone and the rhythm, never the subject.
@@ -126,12 +157,17 @@ Return JSON:
  "scenes": [{{"narration": "...", "headline": "...", "counter": "...", "role": "...", "punch": "", "visual": {{}}}}],
  "emphasis": ["..."], "description": "...", "search_keywords": ["..."], "question": "...", "answer": "", "claims": ["..."]}}"""
     raw = punch_up(brain, brain.ask_best(prompt, temperature=0.85), source_block, words, feedback)
+    for s in raw.get("scenes", []) if isinstance(raw, dict) else []:
+        if isinstance(s, dict):      # odd spaces and hyphens would break captions and voice
+            s["narration"] = re.sub(r"[\u00a0\u2000-\u200b\u202f\u2060]+", " ", str(s.get("narration") or "")).replace("\u2011", "-").replace("\u2010", "-")
     script = _normalise_script(raw)
     kept = [s for s in raw.get("scenes", [])[:8] if str(s.get("narration", "")).strip()]
     for sc, src in zip(script["scenes"], kept):
         sc["counter"] = re.sub(r"\s+", " ", str(src.get("counter") or "")).strip()[:8]
         role = str(src.get("role") or "")
-        sc["role"] = "" if re.search(r"[^\x00-\x7f]", role) else re.sub(r"[^\w &'/-]", "", role).strip()[:16]
+        sc["role"] = "" if re.search(r"[^\x00-\x7f]", role) else re.sub(r"[^\w &'/-]", "", role).strip()
+        if len(sc["role"]) > 16:
+            sc["role"] = next((w for w in sc["role"].split() if 3 < len(w) <= 14), "")
     script["counter"] = re.sub(r"[^A-Za-z ]", "", str(raw.get("counter") or "STEP")).strip().upper()[:8] or "STEP"
     script["category"] = "explained"
     script["format"] = kind or "path"
@@ -148,6 +184,10 @@ def punch_up(brain, raw: dict, source_block: str, words: tuple, feedback: str = 
     count = lambda texts: sum(len(str(t).split()) for t in texts)
     best = [str(s["narration"]) for s in scenes]
     first = count(best)
+    asides = sum(any(len(x.split()) <= 4 for x in re.split(r"(?<=[.!?])\s+", t)) for t in best)
+    if words[0] - 6 <= first <= words[1] + 12 and asides >= 5:
+        log(f"  the draft has the right length and {asides} asides: kept as it is")      # saves the daily allowance of the strong models
+        return raw
     for attempt in range(3):
         short = attempt and count(best) < words[0] - 8
         if attempt and not short:
@@ -199,8 +239,24 @@ CHECK_NOTE = """
    the premise that "you" are the hero, the hero's feelings, and the hero's illustrative age or hour, and the
    thought experiment of a "what happens if you..." story (it does not claim that anybody can really go there or survive it). But anything a viewer would
    take home as a fact (numbers, requirements, order of events, who did what, "NASA picked ten") must be in the sources.
+   Reject it if any real person's death, accident, injury or illness is told with a joke next to it, or at all when the story works without it.
+   Reject it if the English is clumsy or wrong (missing words, broken sentences, telegram style): it will be read aloud by a native speaker.
    Reject events from a legend, poem, novel or film told as if they had happened, and anything gory.
    Reject a joke that could be mistaken for a fact, or that laughs at victims, a religion, a people or an illness."""
+
+
+GRIM = re.compile(r"\b(ashes|buried|funeral|grave|injur\w+|wounded|crash(es|ed)? (head|into)|car crash|plane crash|cancer|disease|suicide|murder\w*|execut(ed|ion\w*)|"
+                  r"behead\w*|tortur\w*|slave\w*|massacre\w*|genocide|corpse\w*|blood\w*|bleed\w*|rape\w*|lynch\w*|holocaust|nazi\w*)\b", re.I)
+DEATH = re.compile(r"\b(died|dies|dead|death|killed|kills)\b", re.I)
+
+
+def bad_taste(script: dict) -> list:
+    """Words that do not belong in a funny cartoon (Dec 29 2026: a draft joked about a real geologist's fatal accident)."""
+    text = " ".join([script.get("title", "")] + [s["narration"] for s in script["scenes"]])
+    found = {m.group(0).lower() for m in GRIM.finditer(text)}
+    if script.get("format") != "survive":
+        found |= {m.group(0).lower() for m in DEATH.finditer(text)}
+    return sorted(found)
 
 
 def tidy(script: dict) -> dict:
