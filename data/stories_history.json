@@ -1780,5 +1780,14 @@
   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
   "headline": "London records the world's largest capital city exodus",
   "media_id": "18026827523951056"
+ },
+ {
+  "slot": "2026-12-29T14:47Z",
+  "kind": "fact",
+  "date": "2026-12-29T14:48+00:00",
+  "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+  "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+  "headline": "Millions of UK Televisions Could Stop Working in 2038",
+  "media_id": "18089123198720246"
  }
 ]
