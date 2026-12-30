@@ -222,7 +222,7 @@
     "view": 46,
     "like": 1,
     "comment": 1,
-    "age_days": 29.49
+    "age_days": 29.74
    },
    "1d": {
     "view": 34,
@@ -241,9 +241,9 @@
    }
   },
   "retention": {
-   "views": 46,
-   "avg_pct": 39.3,
-   "avg_sec": 25
+   "views": 40,
+   "avg_pct": 32.1,
+   "avg_sec": 20
   }
  },
  {
@@ -276,7 +276,7 @@
     "view": 67,
     "like": 1,
     "comment": 1,
-    "age_days": 29.37
+    "age_days": 29.62
    },
    "1d": {
     "view": 55,
@@ -295,9 +295,9 @@
    }
   },
   "retention": {
-   "views": 67,
-   "avg_pct": 48.3,
-   "avg_sec": 16
+   "views": 60,
+   "avg_pct": 52.1,
+   "avg_sec": 18
   }
  },
  {
@@ -330,7 +330,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 29.11
+    "age_days": 29.36
    },
    "1d": {
     "view": 11,
@@ -384,7 +384,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 28.62
+    "age_days": 28.87
    },
    "1d": {
     "view": 37,
@@ -438,7 +438,7 @@
     "view": 114,
     "like": 1,
     "comment": 1,
-    "age_days": 28.49
+    "age_days": 28.74
    },
    "1d": {
     "view": 98,
@@ -490,10 +490,10 @@
   "facts": "Why does the US government own the entire coin supply? Congress created the United States Mint with the Coinage Act of 1792. By 1873, the Mint officially became part of the Department of the Treasury. Today, legal tender coins are minted solely for the Treasury's account, bringing us back to why the government controls them.",
   "stats": {
    "latest": {
-    "view": 74,
+    "view": 75,
     "like": 1,
     "comment": 1,
-    "age_days": 27.62
+    "age_days": 27.87
    },
    "1d": {
     "view": 70,
@@ -512,7 +512,7 @@
    }
   },
   "retention": {
-   "views": 73,
+   "views": 74,
    "avg_pct": 42.9,
    "avg_sec": 10
   }
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 27.49
+    "age_days": 27.74
    },
    "1d": {
     "view": 40,
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 26.62
+    "age_days": 26.87
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 26.49
+    "age_days": 26.74
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 25.62
+    "age_days": 25.87
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 25.49
+    "age_days": 25.74
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 24.62
+    "age_days": 24.87
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 24.49
+    "age_days": 24.75
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 325,
     "like": 3,
     "comment": 1,
-    "age_days": 23.62
+    "age_days": 23.87
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 23.49
+    "age_days": 23.74
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 22.62
+    "age_days": 22.87
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 22.49
+    "age_days": 22.74
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 21.62
+    "age_days": 21.87
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 83,
     "like": 0,
     "comment": 1,
-    "age_days": 21.49
+    "age_days": 21.74
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 20.62
+    "age_days": 20.87
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 99,
     "like": 1,
     "comment": 1,
-    "age_days": 20.49
+    "age_days": 20.74
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 19.62
+    "age_days": 19.87
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 19.49
+    "age_days": 19.74
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 18.62
+    "age_days": 18.87
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 18.49
+    "age_days": 18.74
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 17.62
+    "age_days": 17.87
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 93,
     "like": 0,
     "comment": 1,
-    "age_days": 17.49
+    "age_days": 17.74
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 16.62
+    "age_days": 16.87
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 52,
     "like": 0,
     "comment": 1,
-    "age_days": 16.49
+    "age_days": 16.74
    },
    "1d": {
     "view": 51,
@@ -1776,7 +1776,7 @@
    }
   },
   "retention": {
-   "views": 51,
+   "views": 52,
    "avg_pct": 50.1,
    "avg_sec": 8
   }
@@ -1813,7 +1813,7 @@
     "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 15.62
+    "age_days": 15.87
    },
    "1d": {
     "view": 71,
@@ -1869,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 15.49
+    "age_days": 15.74
    },
    "1d": {
     "view": 9,
@@ -1925,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 14.62
+    "age_days": 14.87
    },
    "1d": {
     "view": 0,
@@ -1981,7 +1981,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 14.49
+    "age_days": 14.74
    },
    "1d": {
     "view": 0,
@@ -2038,7 +2038,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 13.62
+    "age_days": 13.87
    },
    "1d": {
     "view": 7,
@@ -2094,7 +2094,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 13.49
+    "age_days": 13.74
    },
    "1d": {
     "view": 6,
@@ -2150,7 +2150,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 12.62
+    "age_days": 12.87
    },
    "1d": {
     "view": 43,
@@ -2206,7 +2206,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 12.49
+    "age_days": 12.74
    },
    "1d": {
     "view": 20,
@@ -2262,7 +2262,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 11.62
+    "age_days": 11.87
    },
    "1d": {
     "view": 15,
@@ -2318,7 +2318,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 11.49
+    "age_days": 11.74
    },
    "1d": {
     "view": 15,
@@ -2374,7 +2374,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 10.62
+    "age_days": 10.87
    },
    "1d": {
     "view": 14,
@@ -2430,7 +2430,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 10.49
+    "age_days": 10.74
    },
    "1d": {
     "view": 13,
@@ -2487,7 +2487,7 @@
     "view": 21,
     "like": 1,
     "comment": 1,
-    "age_days": 9.62
+    "age_days": 9.87
    },
    "1d": {
     "view": 16,
@@ -2543,7 +2543,7 @@
     "view": 21,
     "like": 0,
     "comment": 1,
-    "age_days": 9.49
+    "age_days": 9.74
    },
    "1d": {
     "view": 13,
@@ -2599,7 +2599,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 8.62
+    "age_days": 8.87
    },
    "1d": {
     "view": 6,
@@ -2656,7 +2656,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 8.49
+    "age_days": 8.74
    },
    "1d": {
     "view": 10,
@@ -2712,7 +2712,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 7.62
+    "age_days": 7.87
    },
    "1d": {
     "view": 43,
@@ -2770,7 +2770,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 6.62
+    "age_days": 6.87
    },
    "1d": {
     "view": 34,
@@ -2784,9 +2784,9 @@
    }
   },
   "retention": {
-   "views": 38,
-   "avg_pct": 75.1,
-   "avg_sec": 17
+   "views": 39,
+   "avg_pct": 69.4,
+   "avg_sec": 15
   }
  },
  {
@@ -2824,7 +2824,7 @@
     "view": 320,
     "like": 0,
     "comment": 1,
-    "age_days": 5.62
+    "age_days": 5.87
    },
    "1d": {
     "view": 296,
@@ -2877,7 +2877,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 4.62
+    "age_days": 4.87
    },
    "1d": {
     "view": 11,
@@ -2931,7 +2931,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 3.62
+    "age_days": 3.87
    },
    "1d": {
     "view": 12,
@@ -2984,7 +2984,7 @@
     "view": 1,
     "like": 0,
     "comment": 1,
-    "age_days": 2.62
+    "age_days": 2.87
    },
    "1d": {
     "view": 1,
@@ -2996,6 +2996,11 @@
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 1,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -3032,13 +3037,18 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 1.62
+    "age_days": 1.87
    },
    "1d": {
     "view": 10,
     "like": 0,
     "comment": 1
    }
+  },
+  "retention": {
+   "views": 2,
+   "avg_pct": 0,
+   "avg_sec": 0
   }
  },
  {
@@ -3072,10 +3082,10 @@
   "facts": "Gravity prevents anything, including light, from escaping a black hole. Yet sound requires a medium to travel through. Here's why. Space is a vacuum lacking the particles sound needs. Albert Einstein's theory of general relativity describes gravitation as spacetime curvature. Without an atmosphere, sound waves cannot propagate to your ears. Gravity prevents light from escaping a black hole by warping spacetime.",
   "stats": {
    "latest": {
-    "view": 8,
+    "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 0.62
+    "age_days": 0.87
    }
   }
  },
@@ -3144,10 +3154,10 @@
   "facts": "The strange rules of going to the toilet in space, one worse than the other. Rule one. Sit down fast. Weightlessness makes fluids rush right to your head instantly. Rule two. Aim carefully. You use a rubber hose for urine and a tiny seat for solid waste. Rule three. Practice on Earth. NASA built a simulator with a video camera inside the hole. Rule four. Strap down tight. You need foot restraints and handholds so you never float away. Rule five. Trust the fan. Airflow pulls everything away from your body because gravity is totally gone. Rule six. Pack it up. You twist solid waste inside water-tight bags and store it in a drawer. Rule seven. Fix the plumbing. Your very important mission today is repairing the broken Zvezda toilet.",
   "stats": {
    "latest": {
-    "view": 4,
+    "view": 6,
     "like": 0,
     "comment": 0,
-    "age_days": 0.37
+    "age_days": 0.62
    }
   }
  },
@@ -3183,10 +3193,10 @@
   "facts": "Two scientists hear the literal birth of the universe using a giant horn. They build a supersensitive antenna in New Jersey to catch balloon satellites. Big metal horn. Quite large. They cool the receiver with liquid helium. Only four degrees above absolute zero. Very chilly indeed. A low steady noise fills the receiver. Day and night. From everywhere. Hard to ignore. They find pigeons nesting inside the antenna and clean out the accumulated droppings. Classic science work. The noise stays. A physicist nearby is looking for the exact same radiation. Small world. They realize they captured leftover radiation from the universe. Published right away. No waiting. They win the Nobel Prize for Physics. For cleaning a very expensive birdhouse.",
   "stats": {
    "latest": {
-    "view": 1,
+    "view": 2,
     "like": 0,
     "comment": 1,
-    "age_days": 0.12
+    "age_days": 0.37
    }
   }
  },
@@ -3220,6 +3230,45 @@
   "cover": "LOCKED IN A TIN",
   "cover_color": "blue",
   "answer": "",
-  "facts": "Here is how to visit the Moon and get locked inside an Airstream trailer. Very cozy. NASA contracts a Virginia company in 1967 to turn standard trailers into airtight units. Yes, Virginia. Next, fly all the way to the Moon, collect rock samples, and splash down into the ocean. Now comes the catch. NASA fears space contagions, so they lock your crew inside the trailer immediately. You share this living space aboard the aircraft carrier with two crewmates, a doctor, and an engineer. President Nixon personally visits your recovery ship, but chats with you through a tiny glass window. Next, cargo planes fly your locked trailer to Houston for the rest of your twenty-one quarantine days. You spend weeks in total isolation, only to learn that the Moon was sterile. Zero space germs."
+  "facts": "Here is how to visit the Moon and get locked inside an Airstream trailer. Very cozy. NASA contracts a Virginia company in 1967 to turn standard trailers into airtight units. Yes, Virginia. Next, fly all the way to the Moon, collect rock samples, and splash down into the ocean. Now comes the catch. NASA fears space contagions, so they lock your crew inside the trailer immediately. You share this living space aboard the aircraft carrier with two crewmates, a doctor, and an engineer. President Nixon personally visits your recovery ship, but chats with you through a tiny glass window. Next, cargo planes fly your locked trailer to Houston for the rest of your twenty-one quarantine days. You spend weeks in total isolation, only to learn that the Moon was sterile. Zero space germs.",
+  "stats": {
+   "latest": {
+    "view": 0,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.12
+   }
+  }
+ },
+ {
+  "date": "2026-12-30T21:16",
+  "topic": "The Journey of a Golden Record Sent to Aliens",
+  "title": "The Journey of the Golden Record",
+  "video_id": "EFRo21O3Ah8",
+  "publish_at": "2026-12-31T00:00:00Z",
+  "slot": "2026-12-31T00:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+  ],
+  "hook": "You are a golden phonograph record. Your job is introducing humanity to intelligent aliens.",
+  "hook_score": 31.3,
+  "voice": "gemini:Despina",
+  "seconds": 52.8,
+  "demand": null,
+  "music": "Fretless",
+  "theme": "Voyager",
+  "category": "explained",
+  "length": "story",
+  "words": 144,
+  "seasonal": false,
+  "question": "Which song would you send to aliens? 👇",
+  "rubric": "space",
+  "format": "journey",
+  "style": "cartoon-v1",
+  "mood": "playful",
+  "cover": "THE JOURNEY OF THE GOLDEN RECORD",
+  "cover_color": "orange",
+  "answer": "",
+  "facts": "You are a golden phonograph record. Your job is introducing humanity to intelligent aliens. Scientists spend almost a year packing your grooves. They add whale songs, thunder, and fifty-five languages. That is thorough. Next, they add classical music and Chuck Berry. Then come brainwaves of someone falling in love. That is deep. NASA panics over a photograph showing naked humans. They censor it into a harmless silhouette instead. Modesty wins again. Then, copyright lawyers block a song by the Beatles. Even extraterrestrials cannot dodge Earth licensing fees. Engineers bolt a playing stylus right onto your cover. They carve instructions using hydrogen atoms. Simple and neat. In 1977, a giant rocket blasts you off Earth. Now you cruise through the freezing void of interstellar space. In forty thousand years, you only drift near a star. You are not even heading toward it. Still no listeners."
  }
 ]
