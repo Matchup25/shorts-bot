@@ -1834,5 +1834,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
   "headline": "Butterfly numbers surge 60% in an unlikely spot",
   "media_id": "18350032909261004"
+ },
+ {
+  "slot": "2026-12-30T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-30T17:48+00:00",
+  "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
+  "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
+  "headline": "Scientists are redefining the second using super-accurate atomic clocks.",
+  "media_id": "18125468542978058"
  }
 ]
