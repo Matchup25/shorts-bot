@@ -1843,5 +1843,14 @@
   "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
   "headline": "Scientists are redefining the second using super-accurate atomic clocks.",
   "media_id": "18125468542978058"
+ },
+ {
+  "slot": "2026-12-30T20:47Z",
+  "kind": "fact",
+  "date": "2026-12-30T20:48+00:00",
+  "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+  "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+  "headline": "Water returns to Iraq's central marshes after five-year drought.",
+  "media_id": "18245948437319724"
  }
 ]
