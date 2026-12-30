@@ -1816,5 +1816,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
   "headline": "Eleven-year-old boy becomes Mongolia's top Buddhist leader",
   "media_id": "18111369398153329"
+ },
+ {
+  "slot": "2026-12-30T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-30T11:48+00:00",
+  "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+  "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+  "headline": "South Korea records zero foreign adoptions for the first time.",
+  "media_id": "17921315436583788"
  }
 ]
