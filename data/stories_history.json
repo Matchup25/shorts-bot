@@ -1870,5 +1870,14 @@
   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
   "headline": "Rose Parade halted by weather for the first time.",
   "media_id": "17975382420212527"
+ },
+ {
+  "slot": "2026-12-31T11:47Z",
+  "kind": "fact",
+  "date": "2026-12-31T11:48+00:00",
+  "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+  "link": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+  "headline": "Canned cocktail and premixed drink sales leap 28%",
+  "media_id": "17971760772233835"
  }
 ]
