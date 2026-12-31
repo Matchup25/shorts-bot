@@ -3,18 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "How Long Would You Survive Falling Through Jupiter?",
-   "format": "survive",
-   "theme": "Jupiter gas giant",
-   "seasonal": false,
-   "wikipedia": "Atmosphere of Jupiter",
-   "query": "falling through jupiter",
-   "why": "Falling through a gas giant reveals terrifying pressures and no landing floor.",
-   "ai_rank": 2,
-   "demand": 4302129,
-   "demand_rank": 1
-  },
-  {
    "topic": "How a Corned Beef Sandwich Was Banned From Space",
    "format": "origin",
    "theme": "Space food contraband",
