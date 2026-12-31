@@ -3,18 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "How a Corned Beef Sandwich Was Banned From Space",
-   "format": "origin",
-   "theme": "Space food contraband",
-   "seasonal": false,
-   "wikipedia": "Gemini 3",
-   "query": "corned beef sandwich space",
-   "why": "A smuggled deli sandwich almost destroyed a multi-million dollar space mission.",
-   "ai_rank": 1,
-   "demand": 621706,
-   "demand_rank": 5
-  },
-  {
    "topic": "Why Space Ice Cream Was Banned From Actual Space",
    "format": "origin",
    "theme": "Freeze-dried ice cream",
