@@ -1888,5 +1888,14 @@
   "link": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
   "headline": "Australia considered forcing daylight saving in Queensland.",
   "media_id": "17921500068588927"
+ },
+ {
+  "slot": "2026-12-31T17:47Z",
+  "kind": "fact",
+  "date": "2026-12-31T17:48+00:00",
+  "title": "Wildcats breed in England for first time in a century",
+  "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+  "headline": "Wildcats breed in England after a century",
+  "media_id": "18115634663303937"
  }
 ]
