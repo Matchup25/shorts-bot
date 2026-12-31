@@ -3,42 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "Why Space Ice Cream Was Banned From Actual Space",
-   "format": "origin",
-   "theme": "Freeze-dried ice cream",
-   "seasonal": false,
-   "wikipedia": "Freeze-dried ice cream",
-   "query": "space ice cream myth",
-   "why": "Everyone buys space ice cream, but astronauts banned it after one flight.",
-   "ai_rank": 3,
-   "demand": 22138,
-   "demand_rank": 8
-  },
-  {
-   "topic": "How NASA's Famous Space Pen Was Actually Created",
-   "format": "origin",
-   "theme": "Fisher Space Pen",
-   "seasonal": false,
-   "wikipedia": "Fisher Space Pen",
-   "query": "fisher space pen truth",
-   "why": "Debunks the famous million-dollar pencil myth with actual space history.",
-   "ai_rank": 5,
-   "demand": 3448573,
-   "demand_rank": 2
-  },
-  {
-   "topic": "The Strange Rules of Flying on NASA's Vomit Comet",
-   "format": "rules",
-   "theme": "Astronaut training aircraft",
-   "seasonal": false,
-   "wikipedia": "Reduced-gravity aircraft",
-   "query": "vomit comet rules",
-   "why": "Bizarre physical rules and nauseating challenges inside NASA's weightless training airplane.",
-   "ai_rank": 4,
-   "demand": 0,
-   "demand_rank": 9
-  },
-  {
    "topic": "A Day in the Life of a Soviet Space Dog",
    "format": "day",
    "theme": "Soviet space dogs",
