@@ -1,5 +1,114 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "rubric": "space",
- "ideas": []
+ "ideas": [
+  {
+   "topic": "How Long Would You Survive Falling Through Jupiter?",
+   "format": "survive",
+   "theme": "Jupiter gas giant",
+   "seasonal": false,
+   "wikipedia": "Atmosphere of Jupiter",
+   "query": "falling through jupiter",
+   "why": "Falling through a gas giant reveals terrifying pressures and no landing floor.",
+   "ai_rank": 2,
+   "demand": 4302129,
+   "demand_rank": 1
+  },
+  {
+   "topic": "How a Corned Beef Sandwich Was Banned From Space",
+   "format": "origin",
+   "theme": "Space food contraband",
+   "seasonal": false,
+   "wikipedia": "Gemini 3",
+   "query": "corned beef sandwich space",
+   "why": "A smuggled deli sandwich almost destroyed a multi-million dollar space mission.",
+   "ai_rank": 1,
+   "demand": 621706,
+   "demand_rank": 5
+  },
+  {
+   "topic": "Why Space Ice Cream Was Banned From Actual Space",
+   "format": "origin",
+   "theme": "Freeze-dried ice cream",
+   "seasonal": false,
+   "wikipedia": "Freeze-dried ice cream",
+   "query": "space ice cream myth",
+   "why": "Everyone buys space ice cream, but astronauts banned it after one flight.",
+   "ai_rank": 3,
+   "demand": 22138,
+   "demand_rank": 8
+  },
+  {
+   "topic": "How NASA's Famous Space Pen Was Actually Created",
+   "format": "origin",
+   "theme": "Fisher Space Pen",
+   "seasonal": false,
+   "wikipedia": "Fisher Space Pen",
+   "query": "fisher space pen truth",
+   "why": "Debunks the famous million-dollar pencil myth with actual space history.",
+   "ai_rank": 5,
+   "demand": 3448573,
+   "demand_rank": 2
+  },
+  {
+   "topic": "The Strange Rules of Flying on NASA's Vomit Comet",
+   "format": "rules",
+   "theme": "Astronaut training aircraft",
+   "seasonal": false,
+   "wikipedia": "Reduced-gravity aircraft",
+   "query": "vomit comet rules",
+   "why": "Bizarre physical rules and nauseating challenges inside NASA's weightless training airplane.",
+   "ai_rank": 4,
+   "demand": 0,
+   "demand_rank": 9
+  },
+  {
+   "topic": "A Day in the Life of a Soviet Space Dog",
+   "format": "day",
+   "theme": "Soviet space dogs",
+   "seasonal": false,
+   "wikipedia": "Soviet space dogs",
+   "query": "belka and strelka space",
+   "why": "Follows the heroic routine of dogs who orbited Earth and returned safely.",
+   "ai_rank": 6,
+   "demand": 765908,
+   "demand_rank": 4
+  },
+  {
+   "topic": "What Happens If You Walk on Mercury Without a Suit?",
+   "format": "survive",
+   "theme": "Mercury environment",
+   "seasonal": false,
+   "wikipedia": "Mercury (planet)",
+   "query": "survive on mercury",
+   "why": "Stepping between 800 degree sunshine and deep shadow creates immediate chaos.",
+   "ai_rank": 7,
+   "demand": 1270530,
+   "demand_rank": 3
+  },
+  {
+   "topic": "A Day in the Life of the Mars Curiosity Rover",
+   "format": "day",
+   "theme": "Mars rover",
+   "seasonal": false,
+   "wikipedia": "Curiosity (rover)",
+   "query": "day in life mars rover",
+   "why": "A lonely robot exploring Mars sings happy birthday to itself every year.",
+   "ai_rank": 8,
+   "demand": 106439,
+   "demand_rank": 7
+  },
+  {
+   "topic": "The Strange Rules of Owning Land in Outer Space",
+   "format": "rules",
+   "theme": "Outer space treaty",
+   "seasonal": false,
+   "wikipedia": "Outer Space Treaty",
+   "query": "outer space treaty rules",
+   "why": "Explains why buying real estate on the Moon is legally impossible.",
+   "ai_rank": 9,
+   "demand": 463015,
+   "demand_rank": 6
+  }
+ ]
 }
