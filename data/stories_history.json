@@ -1960,5 +1960,14 @@
   "link": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
   "headline": "Quadrantid meteor shower peaks on Sunday night.",
   "media_id": "18115293544899534"
+ },
+ {
+  "slot": "2027-01-01T23:47Z",
+  "kind": "fact",
+  "date": "2027-01-01T23:48+00:00",
+  "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+  "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+  "headline": "Rose Bowl postponed for first time in over 100 years.",
+  "media_id": "18100045844698012"
  }
 ]
