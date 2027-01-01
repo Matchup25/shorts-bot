@@ -3,18 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "A Day in the Life of the Mars Curiosity Rover",
-   "format": "day",
-   "theme": "Mars rover",
-   "seasonal": false,
-   "wikipedia": "Curiosity (rover)",
-   "query": "day in life mars rover",
-   "why": "A lonely robot exploring Mars sings happy birthday to itself every year.",
-   "ai_rank": 8,
-   "demand": 106439,
-   "demand_rank": 7
-  },
-  {
    "topic": "The Strange Rules of Owning Land in Outer Space",
    "format": "rules",
    "theme": "Outer space treaty",
