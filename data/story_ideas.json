@@ -3,18 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "A Day in the Life of a Soviet Space Dog",
-   "format": "day",
-   "theme": "Soviet space dogs",
-   "seasonal": false,
-   "wikipedia": "Soviet space dogs",
-   "query": "belka and strelka space",
-   "why": "Follows the heroic routine of dogs who orbited Earth and returned safely.",
-   "ai_rank": 6,
-   "demand": 765908,
-   "demand_rank": 4
-  },
-  {
    "topic": "What Happens If You Walk on Mercury Without a Suit?",
    "format": "survive",
    "theme": "Mercury environment",
