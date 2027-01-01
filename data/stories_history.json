@@ -1906,5 +1906,14 @@
   "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
   "headline": "Rose Parade postponed for the first time in 137 years",
   "media_id": "18651803398063343"
+ },
+ {
+  "slot": "2026-12-31T23:47Z",
+  "kind": "fact",
+  "date": "2027-01-01T00:00+00:00",
+  "title": "FCC approves second US data centre project in space",
+  "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+  "headline": "US regulator approves space data centres",
+  "media_id": "18003827388097756"
  }
 ]
