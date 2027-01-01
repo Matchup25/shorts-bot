@@ -1924,5 +1924,14 @@
   "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
   "headline": "Reviving ancient wooden boat building in Greece",
   "media_id": "18116580578190316"
+ },
+ {
+  "slot": "2027-01-01T11:47Z",
+  "kind": "fact",
+  "date": "2027-01-01T11:47+00:00",
+  "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+  "link": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
+  "headline": "Hot Fuzz boosted tourism in England's smallest city.",
+  "media_id": "18125990615613345"
  }
 ]
