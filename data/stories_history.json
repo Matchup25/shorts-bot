@@ -1915,5 +1915,14 @@
   "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
   "headline": "US regulator approves space data centres",
   "media_id": "18003827388097756"
+ },
+ {
+  "slot": "2027-01-01T02:47Z",
+  "kind": "fact",
+  "date": "2027-01-01T02:48+00:00",
+  "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+  "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+  "headline": "Reviving ancient wooden boat building in Greece",
+  "media_id": "18116580578190316"
  }
 ]
