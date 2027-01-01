@@ -1,18 +1,5 @@
 {
  "date": "2026-12-31",
  "rubric": "space",
- "ideas": [
-  {
-   "topic": "The Strange Rules of Owning Land in Outer Space",
-   "format": "rules",
-   "theme": "Outer space treaty",
-   "seasonal": false,
-   "wikipedia": "Outer Space Treaty",
-   "query": "outer space treaty rules",
-   "why": "Explains why buying real estate on the Moon is legally impossible.",
-   "ai_rank": 9,
-   "demand": 463015,
-   "demand_rank": 6
-  }
- ]
+ "ideas": []
 }
