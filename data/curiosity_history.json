@@ -493,7 +493,7 @@
     "view": 75,
     "like": 1,
     "comment": 1,
-    "age_days": 29.12
+    "age_days": 29.32
    },
    "1d": {
     "view": 70,
@@ -512,9 +512,9 @@
    }
   },
   "retention": {
-   "views": 74,
-   "avg_pct": 42.9,
-   "avg_sec": 10
+   "views": 52,
+   "avg_pct": 56.7,
+   "avg_sec": 13
   }
  },
  {
@@ -548,7 +548,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 28.99
+    "age_days": 29.19
    },
    "1d": {
     "view": 40,
@@ -567,7 +567,7 @@
    }
   },
   "retention": {
-   "views": 44,
+   "views": 43,
    "avg_pct": 36.6,
    "avg_sec": 14
   }
@@ -603,7 +603,7 @@
     "view": 85,
     "like": 0,
     "comment": 1,
-    "age_days": 28.12
+    "age_days": 28.32
    },
    "1d": {
     "view": 86,
@@ -658,7 +658,7 @@
     "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 27.99
+    "age_days": 28.19
    },
    "1d": {
     "view": 12,
@@ -712,7 +712,7 @@
     "view": 250,
     "like": 1,
     "comment": 1,
-    "age_days": 27.12
+    "age_days": 27.32
    },
    "1d": {
     "view": 182,
@@ -767,7 +767,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 26.99
+    "age_days": 27.19
    },
    "1d": {
     "view": 2,
@@ -822,7 +822,7 @@
     "view": 108,
     "like": 1,
     "comment": 1,
-    "age_days": 26.12
+    "age_days": 26.32
    },
    "1d": {
     "view": 98,
@@ -877,7 +877,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 26.0
+    "age_days": 26.19
    },
    "1d": {
     "view": 50,
@@ -932,7 +932,7 @@
     "view": 325,
     "like": 3,
     "comment": 1,
-    "age_days": 25.12
+    "age_days": 25.32
    },
    "1d": {
     "view": 298,
@@ -987,7 +987,7 @@
     "view": 124,
     "like": 1,
     "comment": 1,
-    "age_days": 24.99
+    "age_days": 25.19
    },
    "1d": {
     "view": 93,
@@ -1041,7 +1041,7 @@
     "view": 43,
     "like": 0,
     "comment": 1,
-    "age_days": 24.12
+    "age_days": 24.32
    },
    "1d": {
     "view": 42,
@@ -1095,7 +1095,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 23.99
+    "age_days": 24.19
    },
    "1d": {
     "view": 37,
@@ -1150,7 +1150,7 @@
     "view": 190,
     "like": 0,
     "comment": 1,
-    "age_days": 23.12
+    "age_days": 23.32
    },
    "1d": {
     "view": 190,
@@ -1205,7 +1205,7 @@
     "view": 84,
     "like": 0,
     "comment": 1,
-    "age_days": 22.99
+    "age_days": 23.19
    },
    "1d": {
     "view": 82,
@@ -1260,7 +1260,7 @@
     "view": 157,
     "like": 2,
     "comment": 1,
-    "age_days": 22.12
+    "age_days": 22.32
    },
    "1d": {
     "view": 140,
@@ -1315,7 +1315,7 @@
     "view": 99,
     "like": 1,
     "comment": 1,
-    "age_days": 21.99
+    "age_days": 22.19
    },
    "1d": {
     "view": 94,
@@ -1370,7 +1370,7 @@
     "view": 49,
     "like": 0,
     "comment": 1,
-    "age_days": 21.12
+    "age_days": 21.32
    },
    "1d": {
     "view": 49,
@@ -1425,7 +1425,7 @@
     "view": 819,
     "like": 1,
     "comment": 1,
-    "age_days": 20.99
+    "age_days": 21.19
    },
    "1d": {
     "view": 812,
@@ -1480,7 +1480,7 @@
     "view": 255,
     "like": 5,
     "comment": 1,
-    "age_days": 20.12
+    "age_days": 20.32
    },
    "1d": {
     "view": 250,
@@ -1536,7 +1536,7 @@
     "view": 38,
     "like": 0,
     "comment": 1,
-    "age_days": 19.99
+    "age_days": 20.19
    },
    "1d": {
     "view": 31,
@@ -1592,7 +1592,7 @@
     "view": 44,
     "like": 0,
     "comment": 1,
-    "age_days": 19.12
+    "age_days": 19.32
    },
    "1d": {
     "view": 43,
@@ -1647,7 +1647,7 @@
     "view": 94,
     "like": 0,
     "comment": 1,
-    "age_days": 18.99
+    "age_days": 19.19
    },
    "1d": {
     "view": 93,
@@ -1702,7 +1702,7 @@
     "view": 229,
     "like": 2,
     "comment": 1,
-    "age_days": 18.12
+    "age_days": 18.32
    },
    "1d": {
     "view": 219,
@@ -1757,7 +1757,7 @@
     "view": 52,
     "like": 0,
     "comment": 1,
-    "age_days": 17.99
+    "age_days": 18.19
    },
    "1d": {
     "view": 51,
@@ -1813,7 +1813,7 @@
     "view": 75,
     "like": 2,
     "comment": 1,
-    "age_days": 17.12
+    "age_days": 17.32
    },
    "1d": {
     "view": 71,
@@ -1869,7 +1869,7 @@
     "view": 9,
     "like": 1,
     "comment": 1,
-    "age_days": 16.99
+    "age_days": 17.19
    },
    "1d": {
     "view": 9,
@@ -1925,7 +1925,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 16.12
+    "age_days": 16.32
    },
    "1d": {
     "view": 0,
@@ -1981,7 +1981,7 @@
     "view": 0,
     "like": 0,
     "comment": 1,
-    "age_days": 15.99
+    "age_days": 16.19
    },
    "1d": {
     "view": 0,
@@ -2038,7 +2038,7 @@
     "view": 7,
     "like": 1,
     "comment": 1,
-    "age_days": 15.12
+    "age_days": 15.32
    },
    "1d": {
     "view": 7,
@@ -2094,7 +2094,7 @@
     "view": 6,
     "like": 0,
     "comment": 1,
-    "age_days": 14.99
+    "age_days": 15.19
    },
    "1d": {
     "view": 6,
@@ -2150,7 +2150,7 @@
     "view": 45,
     "like": 1,
     "comment": 0,
-    "age_days": 14.12
+    "age_days": 14.32
    },
    "1d": {
     "view": 43,
@@ -2206,7 +2206,7 @@
     "view": 23,
     "like": 0,
     "comment": 1,
-    "age_days": 13.99
+    "age_days": 14.19
    },
    "1d": {
     "view": 20,
@@ -2262,7 +2262,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 13.12
+    "age_days": 13.32
    },
    "1d": {
     "view": 15,
@@ -2318,7 +2318,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 12.99
+    "age_days": 13.19
    },
    "1d": {
     "view": 15,
@@ -2374,7 +2374,7 @@
     "view": 15,
     "like": 1,
     "comment": 1,
-    "age_days": 12.12
+    "age_days": 12.32
    },
    "1d": {
     "view": 14,
@@ -2430,7 +2430,7 @@
     "view": 16,
     "like": 0,
     "comment": 1,
-    "age_days": 11.99
+    "age_days": 12.19
    },
    "1d": {
     "view": 13,
@@ -2487,7 +2487,7 @@
     "view": 21,
     "like": 1,
     "comment": 1,
-    "age_days": 11.12
+    "age_days": 11.32
    },
    "1d": {
     "view": 16,
@@ -2543,7 +2543,7 @@
     "view": 21,
     "like": 0,
     "comment": 1,
-    "age_days": 10.99
+    "age_days": 11.19
    },
    "1d": {
     "view": 13,
@@ -2599,7 +2599,7 @@
     "view": 10,
     "like": 0,
     "comment": 1,
-    "age_days": 10.12
+    "age_days": 10.32
    },
    "1d": {
     "view": 6,
@@ -2656,7 +2656,7 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 9.99
+    "age_days": 10.19
    },
    "1d": {
     "view": 10,
@@ -2712,7 +2712,7 @@
     "view": 51,
     "like": 0,
     "comment": 1,
-    "age_days": 9.12
+    "age_days": 9.32
    },
    "1d": {
     "view": 43,
@@ -2770,7 +2770,7 @@
     "view": 46,
     "like": 0,
     "comment": 1,
-    "age_days": 8.12
+    "age_days": 8.32
    },
    "1d": {
     "view": 34,
@@ -2829,7 +2829,7 @@
     "view": 320,
     "like": 0,
     "comment": 1,
-    "age_days": 7.12
+    "age_days": 7.32
    },
    "1d": {
     "view": 296,
@@ -2887,7 +2887,7 @@
     "view": 15,
     "like": 0,
     "comment": 1,
-    "age_days": 6.12
+    "age_days": 6.32
    },
    "1d": {
     "view": 11,
@@ -2938,10 +2938,10 @@
   "facts": "In Spain, people eat a grape for every clock bell strike at midnight. Yet this custom dates back from at least 1895. Here's why. In December 1909, vine growers popularized it due to an excellent harvest. Alicantese growers wanted to encourage sales because of overproduction. Eating these grapes leads to a year of good luck and prosperity.",
   "stats": {
    "latest": {
-    "view": 15,
+    "view": 18,
     "like": 0,
     "comment": 1,
-    "age_days": 5.12
+    "age_days": 5.32
    },
    "1d": {
     "view": 12,
@@ -2994,7 +2994,7 @@
     "view": 1,
     "like": 0,
     "comment": 1,
-    "age_days": 4.12
+    "age_days": 4.32
    },
    "1d": {
     "view": 1,
@@ -3044,10 +3044,10 @@
   "facts": "What happens when a space suit loses pressure in a vacuum? Yet the suit pressure dropped fast. Here's what really happened. In December 1966, engineer Jim LeBlanc tested a suit when his hose detached. Why did he pass out? Because deoxygenated blood reached his brain in seconds. Then someone opened the chamber. Saliva bubbled on his tongue before he blacked out.",
   "stats": {
    "latest": {
-    "view": 11,
+    "view": 13,
     "like": 0,
     "comment": 1,
-    "age_days": 3.12
+    "age_days": 3.32
    },
    "1d": {
     "view": 10,
@@ -3100,7 +3100,7 @@
     "view": 14,
     "like": 0,
     "comment": 1,
-    "age_days": 2.12
+    "age_days": 2.32
    },
    "1d": {
     "view": 13,
@@ -3184,13 +3184,18 @@
   "facts": "The strange rules of going to the toilet in space, one worse than the other. Rule one. Sit down fast. Weightlessness makes fluids rush right to your head instantly. Rule two. Aim carefully. You use a rubber hose for urine and a tiny seat for solid waste. Rule three. Practice on Earth. NASA built a simulator with a video camera inside the hole. Rule four. Strap down tight. You need foot restraints and handholds so you never float away. Rule five. Trust the fan. Airflow pulls everything away from your body because gravity is totally gone. Rule six. Pack it up. You twist solid waste inside water-tight bags and store it in a drawer. Rule seven. Fix the plumbing. Your very important mission today is repairing the broken Zvezda toilet.",
   "stats": {
    "latest": {
-    "view": 13,
+    "view": 14,
     "like": 0,
     "comment": 0,
-    "age_days": 1.87
+    "age_days": 2.07
    },
    "1d": {
     "view": 7,
+    "like": 0,
+    "comment": 0
+   },
+   "2d": {
+    "view": 14,
     "like": 0,
     "comment": 0
    }
@@ -3236,7 +3241,7 @@
     "view": 2,
     "like": 0,
     "comment": 1,
-    "age_days": 1.62
+    "age_days": 1.82
    },
    "1d": {
     "view": 2,
@@ -3281,7 +3286,7 @@
     "view": 1,
     "like": 0,
     "comment": 1,
-    "age_days": 1.37
+    "age_days": 1.57
    },
    "1d": {
     "view": 1,
@@ -3325,7 +3330,7 @@
     "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 1.12
+    "age_days": 1.32
    },
    "1d": {
     "view": 3,
@@ -3369,7 +3374,12 @@
     "view": 12,
     "like": 0,
     "comment": 1,
-    "age_days": 0.87
+    "age_days": 1.07
+   },
+   "1d": {
+    "view": 12,
+    "like": 0,
+    "comment": 1
    }
   }
  },
@@ -3408,7 +3418,7 @@
     "view": 39,
     "like": 0,
     "comment": 1,
-    "age_days": 0.62
+    "age_days": 0.82
    }
   }
  },
@@ -3444,10 +3454,10 @@
   "facts": "Here's a true story. A corned beef sandwich got officially banned from outer space. Two astronauts strap into a brand new space capsule. It's their first orbital flight. Very serious business. Before launch, one astronaut sneaks contraband into his spacesuit pocket. A corned beef sandwich. Nobody notices anything. They blast safely into Earth orbit. He pulls out the smuggled sandwich for his copilot. Lunch is served. Both astronauts take a few bites. Immediately, tiny bread crumbs float through the weightless cabin. That's not great. Loose crumbs can drift behind panels and wreck delicate electronics. Total panic mode. They quickly restow the snack. They splash down safely in the ocean. Furious superiors hand down an official reprimand. They're completely busted. NASA officially bans all contraband sandwiches. Future crews get strict warnings. Still, one of their flight highlights.",
   "stats": {
    "latest": {
-    "view": 2,
+    "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 0.37
+    "age_days": 0.57
    }
   }
  },
@@ -3483,10 +3493,10 @@
   "facts": "Here are the rules for surviving NASA's Vomit Comet without losing your lunch. Rule one. Swallow your scopolamine pill before boarding the plane. Yes, it helps fight extreme motion sickness. Rule two. Strap in tight while the pilots climb at a steep forty-five degrees. Look straight ahead. Rule three. Float through the cabin for twenty-five seconds of weightlessness. Try not to kick your commander. Rule four. Feel twice your normal weight slam into the padded floor when the jet pulls up. Rule five. Repeat that wild dive up to sixty times in a single flight. Nobody stops early. Rule six. Watch two thirds of your fellow astronauts get violently airsick around you. Keep your mouth shut. Rule seven. Land safely on the runway and celebrate your survival. One third made it without vomiting.",
   "stats": {
    "latest": {
-    "view": 1,
+    "view": 3,
     "like": 0,
     "comment": 1,
-    "age_days": 0.12
+    "age_days": 0.32
    }
   }
  },
@@ -3519,6 +3529,45 @@
   "cover": "SOVIET SPACE DOG",
   "cover_color": "red",
   "answer": "breadcrumbs",
-  "facts": "Today, you're a stray dog. Welcome to the Soviet space program. Major promotion. Street dogs handle extreme stress best. You're female for your calm temperament. Plus, the waste suit only fits girls. Convenient. Next, you sit inside a tiny box. You stay there for twenty full days. It builds tolerance for inactivity. Cozy. Now you ride a giant spinning centrifuge. It mimics the rocket's extreme powered acceleration. Hold onto your lunch. Dinner is finally served. You get jelly made of breadcrumbs and powdered meat. They add beef fat. Delicious. The day before the launch, you make your move. You just run away from everyone. Pure genius. Next morning, you return on your own. They prepare you and load you into a pressurized cabin. Immediate regrets. Finally, you blast off and orbit Earth. You're officially a historic space legend. Beside a wooden cosmonaut dummy."
+  "facts": "Today, you're a stray dog. Welcome to the Soviet space program. Major promotion. Street dogs handle extreme stress best. You're female for your calm temperament. Plus, the waste suit only fits girls. Convenient. Next, you sit inside a tiny box. You stay there for twenty full days. It builds tolerance for inactivity. Cozy. Now you ride a giant spinning centrifuge. It mimics the rocket's extreme powered acceleration. Hold onto your lunch. Dinner is finally served. You get jelly made of breadcrumbs and powdered meat. They add beef fat. Delicious. The day before the launch, you make your move. You just run away from everyone. Pure genius. Next morning, you return on your own. They prepare you and load you into a pressurized cabin. Immediate regrets. Finally, you blast off and orbit Earth. You're officially a historic space legend. Beside a wooden cosmonaut dummy.",
+  "stats": {
+   "latest": {
+    "view": 1,
+    "like": 0,
+    "comment": 1,
+    "age_days": 0.07
+   }
+  }
+ },
+ {
+  "date": "2027-01-01T07:46",
+  "topic": "What Happens If You Walk on Mercury Without a Suit?",
+  "title": "Survive on Mercury Without a Suit?",
+  "video_id": "xzQzlWb9mR0",
+  "publish_at": "2027-01-01T12:00:00Z",
+  "slot": "2027-01-01T12:00:00Z",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_(planet)"
+  ],
+  "hook": "Here is how to survive a walk on Mercury, the smallest planet.",
+  "hook_score": 37.8,
+  "voice": "gemini:Despina",
+  "seconds": 48.6,
+  "demand": 1270530,
+  "music": "Envision",
+  "theme": "Mercury environment",
+  "category": "explained",
+  "length": "story",
+  "words": 132,
+  "seasonal": false,
+  "question": "Would you rather freeze or burn? 👇",
+  "rubric": "space",
+  "format": "survive",
+  "style": "cartoon-v1",
+  "mood": "playful",
+  "cover": "SURVIVE ON MERCURY WITHOUT A SUIT?",
+  "cover_color": "orange",
+  "answer": "",
+  "facts": "Here is how to survive a walk on Mercury, the smallest planet. Step outside. Mercury has only a trace atmosphere, meaning there is no air. Hold your breath. Look for shade. At the equator, daylight temperatures reach four hundred twenty degrees Celsius. Sunscreen will not help. So you sprint into the night side. Bad move. At night, it drops to minus one hundred seventy degrees. You wait for sunrise, but one solar day on Mercury lasts one hundred seventy-six Earth days. Bring a pillow. Instead, you hike toward the poles. Because of Mercury's tiny tilt, deep craters stay in permanent shadow. Very dark. Inside those frozen, dark craters, scientists believe there is water ice. That solves your drinking problem. So you cannot survive Mercury without a suit. But hey, you found ice."
  }
 ]

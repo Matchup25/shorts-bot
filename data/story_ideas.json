@@ -3,18 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "What Happens If You Walk on Mercury Without a Suit?",
-   "format": "survive",
-   "theme": "Mercury environment",
-   "seasonal": false,
-   "wikipedia": "Mercury (planet)",
-   "query": "survive on mercury",
-   "why": "Stepping between 800 degree sunshine and deep shadow creates immediate chaos.",
-   "ai_rank": 7,
-   "demand": 1270530,
-   "demand_rank": 3
-  },
-  {
    "topic": "A Day in the Life of the Mars Curiosity Rover",
    "format": "day",
    "theme": "Mars rover",
