@@ -3,30 +3,6 @@
  "rubric": "space",
  "ideas": [
   {
-   "topic": "How to Vote in the US Presidential Election From Mars",
-   "format": "path",
-   "theme": "space",
-   "seasonal": false,
-   "wikipedia": "Voting in space",
-   "query": "how to vote from space",
-   "why": "Waiting for a ballot to cross 140 million miles sounds impossible.",
-   "ai_rank": 2,
-   "demand": 219946,
-   "demand_rank": 4
-  },
-  {
-   "topic": "Why NASA Had to Hide a Toy Train Inside a Rocket",
-   "format": "origin",
-   "theme": "space",
-   "seasonal": false,
-   "wikipedia": "Apollo 11",
-   "query": "secret toy train space rocket",
-   "why": "A hidden toy explains how engineers tested the first moon mission.",
-   "ai_rank": 1,
-   "demand": 0,
-   "demand_rank": 8
-  },
-  {
    "topic": "Why the First Space Station Had a Loaded Gun Inside",
    "format": "rules",
    "theme": "space",
