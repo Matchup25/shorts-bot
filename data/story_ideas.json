@@ -1,5 +1,114 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "rubric": "space",
- "ideas": []
+ "ideas": [
+  {
+   "topic": "How to Vote in the US Presidential Election From Mars",
+   "format": "path",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "Voting in space",
+   "query": "how to vote from space",
+   "why": "Waiting for a ballot to cross 140 million miles sounds impossible.",
+   "ai_rank": 2,
+   "demand": 219946,
+   "demand_rank": 4
+  },
+  {
+   "topic": "Why NASA Had to Hide a Toy Train Inside a Rocket",
+   "format": "origin",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "Apollo 11",
+   "query": "secret toy train space rocket",
+   "why": "A hidden toy explains how engineers tested the first moon mission.",
+   "ai_rank": 1,
+   "demand": 0,
+   "demand_rank": 8
+  },
+  {
+   "topic": "Why the First Space Station Had a Loaded Gun Inside",
+   "format": "rules",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "TP-82 Laser Hunting Pistol",
+   "query": "gun in space station",
+   "why": "Cosmonauts needed a heavy firearm for Siberian wolves after landing.",
+   "ai_rank": 3,
+   "demand": 18903401,
+   "demand_rank": 2
+  },
+  {
+   "topic": "What Happens If You Throw a Baseball on the Moon",
+   "format": "survive",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "Lunar soil",
+   "query": "throwing baseball on moon",
+   "why": "A home run in low gravity travels further than any stadium.",
+   "ai_rank": 5,
+   "demand": 45479661,
+   "demand_rank": 1
+  },
+  {
+   "topic": "Why Buzz Aldrin Had to Fill Out a Travel Voucher for the Moon",
+   "format": "origin",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "Buzz Aldrin",
+   "query": "astronaut travel voucher moon",
+   "why": "Even moon walkers have to submit expense reports to government accountants.",
+   "ai_rank": 4,
+   "demand": 9550,
+   "demand_rank": 7
+  },
+  {
+   "topic": "Why Astronauts Must Wear Liquid-Cooled Underwear in Orbit",
+   "format": "rules",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "Extravehicular Mobility Unit",
+   "query": "astronaut liquid cooled underwear",
+   "why": "Spacewalks get so hot that spacesuits need built-in plumbing.",
+   "ai_rank": 6,
+   "demand": 13938,
+   "demand_rank": 6
+  },
+  {
+   "topic": "A Day in the Life of the Falcon Heavy Roadster in Orbit",
+   "format": "day",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "Elon Musk's Tesla Roadster",
+   "query": "tesla roadster in space day",
+   "why": "A sports car driving around the sun has a bizarre daily routine.",
+   "ai_rank": 9,
+   "demand": 64183744,
+   "demand_rank": 0
+  },
+  {
+   "topic": "Why NASA Had to Hire Smelly People to Sniff Space Parts",
+   "format": "origin",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "NASA odor panel",
+   "query": "nasa professional smell tester",
+   "why": "Someone gets paid to smell every item before it goes into orbit.",
+   "ai_rank": 8,
+   "demand": 17274,
+   "demand_rank": 5
+  },
+  {
+   "topic": "The Journey of the Tennis Ball That Flew Past Pluto",
+   "format": "journey",
+   "theme": "space",
+   "seasonal": false,
+   "wikipedia": "New Horizons",
+   "query": "tennis ball sent to pluto",
+   "why": "A random sports item hitchhiked on humanity's fastest probe.",
+   "ai_rank": 7,
+   "demand": 0,
+   "demand_rank": 9
+  }
+ ]
 }
